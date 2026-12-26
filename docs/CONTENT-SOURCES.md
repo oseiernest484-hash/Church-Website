@@ -31,6 +31,10 @@ The belief summaries were written for this website. The [official wording](https
 
 **Please ask the pastor or an elder to review the beliefs, stewardship and visitor pages before the website is announced.**
 
+## Logo
+
+Supplied by the church on 26 December 2026 as a PNG picture and traced to SVG so that it stays sharp. The files are `logo.svg`, `logo-white.svg` for dark backgrounds, and `logo-symbol.svg` and `logo-symbol-white.svg` for small spaces. The symbol and the Adventist name are registered trademarks of the world church.
+
 ## Fonts
 
 Gentium Book Plus and Source Sans 3, both under the SIL Open Font License.

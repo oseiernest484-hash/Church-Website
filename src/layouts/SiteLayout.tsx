@@ -4,7 +4,7 @@ import { Mail, MapPin, Menu, Phone, Search, X } from 'lucide-react'
 import { navigation, officialLinks, site } from '../data'
 import { useCollection } from '../hooks'
 import { cx } from '../utils'
-import { Logo } from '../components/Logo'
+import { CompactLogo, Logo } from '../components/Logo'
 import { Loading, Tbc, Value } from '../components/ui'
 import { Weave } from '../components/Weave'
 
@@ -72,8 +72,11 @@ function Header() {
         </aside>
       )}
       <header className="sticky top-0 z-40 border-b border-line bg-white nav:static">
-        <div className="wrap flex items-center gap-2 py-2.5 nav:py-4">
-          <Link to="/" className="mr-auto" aria-label="SDA Santasi home"><Logo /></Link>
+        <div className="wrap flex items-center gap-2 py-2.5 nav:py-3">
+          <Link to="/" className="mr-auto" aria-label="SDA Santasi home">
+            <span className="nav:hidden"><CompactLogo /></span>
+            <Logo className="hidden h-26 nav:block" />
+          </Link>
           <Link to="/search" className="icon-btn" aria-label="Search this website"><Search className="size-6" /></Link>
           <Link to="/giving" className="link hidden min-h-11 items-center px-3 nav:inline-flex">Giving</Link>
           <Link to="/visit" className="btn btn-gold hidden sm:inline-flex">Visit Our Church</Link>
@@ -117,7 +120,7 @@ function Footer() {
       <div className="h-5"><Weave scale={0.36} direction="across" /></div>
       <div className="wrap grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.4fr_0.8fr_1.1fr_1.2fr]">
         <div>
-          <Logo light />
+          <Logo light className="h-44" />
           <p className="mt-5 max-w-xs">{site.description}</p>
           <p className="mt-4 font-serif text-lg italic text-gold-300">{site.slogan}</p>
         </div>

@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">SDA Santasi</string>
     <color name="forest">#0F3A27</color>
-    <color name="icon_background">#14492F</color>
+    <color name="icon_background">#FFFFFF</color>
     <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
         <item name="android:colorPrimary">@color/forest</item>
         <item name="android:colorAccent">#1B5E3F</item>

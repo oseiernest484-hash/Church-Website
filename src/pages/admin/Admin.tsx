@@ -138,7 +138,7 @@ export default function Admin() {
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:bg-white focus:px-4 focus:py-3 focus:font-semibold">Skip to content</a>
       <aside aria-label="Dashboard menu" className="on-dark bg-forest-900 text-white lg:sticky lg:top-0 lg:h-dvh lg:overflow-y-auto">
         <div className="flex items-center justify-between gap-3 p-4 lg:p-6">
-          <Link to="/admin" className="flex items-center gap-3"><Mark /><span><span className="block font-serif text-xl font-bold leading-tight">SDA Santasi</span><span className="text-forest-200">Dashboard demo</span></span></Link>
+          <Link to="/admin" className="flex items-center gap-3"><Mark light /><span><span className="block font-serif text-xl font-bold leading-tight">SDA Santasi</span><span className="text-forest-200">Dashboard demo</span></span></Link>
           <button type="button" className="inline-flex size-11 items-center justify-center lg:hidden" aria-expanded={open} aria-controls="admin-menu" aria-label={open ? 'Close menu' : 'Open menu'} onClick={() => setOpen((o) => !o)}>{open ? <X className="size-7" /> : <Menu className="size-7" />}</button>
         </div>
         <div id="admin-menu" className={cx('px-4 pb-8 lg:block lg:px-6', !open && 'hidden')}>

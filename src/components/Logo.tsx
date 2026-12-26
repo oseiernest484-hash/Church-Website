@@ -1,26 +1,28 @@
 import { site } from '../data'
+import { asset, cx } from '../utils'
 
-/** A placeholder mark: an open book on woven cloth. It is not the official Adventist logo. */
-export function Mark({ className = 'size-11' }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 48 48" className={className} aria-hidden="true">
-      <rect width="48" height="48" rx="5" fill="#14492f" />
-      <path d="M0 5a5 5 0 0 1 5-5h38a5 5 0 0 1 5 5v2H0z" fill="#e0b341" />
-      <path d="M0 9h48v1.6H0z" fill="#fff" />
-      <path d="M24 20c-3.6-2.9-8.400-3.900-15-3.700v18.900c6.500-.2 11.300.9 15 3.800 3.700-2.900 8.500-4 15-3.800V16.300c-6.600-.2-11.400.8-15 3.700z" fill="#fff" />
-      <path d="M24 20v19" stroke="#14492f" strokeWidth="1.8" />
-      <path d="M13 22.300c3 .1 5.400.7 7.500 1.800M13 27.300c3 .1 5.400.7 7.500 1.800M35 22.300c-3 .1-5.400.7-7.500 1.800M35 27.300c-3 .1-5.400.7-7.500 1.800" stroke="#c8961e" strokeWidth="1.800" fill="none" strokeLinecap="round" />
-    </svg>
-  )
+/**
+ * The church's own logo, traced from the artwork it supplied. Keep its shape,
+ * proportions and single colour: use logo.svg on light backgrounds and
+ * logo-white.svg on dark ones.
+ */
+export function Logo({ light, className }: { light?: boolean; className?: string }) {
+  return <img src={asset(light ? 'logo-white.svg' : 'logo.svg')} alt="Santasi Seventh-day Adventist Church" width={864} height={793} className={cx('w-auto', className)} />
 }
 
-export function Logo({ light }: { light?: boolean }) {
+/** The flame and open Bible alone, for places too small to read the full logo. */
+export function Mark({ light, className = 'h-11' }: { light?: boolean; className?: string }) {
+  return <img src={asset(light ? 'logo-symbol-white.svg' : 'logo-symbol.svg')} alt="" width={381} height={343} className={cx('w-auto', className)} />
+}
+
+/** Symbol and name side by side, for the header on phones. */
+export function CompactLogo() {
   return (
-    <span className="flex items-center gap-3">
+    <span className="flex items-center gap-2 min-[390px]:gap-2.5">
       <Mark />
       <span className="leading-tight">
-        <span className={`block font-serif text-[1.45rem] font-bold leading-none ${light ? 'text-white' : 'text-forest-900'}`}>{site.shortName}</span>
-        <span className={`mt-1 block text-[0.9rem] leading-none ${light ? 'text-forest-200' : 'text-muted'}`}>Seventh-day Adventist Church</span>
+        <span className="block font-serif text-[1.4rem] font-bold leading-none text-forest-900">{site.shortName}</span>
+        <span className="mt-1 block whitespace-nowrap max-[349px]:hidden text-[0.78rem] leading-none text-muted min-[390px]:text-[0.9rem]">Seventh-day Adventist Church</span>
       </span>
     </span>
   )

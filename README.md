@@ -121,7 +121,7 @@ See [docs/CONTENT-SOURCES.md](docs/CONTENT-SOURCES.md). In short:
 
 - Do not paste hymn words or recordings into the project unless they are in the public domain or you have written permission. Most of the SDA Hymnal is still under copyright.
 - Do not add other Bible translations, including the Twi Bible, without the publisher's permission.
-- The logo is a placeholder. The official Adventist logo has its own usage rules.
+- The logo in `public` was supplied by the church and contains the registered symbol of the Seventh-day Adventist Church. Do not redraw, recolour or stretch it, and follow the world church's logo guidelines.
 
 ## Privacy and safety
 
