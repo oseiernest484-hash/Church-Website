@@ -1,1 +1,173 @@
-# Church-Website
+# SDA Santasi
+
+The website of the Seventh-day Adventist Church, Santasi, Kumasi, Ghana.
+
+**Growing in Christ. Serving Our Community.**
+
+Built with React, TypeScript, Vite, Tailwind CSS and Lucide icons. It is a static website hosted free on GitHub Pages. It has no server, database, sign-in, tracking or payments.
+
+> **This is a preview.** Sermons, events, news, recordings and photographs are samples and are labelled as samples. Church details that have not been supplied show as "To be confirmed".
+
+## What works today
+
+| Section | Status |
+| --- | --- |
+| Online Bible | Complete King James Version and Berean Standard Bible, with search, bookmarks, favourites, notes, progress and a one-year plan |
+| SDA Hymns | All 695 hymn numbers and titles. Words for 34 hymns in the public domain. Four demonstration tunes |
+| Chorals, Sermons, Events, News, Gallery | Working pages with sample content |
+| Sabbath times | Sunset is calculated for Kumasi every week |
+| Prayer, visitor and contact forms | They prepare a message to copy. **They do not send or store anything** |
+| Dashboard (`/admin`) | A demonstration without security. Changes disappear on reload |
+
+## Run it on your computer
+
+You need [Node.js](https://nodejs.org) 20.19 or newer.
+
+```bash
+npm install
+npm run dev
+```
+
+Open the address shown in the terminal, usually http://localhost:5173.
+
+To check the production version:
+
+```bash
+npm run build
+npm run preview
+```
+
+## Put it online with GitHub Pages
+
+1. Push this project to the `main` branch of a GitHub repository.
+2. In the repository, open **Settings > Pages**.
+3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+4. Open the **Actions** tab and run **Deploy to GitHub Pages**, or push any change.
+
+The website appears at `https://<your-name>.github.io/<repository>/` after a few minutes. Every later push to `main` updates it.
+
+The repository name is detected automatically, so nothing has to be edited if you rename the repository or add a custom domain. With a free GitHub account, the repository must be public.
+
+## Android app
+
+The `android` folder turns this same website into an app. The Bible, hymns, tunes and pages are packed inside, so they work without data. Photographs, YouTube and outside links need the internet.
+
+```bash
+KEYSTORE=/safe/place/release.jks KEYSTORE_PASSWORD_FILE=/safe/place/password.txt bash android/build.sh
+```
+
+- The app does not update itself when the website changes. Build a new version and share it again.
+- For each new version, raise both `versionCode` and `versionName` in `android/AndroidManifest.xml`.
+- Always use the same signing key, and never put it in this repository.
+
+## Add the church's real details
+
+You can edit these files on github.com, even from a phone: open the file, select the pencil, change the text and commit.
+
+### Church facts: `src/data/site.json`
+
+Everything the church has not confirmed is `null`. Replace `null` with text in quotation marks, and the placeholder disappears everywhere on the website:
+
+```json
+"contact": {
+  "address": null,
+  "phone": null
+}
+```
+
+The dashboard can prepare this file for you. Fill in **Church Information**, **Contact Information** or **Website Settings**, select **Copy site.json**, and paste the result over the file on GitHub.
+
+When the details are ready, set `"isPreview": false` to remove the banner.
+
+### Other content
+
+| File in `src/data` | What it holds |
+| --- | --- |
+| `ministries.json` | Ministries, leaders and activities |
+| `sermons.json`, `chorals.json` | Recordings |
+| `events.json`, `news.json` | Calendar and announcements |
+| `gallery.json`, `photos.json` | Gallery entries, and every photograph with its credit |
+| `hymnDetails.json` | Words, authors and tunes of hymns that may be published |
+| `beliefs.json`, `dailyVerses.json` | Belief summaries and daily verses |
+| `seo.json` | Page titles and descriptions |
+
+When you add a real record:
+
+- Write the date as `"2027-01-16"`. The `"sample:+9"` form is only for samples, whose dates move automatically.
+- Remove `"isSample": true`.
+- Give it a unique `id` and `slug`. The slug becomes the web address.
+- Use `"status": "draft"` to keep it off the website.
+
+### Add a YouTube sermon
+
+Copy the code after `v=` in the YouTube link:
+
+```json
+"media": { "type": "youtube", "videoId": "PASTE_CODE_HERE" }
+```
+
+For your own files, place them in `public/media` and use `{ "type": "audio", "src": "media/file.mp3" }` or `{ "type": "video", "src": "media/file.mp4" }`. Keep files under 25 MB. YouTube is better for full sermons.
+
+### Replace the photographs
+
+1. Put the picture in `public/photos`, no wider than 1800 pixels.
+2. In `src/data/photos.json`, change the entry's `src` to `"photos/your-file.jpg"`, update `alt`, and remove `by` and `page`.
+
+Publish a photograph only with the permission of the people in it. For children, ask a parent or guardian.
+
+## Copyright
+
+See [docs/CONTENT-SOURCES.md](docs/CONTENT-SOURCES.md). In short:
+
+- Do not paste hymn words or recordings into the project unless they are in the public domain or you have written permission. Most of the SDA Hymnal is still under copyright.
+- Do not add other Bible translations, including the Twi Bible, without the publisher's permission.
+- The logo is a placeholder. The official Adventist logo has its own usage rules.
+
+## Privacy and safety
+
+- Never put prayer requests, visitor details, membership records, passwords or keys in this repository. Its files can be read by anyone.
+- Never publish a bank account or mobile money number without formal approval from the church.
+- Before collecting personal information, check the church's duties under Ghana's Data Protection Act, 2012 (Act 843).
+
+## Project structure
+
+```
+android             Android app wrapper and its build script
+public/bible        Bible text, one file per book and translation
+public/media        Demonstration audio and video
+scripts             Creates a page for every address after the build
+src/components      Shared parts: header, cards, players, forms
+src/data            All content
+src/hooks           Saved preferences, filters, page titles
+src/layouts         Header, menu and footer
+src/pages           One file per page, with folders for the Bible and dashboard
+src/services        Data access. The only code that knows where content comes from
+src/styles          Colours, fonts and base styles
+src/types           Shape of every record
+src/utils           Dates, Sabbath times, search helpers
+```
+
+### Adding a backend later
+
+Pages read content through `useCollection`, which uses the `ContentRepository` interface in `src/services/repository.ts`. To use a database or CMS, write a second repository with the same methods and export it there. Pages do not need to change. Forms go through `src/components/MessageForm.tsx`, which is the one place to add real sending. Real sign-in and permissions must be enforced on a server.
+
+## Troubleshooting
+
+| Problem | What to do |
+| --- | --- |
+| The Actions run fails at "Read the GitHub Pages address" | Set **Settings > Pages > Source** to **GitHub Actions**, then run the workflow again |
+| The page is blank, or files show 404 | Pages is set to "Deploy from a branch". Change it to **GitHub Actions** |
+| A change does not appear | Wait for the Actions run to finish, then refresh. GitHub may keep the old version for up to 10 minutes |
+| The build fails after a content edit | A comma or quotation mark is probably missing in a JSON file. The error names the file |
+| Photographs show a woven pattern | The browser could not reach Unsplash, or a local file name is wrong |
+| `npm install` fails | Check that `node -v` shows 20.19 or newer |
+
+## Known limitations
+
+- Forms cannot send messages until the church approves an email address or WhatsApp number, or a backend is added.
+- The dashboard is open to anyone who finds it and cannot save. It is kept out of search engines, but that is not protection.
+- Bible notes and favourites stay in one browser and are lost if its data is cleared.
+- Demonstration photographs load from Unsplash, so they need an internet connection to a third party.
+- Hymn themes were grouped for this website. The hymnal's own sections are also shown.
+- Sunset times are calculated and may differ from official times by a minute or two.
+- The website is in English only. The fonts already support Twi letters.

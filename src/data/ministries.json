@@ -1,0 +1,252 @@
+[
+  {
+    "id": "youth",
+    "slug": "youth",
+    "name": "Youth Ministries",
+    "photo": "youth",
+    "icon": "Flame",
+    "summary": "Helping young people know Jesus, find their gifts and lead.",
+    "purpose": "Adventist Youth work guides children, teenagers and young adults into a personal faith and prepares them for service in church and society.",
+    "activities": [
+      "Adventist Youth (AY) programmes",
+      "Adventurer and Pathfinder clubs",
+      "Ambassador and Young Adult fellowship",
+      "Youth weeks of prayer and camps",
+      "Community projects led by young people"
+    ],
+    "leader": null,
+    "contact": null,
+    "meets": null,
+    "announcement": null,
+    "status": "published"
+  },
+  {
+    "id": "men",
+    "slug": "men",
+    "name": "Men’s Ministries",
+    "photo": "prayingMan",
+    "icon": "HeartHandshake",
+    "summary": "Encouraging men to grow as disciples, husbands, fathers and servants.",
+    "purpose": "Men’s Ministries brings men together for prayer, honest conversation and practical service, so that faith shapes life at home and at work.",
+    "activities": [
+      "Prayer breakfasts and Bible study",
+      "Mentoring for boys and young men",
+      "Practical help for members in need",
+      "Training for spiritual leadership at home"
+    ],
+    "leader": null,
+    "contact": null,
+    "meets": null,
+    "announcement": null,
+    "status": "published"
+  },
+  {
+    "id": "women",
+    "slug": "women",
+    "name": "Women’s Ministries",
+    "photo": "women",
+    "icon": "Flower2",
+    "summary": "Supporting women in faith, friendship, wellbeing and service.",
+    "purpose": "Women’s Ministries nurtures women of every age and helps them use their gifts to serve others.",
+    "activities": [
+      "Days of prayer and Bible study",
+      "Mentoring and friendship groups",
+      "Support and visitation",
+      "The enditnow campaign against abuse",
+      "Skills and literacy training"
+    ],
+    "leader": null,
+    "contact": null,
+    "meets": null,
+    "announcement": null,
+    "status": "published"
+  },
+  {
+    "id": "children",
+    "slug": "children",
+    "name": "Children’s Ministries",
+    "photo": "classroom",
+    "icon": "Baby",
+    "summary": "Teaching children to love Jesus in ways they enjoy and understand.",
+    "purpose": "Children’s Ministries helps children from the earliest years to build a lasting friendship with Jesus in a safe and joyful setting.",
+    "activities": [
+      "Sabbath School classes by age",
+      "Vacation Bible School",
+      "Children’s choir and Scripture memory",
+      "Children’s Sabbath",
+      "Safeguarding awareness for teachers and parents"
+    ],
+    "leader": null,
+    "contact": null,
+    "meets": null,
+    "announcement": null,
+    "status": "published"
+  },
+  {
+    "id": "sabbath-school",
+    "slug": "sabbath-school",
+    "name": "Sabbath School",
+    "photo": "notes",
+    "icon": "BookOpen",
+    "summary": "Weekly Bible study in small groups for every age.",
+    "purpose": "Sabbath School is the church at study. Classes follow a shared Bible study guide and give everyone room to ask questions.",
+    "activities": [
+      "Weekly lesson study in small classes",
+      "Fellowship and mission stories",
+      "Bible study guides for each age group",
+      "Community outreach by class"
+    ],
+    "leader": null,
+    "contact": null,
+    "meets": null,
+    "announcement": null,
+    "status": "published"
+  },
+  {
+    "id": "personal-ministries",
+    "slug": "personal-ministries",
+    "name": "Personal Ministries",
+    "photo": "bibleCover",
+    "icon": "Megaphone",
+    "summary": "Equipping every member to share the good news.",
+    "purpose": "Personal Ministries trains and organises members to share their faith through friendship, literature, Bible studies and evangelism.",
+    "activities": [
+      "Home Bible studies",
+      "Literature sharing",
+      "Small groups",
+      "Evangelistic meetings",
+      "Visitation of the sick and new members"
+    ],
+    "leader": null,
+    "contact": null,
+    "meets": null,
+    "announcement": null,
+    "status": "published"
+  },
+  {
+    "id": "health",
+    "slug": "health",
+    "name": "Health Ministries",
+    "photo": "fruit",
+    "icon": "HeartPulse",
+    "summary": "Caring for body, mind and spirit as one whole.",
+    "purpose": "Adventists believe that health is part of discipleship. Health Ministries shares simple, evidence-based habits that help people live well.",
+    "activities": [
+      "Health talks and screening days",
+      "Healthy cooking demonstrations",
+      "Exercise and walking groups",
+      "Support to stop smoking or drinking",
+      "Mental wellbeing awareness"
+    ],
+    "leader": null,
+    "contact": null,
+    "meets": null,
+    "announcement": null,
+    "status": "published"
+  },
+  {
+    "id": "family",
+    "slug": "family",
+    "name": "Family Ministries",
+    "photo": "family",
+    "icon": "House",
+    "summary": "Strengthening marriages, parenting and home life.",
+    "purpose": "Family Ministries helps homes become places where God’s love is seen in daily life, whatever shape the family takes.",
+    "activities": [
+      "Marriage enrichment",
+      "Premarital preparation",
+      "Parenting workshops",
+      "Christian Home and Marriage weeks",
+      "Support for single and widowed members"
+    ],
+    "leader": null,
+    "contact": null,
+    "meets": null,
+    "announcement": null,
+    "status": "published"
+  },
+  {
+    "id": "communication",
+    "slug": "communication",
+    "name": "Communication Ministries",
+    "photo": "laptops",
+    "icon": "Radio",
+    "summary": "Telling the church’s story clearly, truthfully and well.",
+    "purpose": "The communication team keeps members informed and helps the wider community understand who we are and what we do.",
+    "activities": [
+      "Announcements and church bulletin",
+      "Website and social media",
+      "Photography and video",
+      "Sound and streaming support",
+      "Press and community relations"
+    ],
+    "leader": null,
+    "contact": null,
+    "meets": null,
+    "announcement": null,
+    "status": "published"
+  },
+  {
+    "id": "music",
+    "slug": "music",
+    "name": "Music and Choir Ministries",
+    "photo": "choir",
+    "icon": "Music",
+    "summary": "Leading the congregation in praise.",
+    "purpose": "Music Ministries serves worship through congregational singing, choirs, instruments and training for new musicians.",
+    "activities": [
+      "Congregational singing",
+      "Church and youth choirs",
+      "Special music for worship",
+      "Instrument and voice training",
+      "Music for evangelism and community events"
+    ],
+    "leader": null,
+    "contact": null,
+    "meets": null,
+    "announcement": null,
+    "status": "published"
+  },
+  {
+    "id": "community-services",
+    "slug": "community-services",
+    "name": "Community Services",
+    "photo": "garden",
+    "icon": "HandHeart",
+    "summary": "Meeting practical needs in the name of Christ.",
+    "purpose": "Community Services responds to need close to home, often working through Dorcas and similar volunteer groups.",
+    "activities": [
+      "Food and clothing support",
+      "Visits to hospitals and homes",
+      "Clean-up and environmental projects",
+      "Emergency relief",
+      "Partnership with ADRA where available"
+    ],
+    "leader": null,
+    "contact": null,
+    "meets": null,
+    "announcement": null,
+    "status": "published"
+  },
+  {
+    "id": "education",
+    "slug": "education",
+    "name": "Education and Religious Instruction",
+    "photo": "classroom",
+    "icon": "GraduationCap",
+    "summary": "Supporting lifelong Christian learning.",
+    "purpose": "The education ministry links home, school and church so that children and adults keep learning with faith at the centre.",
+    "activities": [
+      "Support for students and teachers",
+      "Baptismal and Bible classes",
+      "Reading and study groups",
+      "Career guidance",
+      "Links with Adventist schools where applicable"
+    ],
+    "leader": null,
+    "contact": null,
+    "meets": null,
+    "announcement": null,
+    "status": "published"
+  }
+]

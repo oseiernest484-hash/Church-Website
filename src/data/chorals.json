@@ -1,0 +1,153 @@
+[
+  {
+    "id": "choral-1",
+    "slug": "joyful-joyful-we-adore-thee",
+    "title": "Joyful, Joyful, We Adore Thee",
+    "performer": "Computer-generated organ (demonstration)",
+    "composer": "Ludwig van Beethoven",
+    "category": "Church Choir",
+    "photo": "choir",
+    "date": "sample:-12",
+    "description": "A short synthetic rendering of the public-domain tune Hymn to Joy. It shows where a church choir recording will go.",
+    "media": {
+      "type": "audio",
+      "src": "media/joyful-joyful.mp3"
+    },
+    "duration": "0:36",
+    "featured": true,
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "choral-2",
+    "slug": "amazing-grace",
+    "title": "Amazing Grace",
+    "performer": "Computer-generated organ (demonstration)",
+    "composer": "American folk tune (New Britain)",
+    "category": "Solo Performances",
+    "photo": "handUp",
+    "date": "sample:-20",
+    "description": "A short synthetic rendering of a public-domain tune, in place of a solo performance.",
+    "media": {
+      "type": "audio",
+      "src": "media/amazing-grace.mp3"
+    },
+    "duration": "0:36",
+    "featured": false,
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "choral-3",
+    "slug": "old-hundredth",
+    "title": "All People That on Earth Do Dwell",
+    "performer": "Computer-generated organ (demonstration)",
+    "composer": "Genevan Psalter, 1551",
+    "category": "Worship Music",
+    "photo": "handsRaised",
+    "date": "sample:-27",
+    "description": "A short synthetic rendering of the tune Old Hundredth.",
+    "media": {
+      "type": "audio",
+      "src": "media/old-hundredth.mp3"
+    },
+    "duration": "0:32",
+    "featured": false,
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "choral-4",
+    "slug": "jesus-loves-me",
+    "title": "Jesus Loves Me",
+    "performer": "Computer-generated organ (demonstration)",
+    "composer": "William B. Bradbury",
+    "category": "Youth Choir",
+    "photo": "youth",
+    "date": "sample:-34",
+    "description": "A short synthetic rendering of the tune China, in place of a youth choir recording.",
+    "media": {
+      "type": "audio",
+      "src": "media/jesus-loves-me.mp3"
+    },
+    "duration": "0:38",
+    "featured": false,
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "choral-5",
+    "slug": "demonstration-video",
+    "title": "Demonstration Video",
+    "performer": "No performers (title card only)",
+    "composer": null,
+    "category": "Special Music",
+    "photo": "piano",
+    "date": "sample:-41",
+    "description": "A short title-card video with synthetic music. It lets you test playback and full screen until church videos are approved.",
+    "media": {
+      "type": "video",
+      "src": "media/demo-video.mp4",
+      "poster": "media/demo-video.jpg"
+    },
+    "duration": "0:20",
+    "featured": false,
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "choral-6",
+    "slug": "quartet-placeholder",
+    "title": "Quartet Recording",
+    "performer": "Quartet to be added",
+    "composer": null,
+    "category": "Quartets",
+    "photo": "smile",
+    "date": "sample:-48",
+    "description": "An entry without media, showing what visitors see before a recording is added.",
+    "media": {
+      "type": "none"
+    },
+    "duration": null,
+    "featured": false,
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "choral-7",
+    "slug": "guest-choir-placeholder",
+    "title": "Guest Choir Recording",
+    "performer": "Guest choir to be added",
+    "composer": null,
+    "category": "Guest Choirs",
+    "photo": "choir",
+    "date": "sample:-55",
+    "description": "An entry without media for a visiting choir.",
+    "media": {
+      "type": "none"
+    },
+    "duration": null,
+    "featured": false,
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "choral-8",
+    "slug": "instrumental-hymn",
+    "title": "Hymn to Joy, Instrumental",
+    "performer": "Computer-generated organ (demonstration)",
+    "composer": "Ludwig van Beethoven",
+    "category": "Instrumental Music",
+    "photo": "piano",
+    "date": "sample:-62",
+    "description": "A short synthetic rendering, in place of an instrumental recording.",
+    "media": {
+      "type": "audio",
+      "src": "media/joyful-joyful.mp3"
+    },
+    "duration": "0:36",
+    "featured": false,
+    "isSample": true,
+    "status": "published"
+  }
+]

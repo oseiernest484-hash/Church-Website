@@ -1,0 +1,164 @@
+[
+  {
+    "id": "photo-1",
+    "slug": "choir",
+    "photo": "choir",
+    "caption": "A robed church choir singing from hymnals, led by a conductor",
+    "category": "Choir and Music",
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "photo-2",
+    "slug": "handsRaised",
+    "photo": "handsRaised",
+    "caption": "A congregation with hands raised during an outdoor service",
+    "category": "Worship Services",
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "photo-3",
+    "slug": "youth",
+    "photo": "youth",
+    "caption": "A row of smiling Christian student leaders in Ghana",
+    "category": "Youth Activities",
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "photo-4",
+    "slug": "garden",
+    "photo": "garden",
+    "caption": "A volunteer digging a garden bed",
+    "category": "Community Outreach",
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "photo-5",
+    "slug": "bibleCover",
+    "photo": "bibleCover",
+    "caption": "A seated worshipper holding a Bible with Jeremiah 29:11 on its cover",
+    "category": "Evangelism",
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "photo-6",
+    "slug": "embrace",
+    "photo": "embrace",
+    "caption": "A smiling woman embraces a fellow worshipper",
+    "category": "Special Events",
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "photo-7",
+    "slug": "women",
+    "photo": "women",
+    "caption": "Two older women in white headscarves talking closely",
+    "category": "Church Programmes",
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "photo-8",
+    "slug": "bibleHands",
+    "photo": "bibleHands",
+    "caption": "Hands holding an open Bible",
+    "category": "Worship Services",
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "photo-9",
+    "slug": "piano",
+    "photo": "piano",
+    "caption": "Close view of hands playing a piano",
+    "category": "Choir and Music",
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "photo-10",
+    "slug": "elders",
+    "photo": "elders",
+    "caption": "Older members of a community seated together at a church event",
+    "category": "Special Events",
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "photo-11",
+    "slug": "handUp",
+    "photo": "handUp",
+    "caption": "One raised hand above a crowd at worship",
+    "category": "Worship Services",
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "photo-12",
+    "slug": "classroom",
+    "photo": "classroom",
+    "caption": "Children listening to a teacher in a classroom",
+    "category": "Church Programmes",
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "photo-13",
+    "slug": "notes",
+    "photo": "notes",
+    "caption": "A person writing study notes in a notebook",
+    "category": "Church Programmes",
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "photo-14",
+    "slug": "smile",
+    "photo": "smile",
+    "caption": "A young woman in a red checked dress smiling",
+    "category": "Youth Activities",
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "photo-15",
+    "slug": "laptops",
+    "photo": "laptops",
+    "caption": "Four young adults sitting together outdoors with laptops",
+    "category": "Youth Activities",
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "photo-16",
+    "slug": "prayingMan",
+    "photo": "prayingMan",
+    "caption": "A worker pausing to pray beside a tree",
+    "category": "Community Outreach",
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "photo-17",
+    "slug": "handWatch",
+    "photo": "handWatch",
+    "caption": "A worshipper lifting a hand in commitment",
+    "category": "Evangelism",
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "photo-18",
+    "slug": "kumasi",
+    "photo": "kumasi",
+    "caption": "Aerial view of the streets of Adum in central Kumasi",
+    "category": "Community Outreach",
+    "isSample": true,
+    "status": "published"
+  }
+]

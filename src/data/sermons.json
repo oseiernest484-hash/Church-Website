@@ -1,0 +1,149 @@
+[
+  {
+    "id": "sermon-1",
+    "slug": "the-lord-is-my-shepherd",
+    "title": "The Lord Is My Shepherd",
+    "speaker": null,
+    "date": "sample:sat-1",
+    "bibleText": "Psalm 23",
+    "category": "Sabbath Sermons",
+    "photo": "pulpit",
+    "description": "A sample entry showing how a Sabbath sermon appears with its Bible text, speaker, date and recording.",
+    "media": {
+      "type": "video",
+      "src": "media/demo-video.mp4",
+      "poster": "media/demo-video.jpg"
+    },
+    "featured": true,
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "sermon-2",
+    "slug": "remember-the-sabbath-day",
+    "title": "Remember the Sabbath Day",
+    "speaker": null,
+    "date": "sample:sat-2",
+    "bibleText": "Exodus 20:8-11",
+    "category": "Bible Studies",
+    "photo": "bibleHands",
+    "description": "A sample Bible study entry. Replace it with an approved recording and summary.",
+    "media": {
+      "type": "video",
+      "src": "media/demo-video.mp4",
+      "poster": "media/demo-video.jpg"
+    },
+    "featured": false,
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "sermon-3",
+    "slug": "the-blessed-hope",
+    "title": "The Blessed Hope",
+    "speaker": null,
+    "date": "sample:sat-3",
+    "bibleText": "Titus 2:11-14",
+    "category": "Prophecy",
+    "photo": "handsRaised",
+    "description": "A sample entry in the Prophecy category about the return of Jesus.",
+    "media": {
+      "type": "video",
+      "src": "media/demo-video.mp4",
+      "poster": "media/demo-video.jpg"
+    },
+    "featured": false,
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "sermon-4",
+    "slug": "come-unto-me",
+    "title": "Come Unto Me",
+    "speaker": null,
+    "date": "sample:sat-4",
+    "bibleText": "Matthew 11:28-30",
+    "category": "Evangelistic Messages",
+    "photo": "handUp",
+    "description": "A sample evangelistic message entry with an audio recording.",
+    "media": {
+      "type": "audio",
+      "src": "media/amazing-grace.mp3"
+    },
+    "featured": false,
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "sermon-5",
+    "slug": "let-no-one-despise-your-youth",
+    "title": "Let No One Despise Your Youth",
+    "speaker": null,
+    "date": "sample:sat-5",
+    "bibleText": "1 Timothy 4:12",
+    "category": "Youth Messages",
+    "photo": "youth",
+    "description": "A sample youth message entry.",
+    "media": {
+      "type": "video",
+      "src": "media/demo-video.mp4",
+      "poster": "media/demo-video.jpg"
+    },
+    "featured": false,
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "sermon-6",
+    "slug": "as-for-me-and-my-house",
+    "title": "As for Me and My House",
+    "speaker": null,
+    "date": "sample:sat-6",
+    "bibleText": "Joshua 24:14-15",
+    "category": "Family Life",
+    "photo": "family",
+    "description": "A sample family life entry without a recording, showing what visitors see before media is added.",
+    "media": {
+      "type": "none"
+    },
+    "featured": false,
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "sermon-7",
+    "slug": "faith-that-works",
+    "title": "Faith That Works",
+    "speaker": null,
+    "date": "sample:sat-7",
+    "bibleText": "James 2:14-26",
+    "category": "Christian Living",
+    "photo": "garden",
+    "description": "A sample Christian living entry.",
+    "media": {
+      "type": "video",
+      "src": "media/demo-video.mp4",
+      "poster": "media/demo-video.jpg"
+    },
+    "featured": false,
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "sermon-8",
+    "slug": "teach-us-to-pray",
+    "title": "Teach Us to Pray",
+    "speaker": null,
+    "date": "sample:sat-8",
+    "bibleText": "Luke 11:1-13",
+    "category": "Prayer and Spiritual Growth",
+    "photo": "prayingMan",
+    "description": "A sample entry on prayer.",
+    "media": {
+      "type": "none"
+    },
+    "featured": false,
+    "isSample": true,
+    "status": "published"
+  }
+]

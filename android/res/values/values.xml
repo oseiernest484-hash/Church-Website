@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SDA Santasi</string>
+    <color name="forest">#0F3A27</color>
+    <color name="icon_background">#14492F</color>
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/forest</item>
+        <item name="android:colorAccent">#1B5E3F</item>
+        <item name="android:statusBarColor">@color/forest</item>
+        <item name="android:navigationBarColor">#0A2A1C</item>
+        <item name="android:windowBackground">@drawable/launch</item>
+    </style>
+</resources>

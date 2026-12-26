@@ -1,0 +1,42 @@
+{
+  "isPreview": true,
+  "name": "Seventh-day Adventist Church, Santasi",
+  "shortName": "SDA Santasi",
+  "slogan": "Growing in Christ. Serving Our Community.",
+  "locality": "Santasi, Kumasi, Ghana",
+  "description": "A Seventh-day Adventist congregation in Santasi, Kumasi, sharing the hope of Jesus through worship, Bible study and service.",
+  "coordinatesForSunset": { "latitude": 6.6885, "longitude": -1.6244, "label": "Kumasi" },
+  "pastor": { "name": null, "message": null },
+  "contact": {
+    "address": null,
+    "digitalAddress": null,
+    "phone": null,
+    "whatsapp": null,
+    "email": null,
+    "prayerEmail": null,
+    "officeHours": null,
+    "mapUrl": null
+  },
+  "social": { "Facebook": null, "YouTube": null, "Instagram": null, "TikTok": null, "WhatsApp channel": null },
+  "services": [
+    { "name": "Sabbath School", "day": "Saturday", "time": null, "description": "Bible study in small groups, with classes for children and adults." },
+    { "name": "Divine Service", "day": "Saturday", "time": null, "description": "Singing, prayer, Scripture and the sermon. The main worship service of the week." },
+    { "name": "Afternoon programme", "day": "Saturday", "time": null, "description": "Youth, music and mission programmes later on Sabbath." },
+    { "name": "Prayer meeting", "day": null, "time": null, "description": "A midweek time to pray together and share a short Bible study." },
+    { "name": "Other church programmes", "day": null, "time": null, "description": "Ministry meetings, choir rehearsals and special weeks." }
+  ],
+  "leadership": [
+    { "role": "Church pastor", "name": null },
+    { "role": "Head elder", "name": null },
+    { "role": "Church clerk", "name": null },
+    { "role": "Church treasurer", "name": null },
+    { "role": "Head deacon", "name": null },
+    { "role": "Head deaconess", "name": null },
+    { "role": "Sabbath School superintendent", "name": null },
+    { "role": "Communication leader", "name": null }
+  ],
+  "history": null,
+  "mission": null,
+  "vision": null,
+  "choir": { "name": null, "rehearsalDay": null, "rehearsalTime": null, "director": null }
+}

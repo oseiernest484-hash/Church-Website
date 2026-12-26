@@ -1,0 +1,457 @@
+[
+  {
+    "reference": "John 3:16",
+    "book": "john",
+    "chapter": 3,
+    "verse": 16,
+    "text": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life."
+  },
+  {
+    "reference": "Psalm 23:1",
+    "book": "psalms",
+    "chapter": 23,
+    "verse": 1,
+    "text": "The LORD is my shepherd; I shall not want."
+  },
+  {
+    "reference": "Philippians 4:13",
+    "book": "philippians",
+    "chapter": 4,
+    "verse": 13,
+    "text": "I can do all things through Christ which strengtheneth me."
+  },
+  {
+    "reference": "Jeremiah 29:11",
+    "book": "jeremiah",
+    "chapter": 29,
+    "verse": 11,
+    "text": "For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end."
+  },
+  {
+    "reference": "Romans 8:28",
+    "book": "romans",
+    "chapter": 8,
+    "verse": 28,
+    "text": "And we know that all things work together for good to them that love God, to them who are the called according to his purpose."
+  },
+  {
+    "reference": "Isaiah 41:10",
+    "book": "isaiah",
+    "chapter": 41,
+    "verse": 10,
+    "text": "Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness."
+  },
+  {
+    "reference": "Proverbs 3:5-6",
+    "book": "proverbs",
+    "chapter": 3,
+    "verse": 5,
+    "text": "Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths."
+  },
+  {
+    "reference": "Matthew 11:28",
+    "book": "matthew",
+    "chapter": 11,
+    "verse": 28,
+    "text": "Come unto me, all ye that labour and are heavy laden, and I will give you rest."
+  },
+  {
+    "reference": "Psalm 46:1",
+    "book": "psalms",
+    "chapter": 46,
+    "verse": 1,
+    "text": "God is our refuge and strength, a very present help in trouble."
+  },
+  {
+    "reference": "Joshua 1:9",
+    "book": "joshua",
+    "chapter": 1,
+    "verse": 9,
+    "text": "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest."
+  },
+  {
+    "reference": "Romans 8:38-39",
+    "book": "romans",
+    "chapter": 8,
+    "verse": 38,
+    "text": "For I am persuaded, that neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come, Nor height, nor depth, nor any other creature, shall be able to separate us from the love of God, which is in Christ Jesus our Lord."
+  },
+  {
+    "reference": "Psalm 119:105",
+    "book": "psalms",
+    "chapter": 119,
+    "verse": 105,
+    "text": "Thy word is a lamp unto my feet, and a light unto my path."
+  },
+  {
+    "reference": "1 Corinthians 13:13",
+    "book": "1-corinthians",
+    "chapter": 13,
+    "verse": 13,
+    "text": "And now abideth faith, hope, charity, these three; but the greatest of these is charity."
+  },
+  {
+    "reference": "Galatians 5:22-23",
+    "book": "galatians",
+    "chapter": 5,
+    "verse": 22,
+    "text": "But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith, Meekness, temperance: against such there is no law."
+  },
+  {
+    "reference": "Ephesians 2:8",
+    "book": "ephesians",
+    "chapter": 2,
+    "verse": 8,
+    "text": "For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:"
+  },
+  {
+    "reference": "Hebrews 11:1",
+    "book": "hebrews",
+    "chapter": 11,
+    "verse": 1,
+    "text": "Now faith is the substance of things hoped for, the evidence of things not seen."
+  },
+  {
+    "reference": "Psalm 27:1",
+    "book": "psalms",
+    "chapter": 27,
+    "verse": 1,
+    "text": "The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?"
+  },
+  {
+    "reference": "Isaiah 40:31",
+    "book": "isaiah",
+    "chapter": 40,
+    "verse": 31,
+    "text": "But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint."
+  },
+  {
+    "reference": "Matthew 6:33",
+    "book": "matthew",
+    "chapter": 6,
+    "verse": 33,
+    "text": "But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you."
+  },
+  {
+    "reference": "John 14:6",
+    "book": "john",
+    "chapter": 14,
+    "verse": 6,
+    "text": "Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me."
+  },
+  {
+    "reference": "Philippians 4:6-7",
+    "book": "philippians",
+    "chapter": 4,
+    "verse": 6,
+    "text": "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God. And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus."
+  },
+  {
+    "reference": "1 John 1:9",
+    "book": "1-john",
+    "chapter": 1,
+    "verse": 9,
+    "text": "If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness."
+  },
+  {
+    "reference": "Exodus 20:8",
+    "book": "exodus",
+    "chapter": 20,
+    "verse": 8,
+    "text": "Remember the sabbath day, to keep it holy."
+  },
+  {
+    "reference": "Psalm 121:1-2",
+    "book": "psalms",
+    "chapter": 121,
+    "verse": 1,
+    "text": "I will lift up mine eyes unto the hills, from whence cometh my help. My help cometh from the LORD, which made heaven and earth."
+  },
+  {
+    "reference": "2 Timothy 1:7",
+    "book": "2-timothy",
+    "chapter": 1,
+    "verse": 7,
+    "text": "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind."
+  },
+  {
+    "reference": "Lamentations 3:22-23",
+    "book": "lamentations",
+    "chapter": 3,
+    "verse": 22,
+    "text": "It is of the LORD’s mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness."
+  },
+  {
+    "reference": "Micah 6:8",
+    "book": "micah",
+    "chapter": 6,
+    "verse": 8,
+    "text": "He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?"
+  },
+  {
+    "reference": "John 14:1-3",
+    "book": "john",
+    "chapter": 14,
+    "verse": 1,
+    "text": "Let not your heart be troubled: ye believe in God, believe also in me. In my Father’s house are many mansions: if it were not so, I would have told you. I go to prepare a place for you. And if I go and prepare a place for you, I will come again, and receive you unto myself; that where I am, there ye may be also."
+  },
+  {
+    "reference": "Romans 12:2",
+    "book": "romans",
+    "chapter": 12,
+    "verse": 2,
+    "text": "And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God."
+  },
+  {
+    "reference": "Psalm 34:8",
+    "book": "psalms",
+    "chapter": 34,
+    "verse": 8,
+    "text": "O taste and see that the LORD is good: blessed is the man that trusteth in him."
+  },
+  {
+    "reference": "James 1:5",
+    "book": "james",
+    "chapter": 1,
+    "verse": 5,
+    "text": "If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him."
+  },
+  {
+    "reference": "1 Peter 5:7",
+    "book": "1-peter",
+    "chapter": 5,
+    "verse": 7,
+    "text": "Casting all your care upon him; for he careth for you."
+  },
+  {
+    "reference": "Revelation 21:4",
+    "book": "revelation",
+    "chapter": 21,
+    "verse": 4,
+    "text": "And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away."
+  },
+  {
+    "reference": "Psalm 100:4-5",
+    "book": "psalms",
+    "chapter": 100,
+    "verse": 4,
+    "text": "Enter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name. For the LORD is good; his mercy is everlasting; and his truth endureth to all generations."
+  },
+  {
+    "reference": "Isaiah 26:3",
+    "book": "isaiah",
+    "chapter": 26,
+    "verse": 3,
+    "text": "Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee."
+  },
+  {
+    "reference": "Matthew 5:16",
+    "book": "matthew",
+    "chapter": 5,
+    "verse": 16,
+    "text": "Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven."
+  },
+  {
+    "reference": "2 Corinthians 5:17",
+    "book": "2-corinthians",
+    "chapter": 5,
+    "verse": 17,
+    "text": "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new."
+  },
+  {
+    "reference": "Colossians 3:23",
+    "book": "colossians",
+    "chapter": 3,
+    "verse": 23,
+    "text": "And whatsoever ye do, do it heartily, as to the Lord, and not unto men;"
+  },
+  {
+    "reference": "Psalm 37:4",
+    "book": "psalms",
+    "chapter": 37,
+    "verse": 4,
+    "text": "Delight thyself also in the LORD; and he shall give thee the desires of thine heart."
+  },
+  {
+    "reference": "John 8:12",
+    "book": "john",
+    "chapter": 8,
+    "verse": 12,
+    "text": "Then spake Jesus again unto them, saying, I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life."
+  },
+  {
+    "reference": "Nahum 1:7",
+    "book": "nahum",
+    "chapter": 1,
+    "verse": 7,
+    "text": "The LORD is good, a strong hold in the day of trouble; and he knoweth them that trust in him."
+  },
+  {
+    "reference": "Hebrews 13:8",
+    "book": "hebrews",
+    "chapter": 13,
+    "verse": 8,
+    "text": "Jesus Christ the same yesterday, and to day, and for ever."
+  },
+  {
+    "reference": "Psalm 51:10",
+    "book": "psalms",
+    "chapter": 51,
+    "verse": 10,
+    "text": "Create in me a clean heart, O God; and renew a right spirit within me."
+  },
+  {
+    "reference": "Isaiah 58:13-14",
+    "book": "isaiah",
+    "chapter": 58,
+    "verse": 13,
+    "text": "If thou turn away thy foot from the sabbath, from doing thy pleasure on my holy day; and call the sabbath a delight, the holy of the LORD, honourable; and shalt honour him, not doing thine own ways, nor finding thine own pleasure, nor speaking thine own words: Then shalt thou delight thyself in the LORD; and I will cause thee to ride upon the high places of the earth, and feed thee with the heritage of Jacob thy father: for the mouth of the LORD hath spoken it."
+  },
+  {
+    "reference": "1 Thessalonians 5:16-18",
+    "book": "1-thessalonians",
+    "chapter": 5,
+    "verse": 16,
+    "text": "Rejoice evermore. Pray without ceasing. In every thing give thanks: for this is the will of God in Christ Jesus concerning you."
+  },
+  {
+    "reference": "Proverbs 18:10",
+    "book": "proverbs",
+    "chapter": 18,
+    "verse": 10,
+    "text": "The name of the LORD is a strong tower: the righteous runneth into it, and is safe."
+  },
+  {
+    "reference": "John 15:5",
+    "book": "john",
+    "chapter": 15,
+    "verse": 5,
+    "text": "I am the vine, ye are the branches: He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing."
+  },
+  {
+    "reference": "Romans 5:8",
+    "book": "romans",
+    "chapter": 5,
+    "verse": 8,
+    "text": "But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us."
+  },
+  {
+    "reference": "Psalm 91:1-2",
+    "book": "psalms",
+    "chapter": 91,
+    "verse": 1,
+    "text": "He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty. I will say of the LORD, He is my refuge and my fortress: my God; in him will I trust."
+  },
+  {
+    "reference": "Matthew 28:19-20",
+    "book": "matthew",
+    "chapter": 28,
+    "verse": 19,
+    "text": "Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost: Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen."
+  },
+  {
+    "reference": "Zephaniah 3:17",
+    "book": "zephaniah",
+    "chapter": 3,
+    "verse": 17,
+    "text": "The LORD thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing."
+  },
+  {
+    "reference": "Titus 2:13",
+    "book": "titus",
+    "chapter": 2,
+    "verse": 13,
+    "text": "Looking for that blessed hope, and the glorious appearing of the great God and our Saviour Jesus Christ;"
+  },
+  {
+    "reference": "Psalm 133:1",
+    "book": "psalms",
+    "chapter": 133,
+    "verse": 1,
+    "text": "Behold, how good and how pleasant it is for brethren to dwell together in unity!"
+  },
+  {
+    "reference": "1 John 4:19",
+    "book": "1-john",
+    "chapter": 4,
+    "verse": 19,
+    "text": "We love him, because he first loved us."
+  },
+  {
+    "reference": "Isaiah 53:5",
+    "book": "isaiah",
+    "chapter": 53,
+    "verse": 5,
+    "text": "But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed."
+  },
+  {
+    "reference": "Acts 1:8",
+    "book": "acts",
+    "chapter": 1,
+    "verse": 8,
+    "text": "But ye shall receive power, after that the Holy Ghost is come upon you: and ye shall be witnesses unto me both in Jerusalem, and in all Judaea, and in Samaria, and unto the uttermost part of the earth."
+  },
+  {
+    "reference": "Psalm 118:24",
+    "book": "psalms",
+    "chapter": 118,
+    "verse": 24,
+    "text": "This is the day which the LORD hath made; we will rejoice and be glad in it."
+  },
+  {
+    "reference": "Hebrews 4:9",
+    "book": "hebrews",
+    "chapter": 4,
+    "verse": 9,
+    "text": "There remaineth therefore a rest to the people of God."
+  },
+  {
+    "reference": "Malachi 3:10",
+    "book": "malachi",
+    "chapter": 3,
+    "verse": 10,
+    "text": "Bring ye all the tithes into the storehouse, that there may be meat in mine house, and prove me now herewith, saith the LORD of hosts, if I will not open you the windows of heaven, and pour you out a blessing, that there shall not be room enough to receive it."
+  },
+  {
+    "reference": "Revelation 14:12",
+    "book": "revelation",
+    "chapter": 14,
+    "verse": 12,
+    "text": "Here is the patience of the saints: here are they that keep the commandments of God, and the faith of Jesus."
+  },
+  {
+    "reference": "John 10:10",
+    "book": "john",
+    "chapter": 10,
+    "verse": 10,
+    "text": "The thief cometh not, but for to steal, and to kill, and to destroy: I am come that they might have life, and that they might have it more abundantly."
+  },
+  {
+    "reference": "Deuteronomy 31:6",
+    "book": "deuteronomy",
+    "chapter": 31,
+    "verse": 6,
+    "text": "Be strong and of a good courage, fear not, nor be afraid of them: for the LORD thy God, he it is that doth go with thee; he will not fail thee, nor forsake thee."
+  },
+  {
+    "reference": "Psalm 90:12",
+    "book": "psalms",
+    "chapter": 90,
+    "verse": 12,
+    "text": "So teach us to number our days, that we may apply our hearts unto wisdom."
+  },
+  {
+    "reference": "Ephesians 6:10-11",
+    "book": "ephesians",
+    "chapter": 6,
+    "verse": 10,
+    "text": "Finally, my brethren, be strong in the Lord, and in the power of his might. Put on the whole armour of God, that ye may be able to stand against the wiles of the devil."
+  },
+  {
+    "reference": "Revelation 22:20",
+    "book": "revelation",
+    "chapter": 22,
+    "verse": 20,
+    "text": "He which testifieth these things saith, Surely I come quickly. Amen. Even so, come, Lord Jesus."
+  }
+]

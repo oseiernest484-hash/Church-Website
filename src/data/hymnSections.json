@@ -1,0 +1,374 @@
+[
+ {
+  "name": "Adoration and Praise",
+  "from": 1,
+  "to": 38,
+  "theme": "Praise"
+ },
+ {
+  "name": "Morning Worship",
+  "from": 39,
+  "to": 45,
+  "theme": "Worship"
+ },
+ {
+  "name": "Evening Worship",
+  "from": 46,
+  "to": 58,
+  "theme": "Worship"
+ },
+ {
+  "name": "Opening of Worship",
+  "from": 59,
+  "to": 63,
+  "theme": "Worship"
+ },
+ {
+  "name": "Close of Worship",
+  "from": 64,
+  "to": 69,
+  "theme": "Worship"
+ },
+ {
+  "name": "Trinity",
+  "from": 70,
+  "to": 73,
+  "theme": "Worship"
+ },
+ {
+  "name": "Love of God",
+  "from": 74,
+  "to": 81,
+  "theme": "Grace"
+ },
+ {
+  "name": "Majesty and Power of God",
+  "from": 82,
+  "to": 91,
+  "theme": "Praise"
+ },
+ {
+  "name": "Power of God in Nature",
+  "from": 92,
+  "to": 98,
+  "theme": "Praise"
+ },
+ {
+  "name": "Faithfulness of God",
+  "from": 99,
+  "to": 104,
+  "theme": "Faith"
+ },
+ {
+  "name": "Grace and Mercy of God",
+  "from": 105,
+  "to": 114,
+  "theme": "Grace"
+ },
+ {
+  "name": "First Advent",
+  "from": 115,
+  "to": 117,
+  "theme": "Hope"
+ },
+ {
+  "name": "Birth",
+  "from": 118,
+  "to": 143,
+  "theme": "Praise"
+ },
+ {
+  "name": "Life and Ministry",
+  "from": 144,
+  "to": 153,
+  "theme": "Christian Living"
+ },
+ {
+  "name": "Sufferings and Death",
+  "from": 154,
+  "to": 164,
+  "theme": "Grace"
+ },
+ {
+  "name": "Resurrection and Ascension",
+  "from": 165,
+  "to": 176,
+  "theme": "Hope"
+ },
+ {
+  "name": "Priesthood",
+  "from": 177,
+  "to": 180,
+  "theme": "Grace"
+ },
+ {
+  "name": "Love of Christ for Us",
+  "from": 181,
+  "to": 199,
+  "theme": "Grace"
+ },
+ {
+  "name": "Second Advent",
+  "from": 200,
+  "to": 221,
+  "theme": "Second Coming"
+ },
+ {
+  "name": "Kingdom and Reign",
+  "from": 222,
+  "to": 227,
+  "theme": "Second Coming"
+ },
+ {
+  "name": "Glory and Praise",
+  "from": 228,
+  "to": 256,
+  "theme": "Praise"
+ },
+ {
+  "name": "Holy Spirit",
+  "from": 257,
+  "to": 270,
+  "theme": "Prayer"
+ },
+ {
+  "name": "Holy Scripture",
+  "from": 271,
+  "to": 278,
+  "theme": "Faith"
+ },
+ {
+  "name": "Invitation",
+  "from": 279,
+  "to": 290,
+  "theme": "Grace"
+ },
+ {
+  "name": "Repentance",
+  "from": 291,
+  "to": 296,
+  "theme": "Grace"
+ },
+ {
+  "name": "Forgiveness",
+  "from": 297,
+  "to": 300,
+  "theme": "Grace"
+ },
+ {
+  "name": "Consecration",
+  "from": 301,
+  "to": 331,
+  "theme": "Christian Living"
+ },
+ {
+  "name": "Baptism",
+  "from": 332,
+  "to": 333,
+  "theme": "Christian Living"
+ },
+ {
+  "name": "Salvation and Redemption",
+  "from": 334,
+  "to": 343,
+  "theme": "Grace"
+ },
+ {
+  "name": "Community in Christ",
+  "from": 344,
+  "to": 354,
+  "theme": "Christian Living"
+ },
+ {
+  "name": "Mission of the Church",
+  "from": 355,
+  "to": 375,
+  "theme": "Christian Living"
+ },
+ {
+  "name": "Church Dedication",
+  "from": 376,
+  "to": 376,
+  "theme": "Worship"
+ },
+ {
+  "name": "Ordination",
+  "from": 377,
+  "to": 378,
+  "theme": "Christian Living"
+ },
+ {
+  "name": "Child Dedication",
+  "from": 379,
+  "to": 379,
+  "theme": "Christian Living"
+ },
+ {
+  "name": "Sabbath",
+  "from": 380,
+  "to": 395,
+  "theme": "Sabbath"
+ },
+ {
+  "name": "Communion",
+  "from": 396,
+  "to": 411,
+  "theme": "Worship"
+ },
+ {
+  "name": "Law and Grace",
+  "from": 412,
+  "to": 412,
+  "theme": "Grace"
+ },
+ {
+  "name": "Spiritual Gifts",
+  "from": 413,
+  "to": 414,
+  "theme": "Christian Living"
+ },
+ {
+  "name": "Judgment",
+  "from": 415,
+  "to": 417,
+  "theme": "Second Coming"
+ },
+ {
+  "name": "Resurrection of the Saints",
+  "from": 418,
+  "to": 419,
+  "theme": "Hope"
+ },
+ {
+  "name": "Eternal Life",
+  "from": 420,
+  "to": 437,
+  "theme": "Hope"
+ },
+ {
+  "name": "Early Advent",
+  "from": 438,
+  "to": 454,
+  "theme": "Second Coming"
+ },
+ {
+  "name": "Our Love for God",
+  "from": 455,
+  "to": 460,
+  "theme": "Christian Living"
+ },
+ {
+  "name": "Joy and Peace",
+  "from": 461,
+  "to": 471,
+  "theme": "Hope"
+ },
+ {
+  "name": "Hope and Comfort",
+  "from": 472,
+  "to": 477,
+  "theme": "Hope"
+ },
+ {
+  "name": "Meditation and Prayer",
+  "from": 478,
+  "to": 505,
+  "theme": "Prayer"
+ },
+ {
+  "name": "Faith and Trust",
+  "from": 506,
+  "to": 535,
+  "theme": "Faith"
+ },
+ {
+  "name": "Guidance",
+  "from": 536,
+  "to": 555,
+  "theme": "Prayer"
+ },
+ {
+  "name": "Thankfulness",
+  "from": 556,
+  "to": 566,
+  "theme": "Thanksgiving"
+ },
+ {
+  "name": "Humility",
+  "from": 567,
+  "to": 570,
+  "theme": "Christian Living"
+ },
+ {
+  "name": "Loving Service",
+  "from": 571,
+  "to": 584,
+  "theme": "Christian Living"
+ },
+ {
+  "name": "Love for One Another",
+  "from": 585,
+  "to": 589,
+  "theme": "Christian Living"
+ },
+ {
+  "name": "Obedience",
+  "from": 590,
+  "to": 591,
+  "theme": "Christian Living"
+ },
+ {
+  "name": "Watchfulness",
+  "from": 592,
+  "to": 605,
+  "theme": "Second Coming"
+ },
+ {
+  "name": "Christian Warfare",
+  "from": 606,
+  "to": 619,
+  "theme": "Faith"
+ },
+ {
+  "name": "Pilgrimage",
+  "from": 620,
+  "to": 633,
+  "theme": "Hope"
+ },
+ {
+  "name": "Stewardship",
+  "from": 634,
+  "to": 641,
+  "theme": "Thanksgiving"
+ },
+ {
+  "name": "Health and Wholeness",
+  "from": 642,
+  "to": 644,
+  "theme": "Christian Living"
+ },
+ {
+  "name": "Love of Country",
+  "from": 645,
+  "to": 649,
+  "theme": "Thanksgiving"
+ },
+ {
+  "name": "Love in the Home",
+  "from": 650,
+  "to": 655,
+  "theme": "Christian Living"
+ },
+ {
+  "name": "Marriage",
+  "from": 656,
+  "to": 659,
+  "theme": "Christian Living"
+ },
+ {
+  "name": "Sentences and Responses",
+  "from": 660,
+  "to": 695,
+  "theme": "Worship"
+ }
+]

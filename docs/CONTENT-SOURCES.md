@@ -1,0 +1,36 @@
+# Content sources and permissions
+
+## Bible
+
+| Text | Status | Source |
+| --- | --- | --- |
+| King James Version (1769) | Public domain | [thiagobodruk/bible](https://github.com/thiagobodruk/bible), compared verse by verse with [scrollmapper/bible_databases](https://github.com/scrollmapper/bible_databases). Marginal notes that had slipped into some verses were removed |
+| Berean Standard Bible | Public domain since 30 April 2023 ([statement](https://berean.bible/licensing.htm)) | scrollmapper/bible_databases |
+
+Both files contain 66 books and 31,102 verse positions. The Berean Standard Bible leaves 16 of them empty on purpose, because it does not include those verses in its main text.
+
+In some countries, including the United Kingdom, the Crown holds printing rights to the King James Version.
+
+## Hymns
+
+- Numbers and titles of the 1985 Seventh-day Adventist Hymnal are listed as an index. Section names and number ranges follow the hymnal's own contents.
+- Words are shown for 34 hymns by authors who died more than 70 years ago, first published before 1929. They come from traditional texts and may differ slightly from the printed hymnal.
+- No other words are included. Do not add any without checking the copyright.
+
+## Music and video in `public/media`
+
+All of it was made by computer for this project, as playback demonstrations. The tunes are in the public domain: Hymn to Joy, Old Hundredth, New Britain and China.
+
+## Photographs
+
+All photographs come from Unsplash under the [Unsplash License](https://unsplash.com/license). Photographer and page are recorded in `src/data/photos.json` and shown on the website. Most were taken by West Kenya Union Conference Adventist Media. None shows SDA Santasi.
+
+## Adventist beliefs and history
+
+The belief summaries were written for this website. The [official wording](https://www.adventist.org/beliefs/) should be used for teaching. The dates on the About page are linked to their sources there.
+
+**Please ask the pastor or an elder to review the beliefs, stewardship and visitor pages before the website is announced.**
+
+## Fonts
+
+Gentium Book Plus and Source Sans 3, both under the SIL Open Font License.

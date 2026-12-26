@@ -1,0 +1,14 @@
+{
+  "name": "SDA Santasi",
+  "short_name": "SDA Santasi",
+  "description": "Seventh-day Adventist Church, Santasi, Kumasi",
+  "start_url": ".",
+  "scope": ".",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#14492f",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

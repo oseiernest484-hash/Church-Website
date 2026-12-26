@@ -1,0 +1,79 @@
+[
+  {
+    "id": "news-1",
+    "slug": "website-preview",
+    "headline": "Sample: Our new website is being prepared",
+    "date": "sample:-2",
+    "category": "Latest News",
+    "photo": "laptops",
+    "author": "Communication Ministries",
+    "excerpt": "The Bible and hymn tools already work. Church details are being gathered and approved.",
+    "body": [
+      "This sample article shows how church news will look. The headline, photograph, date, ministry and text can all be changed.",
+      "The Online Bible and the SDA Hymnal index on this site are working tools that you can use today. Service times, contact details, leaders and events will appear once the church has approved them."
+    ],
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "news-2",
+    "slug": "sample-church-announcement",
+    "headline": "Sample: A church announcement",
+    "date": "sample:-5",
+    "category": "Church Announcements",
+    "photo": "handsRaised",
+    "author": "Church Clerk",
+    "excerpt": "Announcements read on Sabbath can also be posted here, so members can find them during the week.",
+    "body": [
+      "This is a sample announcement. A real one might share a notice from the church board, a change to the worship programme or a call for volunteers.",
+      "Keep each announcement short, and say what is happening, when, where and whom to contact."
+    ],
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "news-3",
+    "slug": "sample-ministry-update",
+    "headline": "Sample: A ministry update",
+    "date": "sample:-9",
+    "category": "Ministry Updates",
+    "photo": "women",
+    "author": "Women’s Ministries",
+    "excerpt": "Ministries can report on what they have done and what comes next.",
+    "body": [
+      "This is a sample ministry update. Use this category for reports, thanks and plans from the ministries of the church."
+    ],
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "news-4",
+    "slug": "sample-special-programme",
+    "headline": "Sample: A special programme",
+    "date": "sample:-16",
+    "category": "Special Programmes",
+    "photo": "choir",
+    "author": "Music and Choir Ministries",
+    "excerpt": "Use this category for concerts, weeks of prayer and anniversaries.",
+    "body": [
+      "This is a sample article about a special programme. When an event has a date, add it to the Events page as well so that it appears in the calendar."
+    ],
+    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "news-5",
+    "slug": "sample-community-activity",
+    "headline": "Sample: A community activity",
+    "date": "sample:-24",
+    "category": "Community Activities",
+    "photo": "garden",
+    "author": "Community Services",
+    "excerpt": "Stories of service help neighbours see what the church does.",
+    "body": [
+      "This is a sample story about community service. Ask for permission before naming people or publishing their photographs, especially children."
+    ],
+    "isSample": true,
+    "status": "published"
+  }
+]

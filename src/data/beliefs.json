@@ -1,0 +1,200 @@
+[
+  {
+    "category": "God",
+    "beliefs": [
+      {
+        "number": 1,
+        "title": "Holy Scriptures",
+        "summary": "The Old and New Testaments are God’s written Word and the standard by which every teaching is tested.",
+        "reference": "2 Timothy 3:16-17"
+      },
+      {
+        "number": 2,
+        "title": "The Trinity",
+        "summary": "There is one God: Father, Son and Holy Spirit, three Persons who are together eternal.",
+        "reference": "Matthew 28:19"
+      },
+      {
+        "number": 3,
+        "title": "God the Father",
+        "summary": "The Father is the Creator and Sustainer of all things, just and holy, merciful and full of love.",
+        "reference": "John 3:16"
+      },
+      {
+        "number": 4,
+        "title": "God the Son",
+        "summary": "Jesus is truly God and became truly human. He lived, died, rose again and will return.",
+        "reference": "John 1:1-14"
+      },
+      {
+        "number": 5,
+        "title": "God the Holy Spirit",
+        "summary": "The Spirit draws people to God, renews their lives and gives gifts to the church.",
+        "reference": "John 14:16-17"
+      }
+    ]
+  },
+  {
+    "category": "Humanity",
+    "beliefs": [
+      {
+        "number": 6,
+        "title": "Creation",
+        "summary": "God made the heavens and the earth. He completed His work in six days and rested on the seventh.",
+        "reference": "Genesis 1:1-31"
+      },
+      {
+        "number": 7,
+        "title": "Nature of Humanity",
+        "summary": "People were made in God’s image as a unity of body, mind and spirit. Sin damaged that image, and Christ restores it.",
+        "reference": "Genesis 1:26-28"
+      }
+    ]
+  },
+  {
+    "category": "Salvation",
+    "beliefs": [
+      {
+        "number": 8,
+        "title": "The Great Controversy",
+        "summary": "All humanity is caught up in the conflict between Christ and Satan over the character and law of God.",
+        "reference": "Revelation 12:7-9"
+      },
+      {
+        "number": 9,
+        "title": "The Life, Death and Resurrection of Christ",
+        "summary": "In Christ’s perfect life, His death and His resurrection, God provided the only means of atonement for sin.",
+        "reference": "1 Corinthians 15:3-4"
+      },
+      {
+        "number": 10,
+        "title": "The Experience of Salvation",
+        "summary": "We are saved by grace through faith. The Spirit leads us to repent, trust Christ and live a new life.",
+        "reference": "Ephesians 2:8-10"
+      },
+      {
+        "number": 11,
+        "title": "Growing in Christ",
+        "summary": "Jesus has defeated the powers of evil. Believers grow daily through prayer, Scripture, worship and service.",
+        "reference": "Colossians 2:6-7"
+      }
+    ]
+  },
+  {
+    "category": "Church",
+    "beliefs": [
+      {
+        "number": 12,
+        "title": "The Church",
+        "summary": "The church is the community of believers who confess Jesus as Lord and join in worship, fellowship and mission.",
+        "reference": "Ephesians 2:19-22"
+      },
+      {
+        "number": 13,
+        "title": "The Remnant and Its Mission",
+        "summary": "In the last days God calls a people to keep His commandments, hold the faith of Jesus and announce His coming.",
+        "reference": "Revelation 14:6-12"
+      },
+      {
+        "number": 14,
+        "title": "Unity in the Body of Christ",
+        "summary": "The church is one body with many members. Differences of race, culture, language and wealth must not divide it.",
+        "reference": "Galatians 3:26-29"
+      },
+      {
+        "number": 15,
+        "title": "Baptism",
+        "summary": "Baptism by immersion confesses faith in the death and resurrection of Jesus and marks the start of a new life.",
+        "reference": "Romans 6:3-4"
+      },
+      {
+        "number": 16,
+        "title": "The Lord’s Supper",
+        "summary": "Believers share the bread and the cup in memory of Jesus. Foot washing prepares hearts through humility.",
+        "reference": "1 Corinthians 11:23-26"
+      }
+    ]
+  },
+  {
+    "category": "Daily Living",
+    "beliefs": [
+      {
+        "number": 17,
+        "title": "Spiritual Gifts and Ministries",
+        "summary": "God gives every member gifts to use in loving service to the church and to humanity.",
+        "reference": "1 Corinthians 12:4-11"
+      },
+      {
+        "number": 18,
+        "title": "The Gift of Prophecy",
+        "summary": "Adventists believe this gift was shown in the ministry of Ellen G. White. Her writings are valued for guidance, and the Bible remains the standard.",
+        "reference": "Joel 2:28-29"
+      },
+      {
+        "number": 19,
+        "title": "The Law of God",
+        "summary": "The Ten Commandments express God’s love and His will. Obedience is the fruit of salvation, not its cause.",
+        "reference": "Exodus 20:1-17"
+      },
+      {
+        "number": 20,
+        "title": "The Sabbath",
+        "summary": "The seventh day is God’s gift of rest, worship and fellowship, kept from sunset on Friday to sunset on Saturday.",
+        "reference": "Exodus 20:8-11"
+      },
+      {
+        "number": 21,
+        "title": "Stewardship",
+        "summary": "Time, abilities, possessions and the earth belong to God, and He trusts us to manage them faithfully.",
+        "reference": "Malachi 3:8-10"
+      },
+      {
+        "number": 22,
+        "title": "Christian Behaviour",
+        "summary": "Faith shapes how we eat, dress, rest and entertain ourselves. Our bodies are temples of the Holy Spirit.",
+        "reference": "1 Corinthians 6:19-20"
+      },
+      {
+        "number": 23,
+        "title": "Marriage and the Family",
+        "summary": "God established marriage in Eden as a lifelong union of a man and a woman in loving companionship.",
+        "reference": "Genesis 2:18-25"
+      }
+    ]
+  },
+  {
+    "category": "Restoration",
+    "beliefs": [
+      {
+        "number": 24,
+        "title": "Christ’s Ministry in the Heavenly Sanctuary",
+        "summary": "Christ ministers for us in heaven as our High Priest. In 1844 He began the last phase of this work, which includes a judgment before His return.",
+        "reference": "Hebrews 8:1-2"
+      },
+      {
+        "number": 25,
+        "title": "The Second Coming of Christ",
+        "summary": "Jesus will return in person, visibly and for the whole world to see. His coming is near, but no one knows the day.",
+        "reference": "1 Thessalonians 4:16-17"
+      },
+      {
+        "number": 26,
+        "title": "Death and Resurrection",
+        "summary": "Death is like an unconscious sleep until the resurrection, when Christ gives eternal life to the redeemed.",
+        "reference": "Ecclesiastes 9:5-6"
+      },
+      {
+        "number": 27,
+        "title": "The Millennium and the End of Sin",
+        "summary": "The redeemed live with Christ in heaven for a thousand years. Afterwards sin and sinners are no more.",
+        "reference": "Revelation 20:1-6"
+      },
+      {
+        "number": 28,
+        "title": "The New Earth",
+        "summary": "God will make all things new. The redeemed will live with Him for ever on an earth free from pain and death.",
+        "reference": "Revelation 21:1-5"
+      }
+    ]
+  }
+]
