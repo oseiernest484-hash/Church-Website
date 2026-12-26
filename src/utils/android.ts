@@ -8,6 +8,8 @@ interface AndroidBridge {
   share(title: string, text: string): void
   copy(text: string): void
   saveFile(name: string, mimeType: string, text: string): void
+  /** Copies a file that is part of the app to a place the person chooses. */
+  saveAsset?(path: string, name: string, mimeType: string): void
 }
 declare global {
   interface Window {

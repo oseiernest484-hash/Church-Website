@@ -3,7 +3,7 @@ import { Link, useSearchParams } from 'react-router-dom'
 import { Heart, Music2, ScrollText } from 'lucide-react'
 import seo from '../data/seo.json'
 import { useDebounced, useLocalStorage, usePageMeta } from '../hooks'
-import { hymns, hymnSections, hymnThemes } from '../services/hymns'
+import { hymns, hymnSections, hymnText, hymnThemes } from '../services/hymns'
 import { cx, matches, plural } from '../utils'
 import { EmptyState, PageHeader, ResultCount, SearchField, SelectField } from '../components/ui'
 
@@ -35,7 +35,7 @@ export default function Hymns() {
       .filter((h) =>
         (theme === 'All' || h.theme === theme) && (section === 'All' || h.section === section) &&
         (show !== 'favourites' || favourites.includes(h.number)) && (show !== 'words' || h.detail) && (show !== 'audio' || h.detail?.audio) &&
-        (number ? String(h.number).startsWith(String(Number(number))) : matches(q, h.title, h.detail?.author)))
+        (number ? String(h.number).startsWith(String(Number(number))) : matches(q, hymnText(h))))
       .sort((a, b) => (number ? Number(b.number === Number(number)) - Number(a.number === Number(number)) || a.number - b.number : a.number - b.number))
   }, [q, theme, section, show, favourites])
 
@@ -43,10 +43,10 @@ export default function Hymns() {
 
   return (
     <>
-      <PageHeader title="SDA Hymns" intro="Find any of the 695 hymns in the Seventh-day Adventist Hymnal (1985)." photo="handUp" compact />
+      <PageHeader title="SDA Hymns" intro="Find any of the 695 hymns in the Seventh-day Adventist Hymnal (1985)." photo="choirProcession" compact />
       <div className="border-b border-line bg-mist py-7">
         <div className="wrap grid gap-4 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1.300fr_1.200fr]">
-          <SearchField value={query} onChange={(v) => { setQuery(v); setLimit(PAGE) }} label="Hymn number or title" placeholder="524 or Amazing Grace" />
+          <SearchField value={query} onChange={(v) => { setQuery(v); setLimit(PAGE) }} label="Hymn number, title or words" placeholder="524 or Amazing Grace" />
           <SelectField label="Theme" value={theme} onChange={(v) => set('theme', v, 'All')} options={['All', ...hymnThemes]} />
           <SelectField label="Hymnal section" value={section} onChange={(v) => set('section', v, 'All')} options={['All', ...hymnSections.filter((s) => theme === 'All' || s.theme === theme).map((s) => s.name)]} />
           <SelectField label="Show" value={show} onChange={(v) => set('show', v, 'all')} options={[{ value: 'all', label: 'All hymns' }, { value: 'favourites', label: 'My favourites' }, { value: 'words', label: 'Hymns with words' }, { value: 'audio', label: 'Hymns with audio' }]} />

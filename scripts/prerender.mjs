@@ -24,7 +24,7 @@ const add = (path, title, description, indexed = true) => pages.set(path, { titl
 
 for (const [path, [title, description]] of Object.entries(json('seo'))) add(path, title, description)
 const records = [['ministries', 'name', 'summary'], ['sermons', 'title', 'description'], ['chorals', 'title', 'description'], ['events', 'title', 'description'], ['news', 'headline', 'excerpt']]
-for (const [file, title, text] of records) for (const r of json(file)) if (r.status === 'published') add(`/${file}/${r.slug}`, r[title], r[text], !r.isSample)
+for (const [file, title, text] of records) for (const r of json(file)) if (r.status === 'published') add(`/${file}/${r.slug}`, file === 'sermons' ? `${r[title]}, ${new Date(r.date).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}` : r[title], r[text], !r.isSample)
 const sections = json('hymnSections')
 for (const [n, title] of json('hymnIndex')) add(`/hymns/${n}`, `${n}. ${title}, SDA Hymnal`, `Hymn ${n} in the Seventh-day Adventist Hymnal: ${title}. Section: ${sections.find((s) => n >= s.from && n <= s.to).name}.`)
 for (const b of json('bibleBooks')) {

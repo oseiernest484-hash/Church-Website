@@ -6,15 +6,18 @@ The website of the Seventh-day Adventist Church, Santasi, Kumasi, Ghana.
 
 Built with React, TypeScript, Vite, Tailwind CSS and Lucide icons. It is a static website hosted free on GitHub Pages. It has no server, database, sign-in, tracking or payments.
 
-> **This is a preview.** Sermons, events, news, recordings and photographs are samples and are labelled as samples. Church details that have not been supplied show as "To be confirmed".
+> **This is a preview.** Church details that have not been supplied, such as the address, phone number and leaders' names, show as "To be confirmed".
 
 ## What works today
 
 | Section | Status |
 | --- | --- |
 | Online Bible | Complete Bibles in Asante Twi and English (KJV, BSB, ASV and YLT), with search, bookmarks, favourites, notes, progress and a one-year plan |
-| SDA Hymns | All 695 hymn numbers and titles. Words for 34 hymns in the public domain. Four demonstration tunes |
-| Chorals, Sermons, Events, News, Gallery | Working pages with sample content |
+| SDA Hymns | All 695 hymn numbers and titles. Words for 34 hymns in the public domain. Four practice tunes |
+| Live | The YouTube livestream, its schedule and past recordings |
+| Bible tools | Two translations side by side, highlighting, notes and six reading plans |
+| Sermons, Chorals, Gallery | Recordings from the church's YouTube channel, practice tunes with sheet music, and photographs from 2024 |
+| Events, News | The weekly programme, and events named on the YouTube channel |
 | Sabbath times | Sunset is calculated for Kumasi every week |
 | Prayer, visitor and contact forms | They prepare a message to copy. **They do not send or store anything** |
 | Dashboard (`/admin`) | A demonstration without security. Changes disappear on reload |
@@ -93,20 +96,17 @@ When the details are ready, set `"isPreview": false` to remove the banner.
 
 When you add a real record:
 
-- Write the date as `"2027-01-16"`. The `"sample:+9"` form is only for samples, whose dates move automatically.
-- Remove `"isSample": true`.
+- Write the date as `"2027-01-16"`. A weekly programme uses `"weekly:6"` with `"weekday": 6` (0 is Sunday, 6 is Saturday).
 - Give it a unique `id` and `slug`. The slug becomes the web address.
 - Use `"status": "draft"` to keep it off the website.
 
-### Add a YouTube sermon
+### Add a recording from YouTube
 
-Copy the code after `v=` in the YouTube link:
+The Live page always plays the newest video by itself. To list a service on the Sermons page, copy a record in `src/data/sermons.json` and change `id`, `slug`, `title`, `date`, `duration` and `videoId` (the part after `v=` in the YouTube address). A new `playlist` name starts a new playlist. Videos in the gallery work the same way, in `src/data/gallery.json`.
 
-```json
-"media": { "type": "youtube", "videoId": "PASTE_CODE_HERE" }
-```
+### Add music
 
-For your own files, place them in `public/media` and use `{ "type": "audio", "src": "media/file.mp3" }` or `{ "type": "video", "src": "media/file.mp4" }`. Keep files under 25 MB. YouTube is better for full sermons.
+Add a record to `src/data/chorals.json`. `language`, `arranger` and `author` are searched. Put sheet music in `public/sheet-music/` and name it in `sheetMusic`. Publish only music that the church has permission to share.
 
 ### Replace the photographs
 
@@ -168,7 +168,8 @@ Pages read content through `useCollection`, which uses the `ContentRepository` i
 - Forms cannot send messages until the church approves an email address or WhatsApp number, or a backend is added.
 - The dashboard is open to anyone who finds it and cannot save. It is kept out of search engines, but that is not protection.
 - Bible notes and favourites stay in one browser and are lost if its data is cleared.
-- Demonstration photographs load from Unsplash, so they need an internet connection to a third party.
+- A few general photographs load from Unsplash, and video pictures load from YouTube, so they need an internet connection.
+- New videos are not added to the Sermons page automatically. The website has no server that could check YouTube.
 - Hymn themes were grouped for this website. The hymnal's own sections are also shown.
 - Sunset times are calculated and may differ from official times by a minute or two.
 - The website is in English only. The fonts already support Twi letters.

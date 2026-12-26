@@ -4,6 +4,7 @@ import seo from '../data/seo.json'
 import { site } from '../data'
 import { usePageMeta } from '../hooks'
 import { MessageForm } from '../components/MessageForm'
+import { WeeklyProgramme } from '../components/WeeklyProgramme'
 import { Photo, PhotoCredit } from '../components/Photo'
 import { SabbathPanel } from '../components/SabbathPanel'
 import { PageHeader, Section, Tbc, Value } from '../components/ui'
@@ -29,7 +30,7 @@ export default function Visit() {
   const { contact } = site
   return (
     <>
-      <PageHeader title="Visit Our Church" intro="Akwaaba! We would love to meet you. Here is what a first visit is like." photo="embrace">
+      <PageHeader title="Visit Our Church" intro="Akwaaba! We would love to meet you. Here is what a first visit is like." photo="womenInWorship">
         <div className="flex flex-wrap gap-3"><a href="#directions" className="btn btn-gold">Find the church</a><a href="#tell-us" className="btn btn-line-light">Tell us you are coming</a></div>
       </PageHeader>
       <Section>
@@ -42,9 +43,8 @@ export default function Visit() {
           </div>
           <div className="space-y-6">
             <SabbathPanel />
-            <dl className="card divide-y divide-line px-6">
-              {site.services.slice(0, 4).map((s) => <div key={s.name} className="flex flex-wrap items-center justify-between gap-x-4 py-3.5"><dt className="font-semibold">{s.name}{s.day && <span className="block font-normal text-muted">{s.day}</span>}</dt><dd><Value of={s.time} /></dd></div>)}
-            </dl>
+            <h2 className="text-2xl">Our week</h2>
+            <WeeklyProgramme />
           </div>
         </div>
       </Section>

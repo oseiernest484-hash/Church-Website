@@ -1,4 +1,4 @@
-import { categories, photos } from '../../data'
+import { categories, musicLanguages, photos } from '../../data'
 import type { CollectionName } from '../../types'
 
 export interface AdminField {
@@ -46,6 +46,8 @@ export const collections: Record<CollectionName, AdminCollection> = {
       { name: 'date', label: 'Date', type: 'date', required: true },
       { name: 'bibleText', label: 'Bible text', type: 'text', help: 'For example, John 3:16.' },
       { name: 'category', label: 'Category', type: 'select', options: categories.sermons, required: true },
+      { name: 'playlist', label: 'Playlist', type: 'text', help: 'For example, Sabbath Worship. A new name starts a new playlist.' },
+      { name: 'duration', label: 'Length', type: 'text', help: 'For example, 1:04:18.' },
       { name: 'description', label: 'Description', type: 'textarea', required: true }, media, photo,
       { name: 'featured', label: 'Feature this sermon', type: 'checkbox' },
     ],
@@ -56,6 +58,11 @@ export const collections: Record<CollectionName, AdminCollection> = {
       { name: 'title', label: 'Title', type: 'text', required: true },
       { name: 'performer', label: 'Performed by', type: 'text', required: true },
       { name: 'composer', label: 'Composer', type: 'text', help: 'Leave empty until verified.' },
+      { name: 'arranger', label: 'Arranger', type: 'text' },
+      { name: 'author', label: 'Author of the words', type: 'text' },
+      { name: 'language', label: 'Language', type: 'select', options: musicLanguages },
+      { name: 'sheetMusic', label: 'Sheet music file', type: 'text', help: 'For example, sheet-music/my-song.pdf. Only music that the church may share.' },
+      { name: 'download', label: 'Audio file to download', type: 'text', help: 'For example, media/my-song.mp3.' },
       { name: 'category', label: 'Category', type: 'select', options: categories.chorals, required: true },
       { name: 'date', label: 'Date recorded', type: 'date', required: true },
       { name: 'duration', label: 'Duration', type: 'text', help: 'For example, 4:12.' },
@@ -91,7 +98,9 @@ export const collections: Record<CollectionName, AdminCollection> = {
     name: 'gallery', title: 'Gallery', singular: 'photograph', titleField: 'caption', categoryField: 'category', path: '/gallery', file: 'gallery.json',
     fields: [
       { name: 'caption', label: 'Caption', type: 'text', required: true },
-      { name: 'category', label: 'Category', type: 'select', options: categories.gallery, required: true }, photo,
+      { name: 'category', label: 'Category', type: 'select', options: categories.gallery, required: true },
+      { name: 'album', label: 'Album', type: 'text', help: 'A new name starts a new album.' },
+      { name: 'videoId', label: 'YouTube video ID', type: 'text', help: 'Only for videos. It is the part after v= in the address.' }, photo,
     ],
   },
 }

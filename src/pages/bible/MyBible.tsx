@@ -5,8 +5,9 @@ import seo from '../../data/seo.json'
 import { usePageMeta } from '../../hooks'
 import { useBibleData } from '../../hooks/useBibleData'
 import { bookBySlug, books, chapterPath, refLabel, versions } from '../../services/bible'
+import { cx } from '../../utils'
 import { Notice } from '../../components/ui'
-import { BibleTabs, StorageNote } from './shared'
+import { BibleTabs, highlightClass, StorageNote } from './shared'
 
 const label = (slug: string, chapter: number, verse?: number) => refLabel(bookBySlug(slug)!, chapter, verse)
 
@@ -47,6 +48,15 @@ export default function MyBible() {
               <li key={`${f.slug}${f.chapter}:${f.verse}`} className="flex gap-3 border-b border-line py-4">
                 <div className="flex-1"><Link className="link" to={chapterPath(f.slug, f.chapter, f.verse, f.version)}>{refLabel(bookBySlug(f.slug)!, f.chapter, f.verse, undefined, f.version)}</Link> <span className="text-muted">({versions[f.version].short})</span><p lang={versions[f.version].lang} className="scripture mt-1">{f.text}</p></div>
                 <Remove what={label(f.slug, f.chapter, f.verse)} onClick={() => d.toggleFavourite(f)} />
+              </li>
+            ))}
+          </List>
+          <List title="Highlights" count={d.highlights.length} empty="Tap a verse while reading, then choose a colour.">
+            {d.highlights.slice(0, 60).map((h) => (
+              <li key={`${h.slug}${h.chapter}:${h.verse}`} className="flex items-center gap-3 border-b border-line py-2">
+                <span className={cx('size-6 shrink-0 rounded-full border border-forest-200', highlightClass[h.colour])} role="img" aria-label={`${h.colour} highlight`} />
+                <Link className="link flex min-h-11 flex-1 items-center" to={chapterPath(h.slug, h.chapter, h.verse)}>{label(h.slug, h.chapter, h.verse)}</Link>
+                <Remove what={`highlight on ${label(h.slug, h.chapter, h.verse)}`} onClick={() => d.highlight(h.slug, h.chapter, [h.verse], null)} />
               </li>
             ))}
           </List>

@@ -1,22 +1,37 @@
 import { Link } from 'react-router-dom'
+import { UserRound } from 'lucide-react'
 import seo from '../data/seo.json'
 import { beliefs, officialLinks, site } from '../data'
-import { usePageMeta } from '../hooks'
+import { useCollection, usePageMeta } from '../hooks'
+import { cx } from '../utils'
 import { Photo, PhotoCredit } from '../components/Photo'
 import { PageHeader, Section, Tbc, Value } from '../components/ui'
 
 const parts = [
   ['our-church', 'Our Church'], ['our-history', 'Our History'], ['our-mission', 'Our Mission'], ['our-vision', 'Our Vision'],
-  ['our-beliefs', 'Our Beliefs'], ['our-leadership', 'Our Leadership'], ['our-community', 'Our Community'],
+  ['our-beliefs', 'Our Beliefs'], ['our-leadership', 'Our Leadership'], ['our-structure', 'Church Structure'], ['our-community', 'Our Community'],
+]
+
+/** From the world church down to our own departments. The last entries are about this congregation. */
+const structure: [string, string, boolean?][] = [
+  ['World church', 'The General Conference of Seventh-day Adventists and its divisions. Ghana is in the West-Central Africa Division.'],
+  ['Union', 'Several conferences that work together in one part of Ghana.'],
+  [site.conference, 'Cares for the churches in this area and assigns pastors.'],
+  [site.district, 'Neighbouring churches that share a pastor and programmes.'],
+  ['Seventh-day Adventist Church, Santasi', 'The members, who meet as a congregation and choose the officers.', true],
+  ['Pastor and church board', 'Plan the work of the church between members’ meetings.', true],
+  ['Elders, deacons and deaconesses', 'Lead worship, care for members and look after the building.', true],
+  ['Ministries and departments', 'Each has its own leader. Choose one below to learn more.', true],
 ]
 
 export default function About() {
+  const ministries = useCollection('ministries')
   usePageMeta(...(seo['/about'] as [string, string]))
   const h = 'text-3xl sm:text-[2.4rem]'
   const block = 'scroll-mt-24 border-t border-line pt-10'
   return (
     <>
-      <PageHeader title="About Us" intro="A family of believers in Santasi, part of a worldwide church that waits for the return of Jesus." photo="elders" />
+      <PageHeader title="About Us" intro="A family of believers in Santasi, part of a worldwide church that waits for the return of Jesus." photo="choirBand" />
       <Section>
         <div className="grid gap-12 lg:grid-cols-[14rem_1fr] lg:gap-16">
           <nav aria-label="On this page" className="lg:sticky lg:top-20 lg:self-start">
@@ -28,7 +43,7 @@ export default function About() {
             <section id="our-church" className="scroll-mt-24">
               <h2 className={h}>Our Church</h2>
               <div className="prose-church mt-4">
-                <p>The Seventh-day Adventist Church in Santasi is a local congregation in Kumasi, in the Ashanti Region of Ghana. We gather each Sabbath to worship, study the Bible and encourage one another.</p>
+                <p>The Seventh-day Adventist Church in Santasi is a local congregation in Kumasi, in the Ashanti Region of Ghana. We are part of the {site.district} and the {site.conference}. We gather each Sabbath to worship, study the Bible and encourage one another.</p>
                 <p>Our name says two things about us. “Seventh-day” refers to the Sabbath, which we keep on Saturday as the Bible teaches. “Adventist” means that we look forward to the second coming, or advent, of Jesus Christ.</p>
               </div>
             </section>
@@ -36,7 +51,11 @@ export default function About() {
             <section id="our-history" className={block}>
               <h2 className={h}>Our History</h2>
               <h3 className="mt-6 text-2xl">The church in Santasi</h3>
-              <p className="mt-2">{site.history ?? <Tbc>The history of this congregation will be added once church records have been checked</Tbc>}</p>
+              {site.history && <p className="mt-2">{site.history}</p>}
+              <ol className="mt-4 space-y-6 border-l-4 border-gold-400 pl-6">
+                {site.milestones.map(([y, t]) => <li key={y}><span className="block font-serif text-3xl font-bold text-forest-700">{y}</span>{t}</li>)}
+              </ol>
+              {!site.history && <p className="mt-5"><Tbc>The full story of how the church began will be added from church records</Tbc></p>}
               <h3 className="mt-8 text-2xl">The Adventist Church in Ghana and the world</h3>
               <ol className="mt-4 space-y-6 border-l-4 border-gold-400 pl-6">
                 {[
@@ -96,11 +115,38 @@ export default function About() {
             <section id="our-leadership" className={block}>
               <h2 className={h}>Our Leadership</h2>
               <p className="mt-4">Members of the congregation choose their local officers, who serve together with the pastor assigned by the conference.</p>
-              <dl className="mt-6 border-t border-line">
+              <ul className="mt-6 grid gap-4 sm:grid-cols-2">
                 {site.leadership.map((l) => (
-                  <div key={l.role} className="grid gap-x-6 border-b border-line py-3 sm:grid-cols-2"><dt className="font-semibold">{l.role}</dt><dd><Value of={l.name} /></dd></div>
+                  <li key={l.role} className="card flex gap-4 p-4">
+                    {l.photo ? <Photo id={l.photo} alt={l.name ?? l.role} sizes="6rem" className="size-20 shrink-0 rounded-full" /> : <span className="flex size-20 shrink-0 items-center justify-center rounded-full bg-forest-100 text-forest-600"><UserRound className="size-10" aria-hidden="true" /></span>}
+                    <div>
+                      <h3 className="text-xl leading-tight">{l.role}</h3>
+                      <p className="mt-1 font-semibold"><Value of={l.name} /></p>
+                      <p className="mt-1 text-base leading-snug text-muted">{l.about}</p>
+                    </div>
+                  </li>
                 ))}
-              </dl>
+              </ul>
+            </section>
+
+            <section id="our-structure" className={block}>
+              <h2 className={h}>Church Structure</h2>
+              <p className="mt-4">Every Adventist church is part of a worldwide family. This chart shows how our congregation is organised and where it belongs.</p>
+              <ol className="mt-7">
+                {structure.map(([title, text, ours], i) => (
+                  <li key={title} className="relative pb-7 last:pb-0">
+                    {i < structure.length - 1 && <span className="absolute bottom-0 left-1/2 h-7 w-1 -translate-x-1/2 bg-gold-400" aria-hidden="true" />}
+                    <div className={cx('mx-auto max-w-xl rounded-[6px] border-2 px-5 py-4 text-center', ours ? 'border-forest-800 bg-forest-900 text-white' : 'border-line bg-white')}>
+                      <h3 className={cx('text-xl', ours && 'text-white')}>{title}</h3>
+                      <p className={cx('text-base', ours ? 'text-forest-100' : 'text-muted')}>{text}</p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+              <ul className="mt-3 grid grid-cols-2 gap-3 border-t-4 border-gold-400 pt-4 text-base sm:grid-cols-3">
+                {ministries.filter((m) => !m.parent).map((m) => <li key={m.id}><Link to={`/ministries/${m.slug}`} className="flex h-full min-h-14 items-center justify-center rounded-[6px] border border-line bg-forest-50 px-3 py-2 text-center font-semibold hover:border-forest-700">{m.name}</Link></li>)}
+              </ul>
+              <p className="mt-4 text-base text-muted">This is the usual arrangement in Adventist churches. The church board may adjust it.</p>
             </section>
 
             <section id="our-community" className={block}>
@@ -109,8 +155,8 @@ export default function About() {
                 <p>Santasi is home, and we want our neighbours to be better off because the church is here. Our ministries work in health, family life, education and practical help for people in need.</p>
               </div>
               <figure className="mt-6">
-                <Photo id="garden" sizes="(min-width: 64rem) 48rem, 100vw" className="aspect-[16/9] w-full rounded-[6px]" />
-                <figcaption className="mt-2 text-muted"><PhotoCredit id="garden" /></figcaption>
+                <Photo id="womenInWorship" sizes="(min-width: 64rem) 48rem, 100vw" className="aspect-[16/9] w-full rounded-[6px]" />
+                <figcaption className="mt-2 text-muted"><PhotoCredit id="womenInWorship" /></figcaption>
               </figure>
               <div className="mt-6 flex flex-wrap gap-3">
                 <Link className="btn btn-green" to="/ministries">See our ministries</Link>

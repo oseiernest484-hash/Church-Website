@@ -4,7 +4,7 @@ import seo from '../data/seo.json'
 import { navigation } from '../data'
 import { useCollection, useDebounced, usePageMeta } from '../hooks'
 import { chapterPath, parseReference, refLabel } from '../services/bible'
-import { hymns } from '../services/hymns'
+import { hymns, hymnText, musicText } from '../services/hymns'
 import { matches, plural } from '../utils'
 import { formatDate } from '../utils/dates'
 import { EmptyState, SearchField } from '../components/ui'
@@ -35,15 +35,15 @@ export default function SiteSearch() {
   const groups = useMemo(() => {
     if (!d) return null
     const number = /^\d{1,3}$/.test(d) ? Number(d) : null
-    const pages: Hit[] = [...navigation, { to: '/visit', label: 'Visit Our Church' }, { to: '/giving', label: 'Giving and Stewardship' }, { to: '/about/beliefs', label: 'Our Beliefs' }, { to: '/privacy', label: 'Privacy' }].flatMap((n) => {
+    const pages: Hit[] = [...navigation, { to: '/visit', label: 'Visit Our Church' }, { to: '/giving', label: 'Giving and Stewardship' }, { to: '/about/beliefs', label: 'Our Beliefs' }, { to: '/online-bible/plans', label: 'Bible Reading Plans' }, { to: '/privacy', label: 'Privacy' }].flatMap((n) => {
       const meta = (seo as Record<string, string[]>)[n.to]
       return matches(d, n.label, meta?.[1]) ? [{ to: n.to, title: n.label, text: meta?.[1] ?? '' }] : []
     })
     return {
       pages,
-      hymns: hymns.filter((h) => (number ? h.number === number : matches(d, h.title, h.detail?.author))).map((h) => ({ to: `/hymns/${h.number}`, title: `${h.number}. ${h.title}`, text: h.section })),
-      sermons: sermons.filter((s) => matches(d, s.title, s.speaker, s.bibleText, s.description, s.category)).map((s) => ({ to: `/sermons/${s.slug}`, title: s.title, text: `${s.bibleText}, ${formatDate(s.date)}` })),
-      chorals: chorals.filter((c) => matches(d, c.title, c.performer, c.composer, c.category, c.description)).map((c) => ({ to: `/chorals/${c.slug}`, title: c.title, text: c.category })),
+      hymns: hymns.filter((h) => (number ? h.number === number : matches(d, hymnText(h)))).map((h) => ({ to: `/hymns/${h.number}`, title: `${h.number}. ${h.title}`, text: h.section })),
+      sermons: sermons.filter((s) => matches(d, s.title, s.speaker, s.bibleText, s.description, s.category, s.playlist)).map((s) => ({ to: `/sermons/${s.slug}`, title: s.title, text: [s.bibleText, formatDate(s.date)].filter(Boolean).join(', ') })),
+      chorals: chorals.filter((c) => matches(d, musicText(c))).map((c) => ({ to: `/chorals/${c.slug}`, title: c.title, text: c.category })),
       events: events.filter((x) => matches(d, x.title, x.description, x.category, x.venue)).map((x) => ({ to: `/events/${x.slug}`, title: x.title, text: `${formatDate(x.date)}, ${x.category}` })),
       news: news.filter((x) => matches(d, x.headline, x.excerpt, x.author, x.body.join(' '))).map((x) => ({ to: `/news/${x.slug}`, title: x.headline, text: x.excerpt })),
       ministries: ministries.filter((m) => matches(d, m.name, m.summary, m.purpose, m.activities.join(' '))).map((m) => ({ to: `/ministries/${m.slug}`, title: m.name, text: m.summary })),

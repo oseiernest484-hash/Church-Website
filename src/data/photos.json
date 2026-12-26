@@ -1,23 +1,223 @@
 {
-  "choir": { "src": "https://images.unsplash.com/photo-1593678820334-91d5f99be314", "page": "https://unsplash.com/photos/8__esxuic9Q", "by": "John Onaeko", "alt": "A robed church choir singing from hymnals, led by a conductor", "focus": "50% 45%" },
-  "embrace": { "src": "https://images.unsplash.com/photo-1721978192862-59acdb762049", "page": "https://unsplash.com/photos/7xrJmvAVGgQ", "by": "West Kenya Union Conference Adventist Media", "alt": "A smiling woman embraces a fellow worshipper", "focus": "50% 40%" },
-  "bibleHands": { "src": "https://images.unsplash.com/photo-1684748534650-1c8954079b0c", "page": "https://unsplash.com/photos/1wO6woFhlls", "by": "West Kenya Union Conference Adventist Media", "alt": "Hands holding an open Bible" },
-  "notes": { "src": "https://images.unsplash.com/photo-1683632927729-f016d8c240fc", "page": "https://unsplash.com/photos/fzUn7J3vNZs", "by": "West Kenya Union Conference Adventist Media", "alt": "A person writing study notes in a notebook" },
-  "bibleCover": { "src": "https://images.unsplash.com/photo-1683631543615-79ba256f83bf", "page": "https://unsplash.com/photos/NoEFyfl0NoY", "by": "West Kenya Union Conference Adventist Media", "alt": "A seated worshipper holding a Bible with Jeremiah 29:11 on its cover" },
-  "handsRaised": { "src": "https://images.unsplash.com/photo-1628243306015-8e333ffdd53c", "page": "https://unsplash.com/photos/ds43iXMG8UQ", "by": "West Kenya Union Conference Adventist Media", "alt": "A congregation with hands raised during an outdoor service" },
-  "handUp": { "src": "https://images.unsplash.com/photo-1628243292114-a718bba09b9a", "page": "https://unsplash.com/photos/TdEqLjNa17c", "by": "West Kenya Union Conference Adventist Media", "alt": "One raised hand above a crowd at worship" },
-  "handWatch": { "src": "https://images.unsplash.com/photo-1628243281683-ed61630882e0", "page": "https://unsplash.com/photos/jsT0oXpuDLM", "by": "West Kenya Union Conference Adventist Media", "alt": "A worshipper lifting a hand in commitment" },
-  "elders": { "src": "https://images.unsplash.com/photo-1684748370650-75ed4f0776f1", "page": "https://unsplash.com/photos/iJQNdCA_3AQ", "by": "West Kenya Union Conference Adventist Media", "alt": "Older members of a community seated together at a church event" },
-  "women": { "src": "https://images.unsplash.com/photo-1684748325694-7c3555deaba9", "page": "https://unsplash.com/photos/s7eCtoW_fDg", "by": "West Kenya Union Conference Adventist Media", "alt": "Two older women in white headscarves talking closely" },
-  "garden": { "src": "https://images.unsplash.com/photo-1721978103579-d61984513da3", "page": "https://unsplash.com/photos/-2PMRAbjUws", "by": "West Kenya Union Conference Adventist Media", "alt": "A volunteer digging a garden bed" },
-  "prayingMan": { "src": "https://images.unsplash.com/photo-1721977728782-87cb5fd2a245", "page": "https://unsplash.com/photos/Dl725vDPf4I", "by": "West Kenya Union Conference Adventist Media", "alt": "A worker pausing to pray beside a tree", "focus": "50% 30%" },
-  "smile": { "src": "https://images.unsplash.com/photo-1721978385902-8537da9fc7f9", "page": "https://unsplash.com/photos/tZ3fDRUr7Iw", "by": "West Kenya Union Conference Adventist Media", "alt": "A young woman in a red checked dress smiling", "focus": "50% 30%" },
-  "pulpit": { "src": "https://images.unsplash.com/photo-1623916242235-0a0eb79b3ffb", "page": "https://unsplash.com/photos/PgdGUruKAv8", "by": "Gracious Adebayo", "alt": "A preacher reading from the Bible at a pulpit", "focus": "50% 35%" },
-  "youth": { "src": "https://images.unsplash.com/photo-1584365098838-50ccef838f4a", "page": "https://unsplash.com/photos/aWZmwUjrjPs", "by": "Dr Josiah Sarpong", "alt": "A row of smiling Christian student leaders in Ghana" },
-  "classroom": { "src": "https://images.unsplash.com/photo-1744809482817-9a9d4fc280af", "page": "https://unsplash.com/photos/CXa6E3krENE", "by": "David Geneugelijk", "alt": "Children listening to a teacher in a classroom" },
-  "family": { "src": "https://images.unsplash.com/photo-1577896849786-738ed6c78bd3", "page": "https://unsplash.com/photos/VJVsEnR_vNE", "by": "Ian Macharia", "alt": "Parents and two boys playing a board game together" },
-  "kumasi": { "src": "https://images.unsplash.com/photo-1506126208421-3345d63a05d8", "page": "https://unsplash.com/photos/RjkZHESUuPw", "by": "Reuben Hayfron", "alt": "Aerial view of the streets of Adum in central Kumasi" },
-  "piano": { "src": "https://images.unsplash.com/photo-1673062187663-26bf343b1a79", "page": "https://unsplash.com/photos/QcjtryBV114", "by": "Gerson Pancorbo", "alt": "Close view of hands playing a piano" },
-  "fruit": { "src": "https://images.unsplash.com/photo-1629019979466-bea84b3a914a", "page": "https://unsplash.com/photos/_WnOOQk4AZM", "by": "QUITSIN IMAGES", "alt": "Fresh pineapples on a wooden table" },
-  "laptops": { "src": "https://images.unsplash.com/photo-1655720348590-c739c860beed", "page": "https://unsplash.com/photos/vWqBjWbc_H4", "by": "Iwaria Inc.", "alt": "Four young adults sitting together outdoors with laptops" }
+  "choir": {
+    "src": "https://images.unsplash.com/photo-1593678820334-91d5f99be314",
+    "page": "https://unsplash.com/photos/8__esxuic9Q",
+    "by": "John Onaeko",
+    "alt": "A robed church choir singing from hymnals, led by a conductor",
+    "focus": "50% 45%"
+  },
+  "embrace": {
+    "src": "https://images.unsplash.com/photo-1721978192862-59acdb762049",
+    "page": "https://unsplash.com/photos/7xrJmvAVGgQ",
+    "by": "West Kenya Union Conference Adventist Media",
+    "alt": "A smiling woman embraces a fellow worshipper",
+    "focus": "50% 40%"
+  },
+  "bibleHands": {
+    "src": "https://images.unsplash.com/photo-1684748534650-1c8954079b0c",
+    "page": "https://unsplash.com/photos/1wO6woFhlls",
+    "by": "West Kenya Union Conference Adventist Media",
+    "alt": "Hands holding an open Bible"
+  },
+  "notes": {
+    "src": "https://images.unsplash.com/photo-1683632927729-f016d8c240fc",
+    "page": "https://unsplash.com/photos/fzUn7J3vNZs",
+    "by": "West Kenya Union Conference Adventist Media",
+    "alt": "A person writing study notes in a notebook"
+  },
+  "bibleCover": {
+    "src": "https://images.unsplash.com/photo-1683631543615-79ba256f83bf",
+    "page": "https://unsplash.com/photos/NoEFyfl0NoY",
+    "by": "West Kenya Union Conference Adventist Media",
+    "alt": "A seated worshipper holding a Bible with Jeremiah 29:11 on its cover"
+  },
+  "handsRaised": {
+    "src": "https://images.unsplash.com/photo-1628243306015-8e333ffdd53c",
+    "page": "https://unsplash.com/photos/ds43iXMG8UQ",
+    "by": "West Kenya Union Conference Adventist Media",
+    "alt": "A congregation with hands raised during an outdoor service"
+  },
+  "handUp": {
+    "src": "https://images.unsplash.com/photo-1628243292114-a718bba09b9a",
+    "page": "https://unsplash.com/photos/TdEqLjNa17c",
+    "by": "West Kenya Union Conference Adventist Media",
+    "alt": "One raised hand above a crowd at worship"
+  },
+  "handWatch": {
+    "src": "https://images.unsplash.com/photo-1628243281683-ed61630882e0",
+    "page": "https://unsplash.com/photos/jsT0oXpuDLM",
+    "by": "West Kenya Union Conference Adventist Media",
+    "alt": "A worshipper lifting a hand in commitment"
+  },
+  "elders": {
+    "src": "https://images.unsplash.com/photo-1684748370650-75ed4f0776f1",
+    "page": "https://unsplash.com/photos/iJQNdCA_3AQ",
+    "by": "West Kenya Union Conference Adventist Media",
+    "alt": "Older members of a community seated together at a church event"
+  },
+  "women": {
+    "src": "https://images.unsplash.com/photo-1684748325694-7c3555deaba9",
+    "page": "https://unsplash.com/photos/s7eCtoW_fDg",
+    "by": "West Kenya Union Conference Adventist Media",
+    "alt": "Two older women in white headscarves talking closely"
+  },
+  "garden": {
+    "src": "https://images.unsplash.com/photo-1721978103579-d61984513da3",
+    "page": "https://unsplash.com/photos/-2PMRAbjUws",
+    "by": "West Kenya Union Conference Adventist Media",
+    "alt": "A volunteer digging a garden bed"
+  },
+  "prayingMan": {
+    "src": "https://images.unsplash.com/photo-1721977728782-87cb5fd2a245",
+    "page": "https://unsplash.com/photos/Dl725vDPf4I",
+    "by": "West Kenya Union Conference Adventist Media",
+    "alt": "A worker pausing to pray beside a tree",
+    "focus": "50% 30%"
+  },
+  "smile": {
+    "src": "https://images.unsplash.com/photo-1721978385902-8537da9fc7f9",
+    "page": "https://unsplash.com/photos/tZ3fDRUr7Iw",
+    "by": "West Kenya Union Conference Adventist Media",
+    "alt": "A young woman in a red checked dress smiling",
+    "focus": "50% 30%"
+  },
+  "pulpit": {
+    "src": "https://images.unsplash.com/photo-1623916242235-0a0eb79b3ffb",
+    "page": "https://unsplash.com/photos/PgdGUruKAv8",
+    "by": "Gracious Adebayo",
+    "alt": "A preacher reading from the Bible at a pulpit",
+    "focus": "50% 35%"
+  },
+  "youth": {
+    "src": "https://images.unsplash.com/photo-1584365098838-50ccef838f4a",
+    "page": "https://unsplash.com/photos/aWZmwUjrjPs",
+    "by": "Dr Josiah Sarpong",
+    "alt": "A row of smiling Christian student leaders in Ghana"
+  },
+  "classroom": {
+    "src": "https://images.unsplash.com/photo-1744809482817-9a9d4fc280af",
+    "page": "https://unsplash.com/photos/CXa6E3krENE",
+    "by": "David Geneugelijk",
+    "alt": "Children listening to a teacher in a classroom"
+  },
+  "family": {
+    "src": "https://images.unsplash.com/photo-1577896849786-738ed6c78bd3",
+    "page": "https://unsplash.com/photos/VJVsEnR_vNE",
+    "by": "Ian Macharia",
+    "alt": "Parents and two boys playing a board game together"
+  },
+  "kumasi": {
+    "src": "https://images.unsplash.com/photo-1506126208421-3345d63a05d8",
+    "page": "https://unsplash.com/photos/RjkZHESUuPw",
+    "by": "Reuben Hayfron",
+    "alt": "Aerial view of the streets of Adum in central Kumasi"
+  },
+  "piano": {
+    "src": "https://images.unsplash.com/photo-1673062187663-26bf343b1a79",
+    "page": "https://unsplash.com/photos/QcjtryBV114",
+    "by": "Gerson Pancorbo",
+    "alt": "Close view of hands playing a piano"
+  },
+  "fruit": {
+    "src": "https://images.unsplash.com/photo-1629019979466-bea84b3a914a",
+    "page": "https://unsplash.com/photos/_WnOOQk4AZM",
+    "by": "QUITSIN IMAGES",
+    "alt": "Fresh pineapples on a wooden table"
+  },
+  "laptops": {
+    "src": "https://images.unsplash.com/photo-1655720348590-c739c860beed",
+    "page": "https://unsplash.com/photos/vWqBjWbc_H4",
+    "by": "Iwaria Inc.",
+    "alt": "Four young adults sitting together outdoors with laptops"
+  },
+  "choirSinging": {
+    "src": "photos/choir-singing.webp",
+    "alt": "The choir in blue and gold robes, singing from their hymnals",
+    "by": "Arhin Lens",
+    "focus": "50% 40%"
+  },
+  "choirBand": {
+    "src": "photos/choir-and-singing-band.webp",
+    "alt": "The choir, singing band and youth leaders standing together at the front of the church",
+    "by": "Arhin Lens",
+    "focus": "50% 60%"
+  },
+  "choirProcession": {
+    "src": "photos/choir-procession.webp",
+    "alt": "Choir members in robes singing as they stand in the aisle",
+    "by": "Arhin Lens",
+    "focus": "55% 40%"
+  },
+  "womenInWorship": {
+    "src": "photos/women-in-worship.webp",
+    "alt": "Women seated in the pews, listening to the service",
+    "by": "Arhin Lens",
+    "focus": "50% 40%"
+  },
+  "churchMembers": {
+    "src": "photos/church-members.webp",
+    "alt": "Church members seated together during worship",
+    "by": "Arhin Lens",
+    "focus": "45% 35%"
+  },
+  "menInWorship": {
+    "src": "photos/men-in-worship.webp",
+    "alt": "Men seated outside the church, one of them writing notes",
+    "by": "Arhin Lens",
+    "focus": "45% 30%"
+  },
+  "preaching": {
+    "src": "photos/preaching.webp",
+    "alt": "A man in a suit speaking to the congregation with a microphone",
+    "by": "Arhin Lens",
+    "focus": "50% 25%"
+  },
+  "speakerAtPulpit": {
+    "src": "photos/speaker-at-pulpit.webp",
+    "alt": "A young man speaking from the wooden pulpit in front of the 40th anniversary banner",
+    "by": "Arhin Lens",
+    "focus": "50% 35%"
+  },
+  "masterGuide": {
+    "src": "photos/master-guide.webp",
+    "alt": "A Master Guide speaking from the pulpit",
+    "by": "Arhin Lens",
+    "focus": "50% 35%"
+  },
+  "praiseTeam": {
+    "src": "photos/praise-team.webp",
+    "alt": "Church members and youth leaders singing at the front of the church",
+    "by": "Arhin Lens",
+    "focus": "50% 35%"
+  },
+  "flagBearer": {
+    "src": "photos/flag-bearer.webp",
+    "alt": "A Pathfinder carries the club flag up the aisle while the congregation stands",
+    "by": "Arhin Lens",
+    "focus": "45% 50%"
+  },
+  "adventurers": {
+    "src": "photos/adventurers.webp",
+    "alt": "Adventurers and Pathfinders in uniform sitting together in the front pew",
+    "by": "Arhin Lens",
+    "focus": "50% 60%"
+  },
+  "clubLeaders": {
+    "src": "photos/pathfinder-leaders.webp",
+    "alt": "Three Pathfinder club leaders in uniform",
+    "by": "Arhin Lens",
+    "focus": "50% 30%"
+  },
+  "registrationDesk": {
+    "src": "photos/registration-desk.webp",
+    "alt": "Church officers writing in record books at a table on the veranda",
+    "by": "Arhin Lens",
+    "focus": "50% 35%"
+  },
+  "kneeling": {
+    "src": "photos/kneeling-in-prayer.webp",
+    "alt": "Choir members and Pathfinders kneeling in prayer beside the pews",
+    "by": "Arhin Lens",
+    "focus": "40% 60%"
+  }
 }

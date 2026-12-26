@@ -1,4 +1,5 @@
 import { useMemo } from 'react'
+import { HandCoins, Radio } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import seo from '../data/seo.json'
 import { dailyVerses, site } from '../data'
@@ -7,15 +8,17 @@ import { dayOfYear, toISO } from '../utils/dates'
 import { chapterPath } from '../services/bible'
 import { pageUrl } from '../utils'
 import { EventRow, MinistryCard, NewsCard, SermonCard } from '../components/cards'
-import { Photo, PhotoCredit } from '../components/Photo'
+import { PlayBadge } from '../components/Media'
+import { Photo, PhotoCredit, VideoThumb } from '../components/Photo'
 import { SabbathPanel } from '../components/SabbathPanel'
-import { CopyButton, Heading, Section, ShareButton, Tbc, Value } from '../components/ui'
+import { CopyButton, Heading, Section, ShareButton, Tbc } from '../components/ui'
+import { WeeklyProgramme } from '../components/WeeklyProgramme'
 import { Weave } from '../components/Weave'
 
 const resources = [
-  { to: '/online-bible', title: 'Online Bible', text: 'Read and explore Scripture.', detail: 'All 66 books in English and Asante Twi.', action: 'Open the Bible', photo: 'bibleHands' },
-  { to: '/hymns', title: 'SDA Hymns', text: 'Explore the Seventh-day Adventist hymnal.', detail: 'Find any of the 695 hymns by number, title or theme.', action: 'Find a hymn', photo: 'handUp' },
-  { to: '/chorals', title: 'SDA Chorals', text: 'Listen to choir performances and Christian musical presentations.', detail: 'Choirs, quartets, solos and instrumental music.', action: 'Listen to chorals', photo: 'piano' },
+  { to: '/online-bible', title: 'Online Bible', text: 'Read and explore Scripture.', detail: 'English and Asante Twi, side by side.', action: 'Open the Bible', photo: 'bibleHands' },
+  { to: '/hymns', title: 'SDA Hymns', text: 'Explore the Seventh-day Adventist hymnal.', detail: 'Find any of the 695 hymns by number, title or theme.', action: 'Find a hymn', photo: 'choirProcession' },
+  { to: '/chorals', title: 'SDA Chorals', text: 'Listen to choir performances and Christian musical presentations.', detail: 'Our choir, practice tunes and sheet music.', action: 'Listen to chorals', photo: 'choirBand' },
 ]
 
 function Hero() {
@@ -29,7 +32,7 @@ function Hero() {
           <p className="mt-4 text-forest-200">Kumasi, Ghana</p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <Link to="/about" className="btn btn-gold">Explore Our Church</Link>
-            <Link to="/sermons" className="btn btn-line-light">Watch Sermons</Link>
+            <Link to="/live" className="btn btn-line-light"><Radio className="size-5" aria-hidden="true" />Watch Live</Link>
             <Link to="/online-bible" className="btn btn-line-light">Online Bible</Link>
           </div>
           <p className="mt-9 font-serif text-xl italic text-gold-300">{site.slogan}</p>
@@ -41,8 +44,8 @@ function Hero() {
         <div className="size-full lg:hidden"><Weave scale={0.5} direction="across" /></div>
       </div>
       <div className="relative h-72 sm:h-96 lg:absolute lg:inset-y-0 lg:right-0 lg:h-auto lg:w-1/2">
-        <Photo id="choir" eager sizes="(min-width: 64rem) 50vw, 100vw" className="absolute inset-0 size-full" />
-        <PhotoCredit id="choir" className="absolute bottom-0 right-0 max-w-full bg-forest-950/85 px-2 py-0.5" />
+        <Photo id="choirSinging" eager sizes="(min-width: 64rem) 50vw, 100vw" className="absolute inset-0 size-full" />
+        <PhotoCredit id="choirSinging" className="absolute bottom-0 right-0 max-w-full bg-forest-950/85 px-2 py-0.5" />
       </div>
     </section>
   )
@@ -58,8 +61,10 @@ export default function Home() {
   const upcoming = useMemo(() => events.filter((e) => e.date >= today).sort((a, b) => a.date.localeCompare(b.date)).slice(0, 3), [events, today])
   const latest = useMemo(() => [...sermons].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3), [sermons])
   const announcements = useMemo(() => [...news].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3), [news])
+  const gallery = useCollection('gallery')
+  const moments = [...['choirBand', 'flagBearer', 'kneeling', 'praiseTeam'].flatMap((k) => gallery.find((g) => !g.videoId && g.photo === k) ?? []), ...gallery.filter((g) => g.videoId).slice(2, 4)]
   const verse = dailyVerses[dayOfYear() % dailyVerses.length]
-  const selected = ['youth', 'children', 'women', 'music', 'health', 'community-services'].flatMap((s) => ministries.find((m) => m.slug === s) ?? [])
+  const selected = ['adventist-youth-society', 'pathfinders', 'adventurers', 'women', 'men', 'music'].flatMap((s) => ministries.find((m) => m.slug === s) ?? [])
 
   return (
     <>
@@ -68,8 +73,8 @@ export default function Home() {
       <Section labelledBy="message">
         <div className="grid items-center gap-10 lg:grid-cols-[5fr_6fr] lg:gap-16">
           <figure>
-            <Photo id="embrace" sizes="(min-width: 64rem) 34rem, 100vw" className="aspect-[4/3] w-full rounded-[6px]" />
-            <figcaption className="mt-2 text-muted"><PhotoCredit id="embrace" /></figcaption>
+            <Photo id="churchMembers" sizes="(min-width: 64rem) 34rem, 100vw" className="aspect-[4/3] w-full rounded-[6px]" />
+            <figcaption className="mt-2 text-muted"><PhotoCredit id="churchMembers" /></figcaption>
           </figure>
           <div>
             <h2 id="message" className="text-3xl sm:text-[2.6rem]">You have a place among us</h2>
@@ -92,15 +97,7 @@ export default function Home() {
         <Heading id="worship" title="Worship with us" intro="Seventh-day Adventists keep the Sabbath from sunset on Friday to sunset on Saturday." action={{ to: '/visit', label: 'Plan your visit' }} />
         <div className="grid gap-8 lg:grid-cols-[5fr_7fr]">
           <SabbathPanel className="self-start" />
-          <ul className="card divide-y divide-line self-start px-5 sm:px-7">
-            {site.services.map((s) => (
-              <li key={s.name} className="grid gap-x-6 gap-y-1 py-4 sm:grid-cols-[1fr_auto]">
-                <h3 className="text-xl">{s.name}</h3>
-                <p className="sm:text-right">{s.day ?? <Tbc>Day to be confirmed</Tbc>}{s.day && ', '}{s.day && <Value of={s.time ?? <Tbc>time to be confirmed</Tbc>} />}</p>
-                <p className="text-muted sm:col-span-2">{s.description}</p>
-              </li>
-            ))}
-          </ul>
+          <WeeklyProgramme details className="self-start" />
         </div>
       </Section>
 
@@ -128,7 +125,7 @@ export default function Home() {
       </Section>
 
       <Section labelledBy="sermons">
-        <Heading id="sermons" title="Latest sermons" intro="Demonstration entries, until approved church recordings are added." action={{ to: '/sermons', label: 'See all sermons' }} />
+        <Heading id="sermons" title="Recent recordings" intro="Watch the latest services from our YouTube channel." action={{ to: '/sermons', label: 'See all recordings' }} />
         <div className="grid gap-x-7 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">{latest.map((s) => <SermonCard key={s.id} sermon={s} />)}</div>
       </Section>
 
@@ -163,6 +160,31 @@ export default function Home() {
               ))}
             </ul>
           </div>
+        </div>
+      </Section>
+
+      <Section tone="mist" labelledBy="moments">
+        <Heading id="moments" title="Photographs and videos" intro="Moments from our own church family." action={{ to: '/gallery', label: 'Open the gallery' }} />
+        <ul className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+          {moments.map((g) => (
+            <li key={g.id} className={g.videoId ? 'col-span-2' : undefined}>
+              <Link to={`/gallery?album=${encodeURIComponent(g.album ?? '')}`} className="group relative block overflow-hidden rounded-[6px]" aria-label={`${g.videoId ? 'Video' : 'Photograph'}: ${g.caption}`}>
+                {g.videoId ? <><VideoThumb videoId={g.videoId} photo={g.photo} className="h-44 w-full sm:h-56" /><PlayBadge small /></> : <Photo id={g.photo} alt="" sizes="(min-width: 64rem) 20rem, 50vw" className="h-44 w-full sm:h-56" />}
+              </Link>
+              {g.videoId && <p className="mt-1.5 leading-snug">{g.caption}</p>}
+            </li>
+          ))}
+        </ul>
+      </Section>
+
+      <Section labelledBy="giving">
+        <div className="grid gap-8 rounded-[6px] border-l-8 border-gold-500 bg-gold-100 p-6 sm:p-10 lg:grid-cols-[1fr_auto] lg:items-center">
+          <div>
+            <h2 id="giving" className="flex items-center gap-3 text-3xl sm:text-4xl"><HandCoins className="size-9 shrink-0 text-gold-700" aria-hidden="true" />Giving</h2>
+            <p className="mt-3 max-w-2xl text-lg">Tithes and offerings support the spread of the gospel, our ministries and people in need. You may give during any worship service.</p>
+            <p className="mt-2">Mobile money and bank details: <Tbc>To be approved by the church treasurer</Tbc></p>
+          </div>
+          <Link to="/giving" className="btn btn-green">Learn about giving</Link>
         </div>
       </Section>
 

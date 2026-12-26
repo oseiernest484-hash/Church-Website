@@ -10,7 +10,7 @@ import { cx, matches } from '../utils'
 import { formatLongDate, formatMonth, toISO } from '../utils/dates'
 import { EventRow } from '../components/cards'
 import { FilterBar } from '../components/FilterBar'
-import { EmptyState, Notice, PageHeader, Section } from '../components/ui'
+import { EmptyState, PageHeader, Section } from '../components/ui'
 
 const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
 
@@ -23,11 +23,14 @@ function Calendar({ events }: { events: ChurchEvent[] }) {
   const cells = Array.from({ length: weeks * 7 }, (_, i) => new Date(start.getFullYear(), start.getMonth(), start.getDate() + i))
   const byDate = useMemo(() => {
     const m = new Map<string, ChurchEvent[]>()
-    events.forEach((e) => m.set(e.date, [...(m.get(e.date) ?? []), e]))
+    const put = (date: string, e: ChurchEvent) => m.set(date, [...(m.get(date) ?? []), e])
+    events.forEach((e) => (e.weekday === undefined ? put(e.date, e) : cells.filter((d) => d.getDay() === e.weekday).forEach((d) => put(toISO(d), { ...e, date: toISO(d) }))))
     return m
-  }, [events])
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- the cells follow the month
+  }, [events, month])
   const move = (n: number) => { setMonth(new Date(month.getFullYear(), month.getMonth() + n, 1)); setPicked(null) }
-  const inMonth = events.filter((e) => e.date.startsWith(toISO(month).slice(0, 7)))
+  const inMonth = events.filter((e) => e.weekday === undefined && e.date.startsWith(toISO(month).slice(0, 7)))
+  const weekly = events.filter((e) => e.weekday !== undefined).sort((a, b) => ((a.weekday! + 1) % 7) - ((b.weekday! + 1) % 7))
   const shown = picked ? (byDate.get(picked) ?? []) : inMonth
   const today = toISO(now)
 
@@ -71,7 +74,8 @@ function Calendar({ events }: { events: ChurchEvent[] }) {
       </table>
       <div className="mt-8">
         <h3 className="text-2xl">{picked ? formatLongDate(picked) : `Events in ${formatMonth(month)}`}</h3>
-        {shown.length ? <div className="mt-3 border-b border-line">{shown.map((e) => <EventRow key={e.id} event={e} />)}</div> : <p className="mt-2 text-muted">Nothing is listed for this month yet.</p>}
+        {shown.length ? <div className="mt-3 border-b border-line">{shown.map((e) => <EventRow key={e.id} event={e} />)}</div> : <p className="mt-2 text-muted">{picked ? 'Nothing is listed for this day.' : 'No special events are listed for this month yet.'}</p>}
+        {!picked && weekly.length > 0 && <><h3 className="mt-12 text-2xl">Every week</h3><div className="mt-3 border-b border-line">{weekly.map((e) => <EventRow key={e.id} event={e} />)}</div></>}
       </div>
     </div>
   )
@@ -92,14 +96,13 @@ export default function Events() {
 
   return (
     <>
-      <PageHeader title="Events" intro="What is happening in the life of the church." photo="handsRaised" compact />
+      <PageHeader title="Events" intro="What is happening in the life of the church." photo="flagBearer" compact />
       <FilterBar query={f.query} onQuery={f.setQuery} category={f.category} onCategory={f.setCategory} options={categories.events} label="Search events" placeholder="Prayer, music, youth" />
       <Section className="!pt-10">
-        <Notice className="mb-8">Every event here is a sample with a moving date. None of them is a real church programme.</Notice>
         <div className="mb-8 flex gap-2" role="group" aria-label="View">{tab('calendar', 'Calendar', CalendarDays)}{tab('list', 'List', List)}</div>
         {!list.length ? <EmptyState title="No event matches your search" onReset={f.reset} /> : view === 'calendar' ? <Calendar events={list} /> : (
           <div className="grid gap-14 lg:grid-cols-2 lg:gap-16">
-            <section><h2 className="mb-4 text-3xl">Upcoming events</h2>{upcoming.length ? <div className="border-b border-line">{upcoming.map((e) => <EventRow key={e.id} event={e} />)}</div> : <p className="text-muted">Nothing is listed yet.</p>}</section>
+            <section><h2 className="mb-4 text-3xl">Coming up</h2>{upcoming.length ? <div className="border-b border-line">{upcoming.map((e) => <EventRow key={e.id} event={e} />)}</div> : <p className="text-muted">Nothing is listed yet.</p>}</section>
             <section><h2 className="mb-4 text-3xl">Past events</h2>{past.length ? <div className="border-b border-line">{past.map((e) => <EventRow key={e.id} event={e} />)}</div> : <p className="text-muted">No past events match.</p>}</section>
           </div>
         )}

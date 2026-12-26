@@ -21,7 +21,12 @@ export interface Site {
   >
   social: Record<string, Nullable>
   services: { name: string; day: Nullable; time: Nullable; description: string }[]
-  leadership: { role: string; name: Nullable }[]
+  leadership: { role: string; name: Nullable; photo: Nullable; about: string }[]
+  conference: string
+  district: string
+  youtubeChannelId: string
+  live: { day: number; from: number; to: number; schedule: { title: string; when: string; text: string }[] }
+  milestones: string[][]
   history: Nullable
   mission: Nullable
   vision: Nullable
@@ -38,23 +43,26 @@ export const navigation = [
   { to: '/about', label: 'About Us' },
   { to: '/ministries', label: 'Ministries' },
   { to: '/sermons', label: 'Sermons' },
+  { to: '/live', label: 'Live' },
   { to: '/online-bible', label: 'Online Bible' },
   { to: '/hymns', label: 'SDA Hymns' },
   { to: '/chorals', label: 'Chorals' },
   { to: '/events', label: 'Events' },
   { to: '/news', label: 'News' },
   { to: '/gallery', label: 'Gallery' },
-  { to: '/prayer-requests', label: 'Prayer Requests' },
-  { to: '/contact', label: 'Contact Us' },
+  { to: '/prayer-requests', label: 'Prayer' },
+  { to: '/contact', label: 'Contact' },
 ]
 
 export const categories = {
   sermons: ['Sabbath Sermons', 'Evangelistic Messages', 'Bible Studies', 'Youth Messages', 'Family Life', 'Christian Living', 'Prophecy', 'Prayer and Spiritual Growth'],
-  chorals: ['Church Choir', 'Youth Choir', 'Quartets', 'Solo Performances', 'Special Music', 'Worship Music', 'Guest Choirs', 'Instrumental Music'],
+  chorals: ['Church Choir', 'Youth Choir', 'Quartets', 'Solo Performances', 'Special Music', 'Worship Music', 'Guest Choirs', 'Instrumental Music', 'Twi Songs', 'Ghanaian Songs'],
   events: ['Worship', 'Evangelism', 'Youth', 'Music', 'Health', 'Community Outreach', 'Prayer', 'Special Programmes'],
   news: ['Latest News', 'Church Announcements', 'Ministry Updates', 'Special Programmes', 'Community Activities'],
   gallery: ['Worship Services', 'Church Programmes', 'Youth Activities', 'Choir and Music', 'Community Outreach', 'Evangelism', 'Special Events'],
 }
+
+export const musicLanguages = ['English', 'Twi', 'Fante', 'Ga', 'Ewe']
 
 /** The world church's own websites. */
 export const officialLinks = {

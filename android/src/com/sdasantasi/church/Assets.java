@@ -35,6 +35,7 @@ final class Assets {
             case "woff": return "font/woff";
             case "mp3": return "audio/mpeg";
             case "mp4": return "video/mp4";
+            case "pdf": return "application/pdf";
             default: return "application/octet-stream";
         }
     }

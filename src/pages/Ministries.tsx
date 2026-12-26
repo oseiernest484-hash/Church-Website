@@ -12,7 +12,7 @@ export default function Ministries() {
   const list = useMemo(() => all.filter((m) => matches(q, m.name, m.summary, m.purpose, m.activities.join(' '))), [all, q])
   return (
     <>
-      <PageHeader title="Ministries" intro="Every member has something to give. Find a ministry where you can grow, serve and make friends." photo="youth" />
+      <PageHeader title="Ministries" intro="Every member has something to give. Find a ministry where you can grow, serve and make friends." photo="praiseTeam" />
       <Section>
         <div className="mb-10 max-w-md"><SearchField value={q} onChange={setQ} label="Search ministries" placeholder="Prayer, health, children" /></div>
         <h2 className="sr-only">Our ministries</h2>

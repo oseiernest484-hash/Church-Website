@@ -15,7 +15,7 @@ export default function News() {
   const list = useMemo(() => all.filter((a) => (f.category === 'All' || a.category === f.category) && matches(f.query, a.headline, a.excerpt, a.author, a.body.join(' '))).sort((a, b) => b.date.localeCompare(a.date)), [all, f.query, f.category])
   return (
     <>
-      <PageHeader title="News and Announcements" intro="Notices, reports and stories from the church and its ministries." photo="laptops" compact />
+      <PageHeader title="News and Announcements" intro="Notices, reports and stories from the church and its ministries." photo="registrationDesk" compact />
       <FilterBar query={f.query} onQuery={f.setQuery} category={f.category} onCategory={f.setCategory} options={categories.news} label="Search news" placeholder="Headline, ministry or topic" />
       <Section className="!pt-10">
         <h2 className="sr-only">Articles</h2>

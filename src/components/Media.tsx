@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { Pause, Play, SkipBack, SkipForward, Volume2, VolumeX } from 'lucide-react'
 import type { Media } from '../types'
 import { asset, cx, formatClock, isApp } from '../utils'
-import { Photo } from './Photo'
+import { Photo, VideoThumb } from './Photo'
 
 /** Only one recording plays at a time, wherever it is on the page. */
 let current: HTMLMediaElement | null = null
@@ -134,20 +134,22 @@ export function AudioPlayer({ src, title, subtitle, onPrevious, onNext, autoPlay
 }
 
 /** YouTube is contacted only after the visitor presses play. */
-function YouTube({ videoId, title, photo }: { videoId: string; title: string; photo: string }) {
-  const [open, setOpen] = useState(false)
-  if (open) {
-    return (
-      <iframe
-        src={`https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0`}
-        title={title} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen
-        className="aspect-video w-full rounded-[6px]"
-      />
-    )
-  }
+/** YouTube refuses to play inside a page that hides its address, so the address is always sent. */
+export function YouTubeFrame({ src, title }: { src: string; title: string }) {
   return (
-    <button type="button" onClick={() => setOpen(true)} className="group relative block aspect-video w-full overflow-hidden rounded-[6px]" aria-label={`Play video: ${title}`}>
-      <Photo id={photo} alt="" className="size-full" />
+    <iframe
+      src={src} title={title} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen referrerPolicy="strict-origin-when-cross-origin"
+      className="aspect-video w-full rounded-[6px] bg-forest-950"
+    />
+  )
+}
+
+export function YouTube({ videoId, title, photo }: { videoId: string; title: string; photo: string }) {
+  const [open, setOpen] = useState(false)
+  if (open) return <YouTubeFrame src={`https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0`} title={title} />
+  return (
+    <button type="button" onClick={() => { current?.pause(); setOpen(true) }} className="group relative block aspect-video w-full overflow-hidden rounded-[6px]" aria-label={`Play video: ${title}`}>
+      <VideoThumb videoId={videoId} photo={photo} className="size-full" />
       <PlayBadge />
     </button>
   )

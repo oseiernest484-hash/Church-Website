@@ -5,38 +5,167 @@
   "slogan": "Growing in Christ. Serving Our Community.",
   "locality": "Santasi, Kumasi, Ghana",
   "description": "A Seventh-day Adventist congregation in Santasi, Kumasi, sharing the hope of Jesus through worship, Bible study and service.",
-  "coordinatesForSunset": { "latitude": 6.6885, "longitude": -1.6244, "label": "Kumasi" },
-  "pastor": { "name": null, "message": null },
+  "coordinatesForSunset": {
+    "latitude": 6.6885,
+    "longitude": -1.6244,
+    "label": "Kumasi"
+  },
+  "pastor": {
+    "name": null,
+    "message": null
+  },
   "contact": {
     "address": null,
     "digitalAddress": null,
     "phone": null,
     "whatsapp": null,
-    "email": null,
+    "email": "santasisdac@gmail.com",
     "prayerEmail": null,
     "officeHours": null,
     "mapUrl": null
   },
-  "social": { "Facebook": null, "YouTube": null, "Instagram": null, "TikTok": null, "WhatsApp channel": null },
+  "social": {
+    "Facebook": "https://www.facebook.com/people/Seventh-day-Adventist-Church-Santasi/61561506533875/",
+    "YouTube": "https://www.youtube.com/@SantasiSDAChurch-ts3bg",
+    "Instagram": null,
+    "TikTok": "https://www.tiktok.com/@santasisdachurch",
+    "WhatsApp channel": null
+  },
   "services": [
-    { "name": "Sabbath School", "day": "Saturday", "time": null, "description": "Bible study in small groups, with classes for children and adults." },
-    { "name": "Divine Service", "day": "Saturday", "time": null, "description": "Singing, prayer, Scripture and the sermon. The main worship service of the week." },
-    { "name": "Afternoon programme", "day": "Saturday", "time": null, "description": "Youth, music and mission programmes later on Sabbath." },
-    { "name": "Prayer meeting", "day": null, "time": null, "description": "A midweek time to pray together and share a short Bible study." },
-    { "name": "Other church programmes", "day": null, "time": null, "description": "Ministry meetings, choir rehearsals and special weeks." }
+    {
+      "name": "Sabbath Worship",
+      "day": "Saturday",
+      "time": "9:00 am",
+      "description": "Bible study, singing, prayer and the sermon. Everyone is welcome."
+    },
+    {
+      "name": "Bible Studies",
+      "day": "Sunday",
+      "time": null,
+      "description": "Time to study Scripture together and ask questions."
+    },
+    {
+      "name": "Adventist Men’s Ministries (AMM) and Women’s Ministries meetings",
+      "day": "Monday",
+      "time": null,
+      "description": "Fellowship, prayer and planning for the men and women of the church."
+    },
+    {
+      "name": "Elders Council Meeting",
+      "day": "Tuesday",
+      "time": null,
+      "description": "For church elders."
+    },
+    {
+      "name": "Midweek Prayers",
+      "day": "Wednesday",
+      "time": null,
+      "description": "Pause in the middle of the week to pray with others."
+    },
+    {
+      "name": "Church Choir and Singing Band rehearsals",
+      "day": "Thursday",
+      "time": null,
+      "description": "For members of the choir and singing band, and anyone who would like to join."
+    },
+    {
+      "name": "Vesper Service and Sabbath School Teachers’ Meeting",
+      "day": "Friday",
+      "time": null,
+      "description": "We welcome the Sabbath with worship. Teachers prepare the lesson together."
+    }
   ],
   "leadership": [
-    { "role": "Church pastor", "name": null },
-    { "role": "Head elder", "name": null },
-    { "role": "Church clerk", "name": null },
-    { "role": "Church treasurer", "name": null },
-    { "role": "Head deacon", "name": null },
-    { "role": "Head deaconess", "name": null },
-    { "role": "Sabbath School superintendent", "name": null },
-    { "role": "Communication leader", "name": null }
+    {
+      "role": "Church pastor",
+      "name": null,
+      "photo": null,
+      "about": "Leads the congregation, preaches, teaches and cares for members. Assigned by the conference."
+    },
+    {
+      "role": "Head elder",
+      "name": null,
+      "photo": null,
+      "about": "Leads the elders and guides the church when the pastor is away."
+    },
+    {
+      "role": "Church clerk",
+      "name": null,
+      "photo": null,
+      "about": "Keeps membership records, minutes and letters of transfer."
+    },
+    {
+      "role": "Church treasurer",
+      "name": null,
+      "photo": null,
+      "about": "Receives, records and reports the church’s tithes and offerings."
+    },
+    {
+      "role": "Head deacon",
+      "name": null,
+      "photo": null,
+      "about": "Leads the deacons, who care for the building, order and people in need."
+    },
+    {
+      "role": "Head deaconess",
+      "name": null,
+      "photo": null,
+      "about": "Leads the deaconesses, who care for members, visitors and the communion service."
+    },
+    {
+      "role": "Sabbath School superintendent",
+      "name": null,
+      "photo": null,
+      "about": "Leads the Sabbath School and its teachers."
+    },
+    {
+      "role": "Communication leader",
+      "name": null,
+      "photo": null,
+      "about": "Leads the livestream, website and social media."
+    }
   ],
   "history": null,
   "mission": null,
   "vision": null,
-  "choir": { "name": null, "rehearsalDay": null, "rehearsalTime": null, "director": null }
+  "choir": {
+    "name": "Santasi SDA Church Choir",
+    "rehearsalDay": "Thursday",
+    "rehearsalTime": null,
+    "director": null
+  },
+  "conference": "Ashanti South Ghana Conference",
+  "district": "Santasi District",
+  "youtubeChannelId": "UCN26ysGWi5VB5BJBKmkFV2g",
+  "live": {
+    "day": 6,
+    "from": 9,
+    "to": 13,
+    "schedule": [
+      {
+        "title": "Sabbath Worship",
+        "when": "Every Saturday, from 9:00 am",
+        "text": "The main service of the week, streamed from the church."
+      },
+      {
+        "title": "Special programmes",
+        "when": "On the days they take place",
+        "text": "Weeks of prayer, music nights, anniversaries and youth days are often streamed too. Subscribe on YouTube to be told when one begins."
+      }
+    ]
+  },
+  "milestones": [
+    [
+      "1989",
+      "The year on the emblem of the Hinterland Falcons, our Pathfinder club."
+    ],
+    [
+      "2024",
+      "The church celebrates its 40th anniversary from 5 October to 2 November. The theme is “Celebrating 40 years of God’s faithfulness; advancing the gospel through evangelism and education”, with Isaiah 40:31."
+    ],
+    [
+      "2026",
+      "Our church choir marks its 30th anniversary, and on 14 November the Santasi District celebrates 25 years."
+    ]
+  ]
 }

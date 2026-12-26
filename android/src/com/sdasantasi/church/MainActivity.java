@@ -26,6 +26,7 @@ import android.widget.Toast;
 
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
+import java.io.InputStream;
 import java.io.OutputStream;
 import java.util.HashMap;
 import java.util.Map;
@@ -41,6 +42,7 @@ public class MainActivity extends Activity {
     private View fullScreen;
     private WebChromeClient.CustomViewCallback fullScreenCallback;
     private String pendingText;
+    private String pendingAsset;
     private final Screen screen = new Screen();
 
     @Override
@@ -172,6 +174,27 @@ public class MainActivity extends Activity {
             runOnUiThread(new Runnable() {
                 @Override public void run() {
                     pendingText = text;
+                    pendingAsset = null;
+                    askWhereToSave(name, mimeType);
+                }
+            });
+        }
+
+        /** Saves a copy of a file that is part of the app, such as sheet music. */
+        @JavascriptInterface
+        public void saveAsset(final String path, final String name, final String mimeType) {
+            runOnUiThread(new Runnable() {
+                @Override public void run() {
+                    pendingText = null;
+                    pendingAsset = Assets.fileFor(path);
+                    askWhereToSave(name, mimeType);
+                }
+            });
+        }
+
+        private void askWhereToSave(final String name, final String mimeType) {
+            runOnUiThread(new Runnable() {
+                @Override public void run() {
                     Intent create = new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType(mimeType).putExtra(Intent.EXTRA_TITLE, name);
                     try {
                         startActivityForResult(create, SAVE_FILE);
@@ -188,10 +211,14 @@ public class MainActivity extends Activity {
         super.onActivityResult(request, result, data);
         if (request != SAVE_FILE) return;
         String text = pendingText;
+        String asset = pendingAsset;
         pendingText = null;
-        if (result != RESULT_OK || data == null || data.getData() == null || text == null) return;
-        try (OutputStream out = getContentResolver().openOutputStream(data.getData())) {
-            out.write(text.getBytes("UTF-8"));
+        pendingAsset = null;
+        if (result != RESULT_OK || data == null || data.getData() == null || (text == null && asset == null)) return;
+        try (InputStream in = text != null ? new ByteArrayInputStream(text.getBytes("UTF-8")) : getAssets().open(asset);
+             OutputStream out = getContentResolver().openOutputStream(data.getData())) {
+            byte[] part = new byte[8192];
+            for (int n; (n = in.read(part)) > 0; ) out.write(part, 0, n);
             Toast.makeText(this, "File saved", Toast.LENGTH_SHORT).show();
         } catch (IOException e) {
             Toast.makeText(this, "The file could not be saved", Toast.LENGTH_LONG).show();

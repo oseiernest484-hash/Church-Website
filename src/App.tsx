@@ -10,9 +10,11 @@ const Ministries = lazy(() => import('./pages/Ministries'))
 const MinistryDetail = lazy(() => import('./pages/MinistryDetail'))
 const Sermons = lazy(() => import('./pages/Sermons'))
 const SermonDetail = lazy(() => import('./pages/SermonDetail'))
+const Live = lazy(() => import('./pages/Live'))
 const Bible = lazy(() => import('./pages/bible/Bible'))
 const BibleReader = lazy(() => import('./pages/bible/BibleReader'))
 const BibleSearch = lazy(() => import('./pages/bible/BibleSearch'))
+const ReadingPlans = lazy(() => import('./pages/bible/ReadingPlans'))
 const MyBible = lazy(() => import('./pages/bible/MyBible'))
 const Hymns = lazy(() => import('./pages/Hymns'))
 const HymnDetail = lazy(() => import('./pages/HymnDetail'))
@@ -44,8 +46,10 @@ export default function App() {
         <Route path="ministries/:slug" element={<MinistryDetail />} />
         <Route path="sermons" element={<Sermons />} />
         <Route path="sermons/:slug" element={<SermonDetail />} />
+        <Route path="live" element={<Live />} />
         <Route path="online-bible" element={<Bible />} />
         <Route path="online-bible/search" element={<BibleSearch />} />
+        <Route path="online-bible/plans" element={<ReadingPlans />} />
         <Route path="online-bible/my-bible" element={<MyBible />} />
         <Route path="online-bible/:book" element={<BibleReader />} />
         <Route path="online-bible/:book/:chapter" element={<BibleReader />} />

@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
-import { Check, Copy, Info, Search, Share2, X } from 'lucide-react'
-import { cx } from '../utils'
+import { Check, Copy, Download, Info, Search, Share2, X } from 'lucide-react'
+import { asset, cx } from '../utils'
 import { Photo, PhotoCredit } from './Photo'
 import { Weave } from './Weave'
 
@@ -208,3 +208,11 @@ export function BackLink({ to, children }: { to: string; children: ReactNode }) 
 }
 
 export const ResultCount = ({ children }: { children: ReactNode }) => <p className="text-muted" aria-live="polite">{children}</p>
+
+/** Saves a file from /public. The Android app needs its own way to do this. */
+export function DownloadLink({ file, name, children, className = 'btn btn-line btn-small' }: { file: string; name: string; children: ReactNode; className?: string }) {
+  const mime = file.endsWith('.pdf') ? 'application/pdf' : 'audio/mpeg'
+  const app = window.SantasiApp
+  if (app?.saveAsset) return <button type="button" className={className} onClick={() => app.saveAsset?.(file, name, mime)}><Download className="size-4" aria-hidden="true" />{children}</button>
+  return <a className={className} href={asset(file)} download={name}><Download className="size-4" aria-hidden="true" />{children}</a>
+}

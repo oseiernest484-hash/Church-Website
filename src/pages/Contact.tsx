@@ -4,6 +4,7 @@ import seo from '../data/seo.json'
 import { site } from '../data'
 import { usePageMeta } from '../hooks'
 import { MessageForm } from '../components/MessageForm'
+import { WeeklyProgramme } from '../components/WeeklyProgramme'
 import { PageHeader, Section, Tbc, Value } from '../components/ui'
 
 export default function Contact() {
@@ -30,7 +31,7 @@ export default function Contact() {
               ))}
             </ul>
             <h2 className="mt-10 text-2xl">Worship schedule</h2>
-            <dl className="mt-3 border-t border-line">{site.services.slice(0, 4).map((s) => <div key={s.name} className="flex flex-wrap justify-between gap-x-4 border-b border-line py-2.5"><dt>{s.name}{s.day && <span className="text-muted">, {s.day}</span>}</dt><dd><Value of={s.time} /></dd></div>)}</dl>
+            <WeeklyProgramme className="mt-3" />
             <h2 className="mt-10 text-2xl">Social media</h2>
             <ul className="mt-3 space-y-2">{Object.entries(social).map(([k, v]) => <li key={k}>{v ? <a className="link" href={v} target="_blank" rel="noreferrer">{k}</a> : <>{k}: <Tbc /></>}</li>)}</ul>
           </div>

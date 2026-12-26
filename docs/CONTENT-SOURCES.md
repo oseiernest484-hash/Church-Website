@@ -24,11 +24,13 @@ In some countries, including the United Kingdom, the Crown holds printing rights
 
 ## Music and video in `public/media`
 
-All of it was made by computer for this project, as playback demonstrations. The tunes are in the public domain: Hymn to Joy, Old Hundredth, New Britain and China.
+The four audio files were made by computer for this project, for practice. The sheet music in `public/sheet-music` was engraved for this project from the same tunes, with public domain words. Recordings of services and choirs are played from the church's own YouTube channel. The tunes are in the public domain: Hymn to Joy, Old Hundredth, New Britain and China.
 
 ## Photographs
 
-All photographs come from Unsplash under the [Unsplash License](https://unsplash.com/license). Photographer and page are recorded in `src/data/photos.json` and shown on the website. Most were taken by West Kenya Union Conference Adventist Media. None shows SDA Santasi.
+The photographs in `public/photos` were taken by Arhin Lens (Theophilus Wilson Sackey) for Santasi Adventist Youth Ministries on 28 September 2024. The church supplied them. Before publishing more pictures of children, ask their parents or guardians.
+
+The other photographs come from Unsplash under the [Unsplash License](https://unsplash.com/license). Photographer and page are recorded in `src/data/photos.json` and shown on the website. Most were taken by West Kenya Union Conference Adventist Media. None of these shows SDA Santasi.
 
 ## Adventist beliefs and history
 
@@ -43,3 +45,14 @@ Supplied by the church on 26 December 2026 as a PNG picture and traced to SVG so
 ## Fonts
 
 Gentium Book Plus and Source Sans 3, both under the SIL Open Font License.
+
+## Church facts
+
+| Fact | Source |
+| --- | --- |
+| Weekly programme, Saturday 9:00 am | Supplied by the church, December 2026 |
+| Conference, 40th anniversary dates and theme | The anniversary banner in the 2024 photographs |
+| Hinterland Falcons, 1989, and its motto | The club emblem on the photographs |
+| Hinterland Eyas Adventurer Club | The club banner and the YouTube channel |
+| District 25th anniversary, choir 30th anniversary, events and recordings | Titles on the church's YouTube channel |
+| Email address | The church's TikTok profile |

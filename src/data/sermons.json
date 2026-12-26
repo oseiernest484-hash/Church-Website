@@ -1,149 +1,344 @@
 [
   {
-    "id": "sermon-1",
-    "slug": "the-lord-is-my-shepherd",
-    "title": "The Lord Is My Shepherd",
+    "id": "yt-dzRtyYWvyG8",
+    "slug": "the-lord-s-supper-2026-12-19",
+    "title": "The Lord’s Supper",
     "speaker": null,
-    "date": "sample:sat-1",
-    "bibleText": "Psalm 23",
+    "date": "2026-12-19",
+    "bibleText": null,
     "category": "Sabbath Sermons",
-    "photo": "pulpit",
-    "description": "A sample entry showing how a Sabbath sermon appears with its Bible text, speaker, date and recording.",
+    "playlist": "Sabbath Worship",
+    "duration": "2:06:50",
+    "photo": "preaching",
+    "description": "The communion service, streamed on Sabbath 19 December.",
     "media": {
-      "type": "video",
-      "src": "media/demo-video.mp4",
-      "poster": "media/demo-video.jpg"
+      "type": "youtube",
+      "videoId": "dzRtyYWvyG8"
     },
     "featured": true,
-    "isSample": true,
     "status": "published"
   },
   {
-    "id": "sermon-2",
-    "slug": "remember-the-sabbath-day",
-    "title": "Remember the Sabbath Day",
+    "id": "yt-3H5KEOQUWf0",
+    "slug": "prayer-conference-day-6-2026-12-18",
+    "title": "Prayer Conference, Day 6",
     "speaker": null,
-    "date": "sample:sat-2",
-    "bibleText": "Exodus 20:8-11",
-    "category": "Bible Studies",
-    "photo": "bibleHands",
-    "description": "A sample Bible study entry. Replace it with an approved recording and summary.",
-    "media": {
-      "type": "video",
-      "src": "media/demo-video.mp4",
-      "poster": "media/demo-video.jpg"
-    },
-    "featured": false,
-    "isSample": true,
-    "status": "published"
-  },
-  {
-    "id": "sermon-3",
-    "slug": "the-blessed-hope",
-    "title": "The Blessed Hope",
-    "speaker": null,
-    "date": "sample:sat-3",
-    "bibleText": "Titus 2:11-14",
-    "category": "Prophecy",
-    "photo": "handsRaised",
-    "description": "A sample entry in the Prophecy category about the return of Jesus.",
-    "media": {
-      "type": "video",
-      "src": "media/demo-video.mp4",
-      "poster": "media/demo-video.jpg"
-    },
-    "featured": false,
-    "isSample": true,
-    "status": "published"
-  },
-  {
-    "id": "sermon-4",
-    "slug": "come-unto-me",
-    "title": "Come Unto Me",
-    "speaker": null,
-    "date": "sample:sat-4",
-    "bibleText": "Matthew 11:28-30",
-    "category": "Evangelistic Messages",
-    "photo": "handUp",
-    "description": "A sample evangelistic message entry with an audio recording.",
-    "media": {
-      "type": "audio",
-      "src": "media/amazing-grace.mp3"
-    },
-    "featured": false,
-    "isSample": true,
-    "status": "published"
-  },
-  {
-    "id": "sermon-5",
-    "slug": "let-no-one-despise-your-youth",
-    "title": "Let No One Despise Your Youth",
-    "speaker": null,
-    "date": "sample:sat-5",
-    "bibleText": "1 Timothy 4:12",
-    "category": "Youth Messages",
-    "photo": "youth",
-    "description": "A sample youth message entry.",
-    "media": {
-      "type": "video",
-      "src": "media/demo-video.mp4",
-      "poster": "media/demo-video.jpg"
-    },
-    "featured": false,
-    "isSample": true,
-    "status": "published"
-  },
-  {
-    "id": "sermon-6",
-    "slug": "as-for-me-and-my-house",
-    "title": "As for Me and My House",
-    "speaker": null,
-    "date": "sample:sat-6",
-    "bibleText": "Joshua 24:14-15",
-    "category": "Family Life",
-    "photo": "family",
-    "description": "A sample family life entry without a recording, showing what visitors see before media is added.",
-    "media": {
-      "type": "none"
-    },
-    "featured": false,
-    "isSample": true,
-    "status": "published"
-  },
-  {
-    "id": "sermon-7",
-    "slug": "faith-that-works",
-    "title": "Faith That Works",
-    "speaker": null,
-    "date": "sample:sat-7",
-    "bibleText": "James 2:14-26",
-    "category": "Christian Living",
-    "photo": "garden",
-    "description": "A sample Christian living entry.",
-    "media": {
-      "type": "video",
-      "src": "media/demo-video.mp4",
-      "poster": "media/demo-video.jpg"
-    },
-    "featured": false,
-    "isSample": true,
-    "status": "published"
-  },
-  {
-    "id": "sermon-8",
-    "slug": "teach-us-to-pray",
-    "title": "Teach Us to Pray",
-    "speaker": null,
-    "date": "sample:sat-8",
-    "bibleText": "Luke 11:1-13",
+    "date": "2026-12-18",
+    "bibleText": null,
     "category": "Prayer and Spiritual Growth",
-    "photo": "prayingMan",
-    "description": "A sample entry on prayer.",
+    "playlist": "Prayer Conference 2026",
+    "duration": "1:04:18",
+    "photo": "kneeling",
+    "description": "The sixth day of our December prayer conference.",
     "media": {
-      "type": "none"
+      "type": "youtube",
+      "videoId": "3H5KEOQUWf0"
     },
     "featured": false,
-    "isSample": true,
+    "status": "published"
+  },
+  {
+    "id": "yt-3ESwUOPB5J8",
+    "slug": "prayer-conference-day-5-2026-12-17",
+    "title": "Prayer Conference, Day 5",
+    "speaker": null,
+    "date": "2026-12-17",
+    "bibleText": null,
+    "category": "Prayer and Spiritual Growth",
+    "playlist": "Prayer Conference 2026",
+    "duration": "1:27:06",
+    "photo": "kneeling",
+    "description": "The fifth day of our December prayer conference.",
+    "media": {
+      "type": "youtube",
+      "videoId": "3ESwUOPB5J8"
+    },
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "yt-YqC59yuNh-w",
+    "slug": "prayer-conference-day-4-2026-12-16",
+    "title": "Prayer Conference, Day 4",
+    "speaker": null,
+    "date": "2026-12-16",
+    "bibleText": null,
+    "category": "Prayer and Spiritual Growth",
+    "playlist": "Prayer Conference 2026",
+    "duration": "53:34",
+    "photo": "kneeling",
+    "description": "The fourth day of our December prayer conference.",
+    "media": {
+      "type": "youtube",
+      "videoId": "YqC59yuNh-w"
+    },
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "yt-ssVpbeSBK1w",
+    "slug": "prayer-conference-day-3-part-2-2026-12-15",
+    "title": "Prayer Conference, Day 3, part 2",
+    "speaker": null,
+    "date": "2026-12-15",
+    "bibleText": null,
+    "category": "Prayer and Spiritual Growth",
+    "playlist": "Prayer Conference 2026",
+    "duration": "29:10",
+    "photo": "kneeling",
+    "description": "The second part of the third day.",
+    "media": {
+      "type": "youtube",
+      "videoId": "ssVpbeSBK1w"
+    },
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "yt-f-P-W3bs0vI",
+    "slug": "prayer-conference-day-3-part-1-2026-12-15",
+    "title": "Prayer Conference, Day 3, part 1",
+    "speaker": null,
+    "date": "2026-12-15",
+    "bibleText": null,
+    "category": "Prayer and Spiritual Growth",
+    "playlist": "Prayer Conference 2026",
+    "duration": "39:58",
+    "photo": "kneeling",
+    "description": "The first part of the third day.",
+    "media": {
+      "type": "youtube",
+      "videoId": "f-P-W3bs0vI"
+    },
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "yt-yj9baERP1sA",
+    "slug": "prayer-conference-day-2-2026-12-14",
+    "title": "Prayer Conference, Day 2",
+    "speaker": null,
+    "date": "2026-12-14",
+    "bibleText": null,
+    "category": "Prayer and Spiritual Growth",
+    "playlist": "Prayer Conference 2026",
+    "duration": "1:26:25",
+    "photo": "kneeling",
+    "description": "The second day of our December prayer conference.",
+    "media": {
+      "type": "youtube",
+      "videoId": "yj9baERP1sA"
+    },
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "yt-eZ8X5empdkk",
+    "slug": "sabbath-worship-service-2026-12-12",
+    "title": "Sabbath Worship Service",
+    "speaker": null,
+    "date": "2026-12-12",
+    "bibleText": null,
+    "category": "Sabbath Sermons",
+    "playlist": "Sabbath Worship",
+    "duration": "3:27:29",
+    "photo": "choirBand",
+    "description": "The full Sabbath service, as it was streamed on our YouTube channel.",
+    "media": {
+      "type": "youtube",
+      "videoId": "eZ8X5empdkk"
+    },
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "yt-S2gwDQLdsrI",
+    "slug": "sabbath-worship-service-2026-12-05",
+    "title": "Sabbath Worship Service",
+    "speaker": null,
+    "date": "2026-12-05",
+    "bibleText": null,
+    "category": "Sabbath Sermons",
+    "playlist": "Sabbath Worship",
+    "duration": "2:23:15",
+    "photo": "choirBand",
+    "description": "The full Sabbath service, as it was streamed on our YouTube channel.",
+    "media": {
+      "type": "youtube",
+      "videoId": "S2gwDQLdsrI"
+    },
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "yt-xu6T2MDbmd8",
+    "slug": "sabbath-worship-service-2026-11-21",
+    "title": "Sabbath Worship Service",
+    "speaker": null,
+    "date": "2026-11-21",
+    "bibleText": "Exodus 20:8",
+    "category": "Sabbath Sermons",
+    "playlist": "Sabbath Worship",
+    "duration": "42:57",
+    "photo": "choirBand",
+    "description": "Part of the Sabbath service, on the theme of Exodus 20:8.",
+    "media": {
+      "type": "youtube",
+      "videoId": "xu6T2MDbmd8"
+    },
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "yt-bodyao7Y1u0",
+    "slug": "25th-anniversary-of-the-santasi-district-2026-11-14",
+    "title": "25th Anniversary of the Santasi District",
+    "speaker": null,
+    "date": "2026-11-14",
+    "bibleText": null,
+    "category": "Sabbath Sermons",
+    "playlist": "Special Days",
+    "duration": "1:32:36",
+    "photo": "praiseTeam",
+    "description": "Worship to mark 25 years of the Santasi District.",
+    "media": {
+      "type": "youtube",
+      "videoId": "bodyao7Y1u0"
+    },
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "yt-lFu7sUqYsYM",
+    "slug": "young-women-s-day-2026-11-07",
+    "title": "Young Women’s Day",
+    "speaker": null,
+    "date": "2026-11-07",
+    "bibleText": null,
+    "category": "Youth Messages",
+    "playlist": "Special Days",
+    "duration": "36:53",
+    "photo": "womenInWorship",
+    "description": "Part of the programme for Young Women’s Day.",
+    "media": {
+      "type": "youtube",
+      "videoId": "lFu7sUqYsYM"
+    },
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "yt-bN62PS6KwLE",
+    "slug": "sabbath-worship-service-2026-11-07",
+    "title": "Sabbath Worship Service",
+    "speaker": null,
+    "date": "2026-11-07",
+    "bibleText": null,
+    "category": "Sabbath Sermons",
+    "playlist": "Sabbath Worship",
+    "duration": "1:05:32",
+    "photo": "choirBand",
+    "description": "The full Sabbath service, as it was streamed on our YouTube channel.",
+    "media": {
+      "type": "youtube",
+      "videoId": "bN62PS6KwLE"
+    },
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "yt-putujcdbA9s",
+    "slug": "sabbath-worship-service-2026-10-31",
+    "title": "Sabbath Worship Service",
+    "speaker": null,
+    "date": "2026-10-31",
+    "bibleText": null,
+    "category": "Sabbath Sermons",
+    "playlist": "Sabbath Worship",
+    "duration": "1:03:07",
+    "photo": "choirBand",
+    "description": "The full Sabbath service, as it was streamed on our YouTube channel.",
+    "media": {
+      "type": "youtube",
+      "videoId": "putujcdbA9s"
+    },
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "yt-Qb5n2QlX5-E",
+    "slug": "sabbath-worship-service-2026-10-24",
+    "title": "Sabbath Worship Service",
+    "speaker": null,
+    "date": "2026-10-24",
+    "bibleText": null,
+    "category": "Sabbath Sermons",
+    "playlist": "Sabbath Worship",
+    "duration": "1:32:22",
+    "photo": "choirBand",
+    "description": "The full Sabbath service, as it was streamed on our YouTube channel.",
+    "media": {
+      "type": "youtube",
+      "videoId": "Qb5n2QlX5-E"
+    },
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "yt-AKJdJok9IJA",
+    "slug": "sabbath-worship-service-2026-10-17",
+    "title": "Sabbath Worship Service",
+    "speaker": null,
+    "date": "2026-10-17",
+    "bibleText": null,
+    "category": "Sabbath Sermons",
+    "playlist": "Sabbath Worship",
+    "duration": "2:22:35",
+    "photo": "choirBand",
+    "description": "The full Sabbath service, as it was streamed on our YouTube channel.",
+    "media": {
+      "type": "youtube",
+      "videoId": "AKJdJok9IJA"
+    },
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "yt-qXxj8Xw7FB8",
+    "slug": "sabbath-worship-service-2026-10-10",
+    "title": "Sabbath Worship Service",
+    "speaker": null,
+    "date": "2026-10-10",
+    "bibleText": null,
+    "category": "Sabbath Sermons",
+    "playlist": "Sabbath Worship",
+    "duration": "2:44:40",
+    "photo": "choirBand",
+    "description": "The full Sabbath service, as it was streamed on our YouTube channel.",
+    "media": {
+      "type": "youtube",
+      "videoId": "qXxj8Xw7FB8"
+    },
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "yt-xcgDXIf1tNU",
+    "slug": "all-day-fasting-and-prayers-2026-10-03",
+    "title": "All-Day Fasting and Prayers",
+    "speaker": null,
+    "date": "2026-10-03",
+    "bibleText": null,
+    "category": "Prayer and Spiritual Growth",
+    "playlist": "Special Days",
+    "duration": "4:27:37",
+    "photo": "kneeling",
+    "description": "A Sabbath set apart for fasting and prayer.",
+    "media": {
+      "type": "youtube",
+      "videoId": "xcgDXIf1tNU"
+    },
+    "featured": false,
     "status": "published"
   }
 ]

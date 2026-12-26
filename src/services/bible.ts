@@ -167,14 +167,32 @@ export async function searchBible(
   return { hits: found.flat(), total }
 }
 
-/** One year through the Bible: Old and New Testament chapters shared across 365 days. */
-export function readingForDay(day: number): { book: BibleBook; from: number; to: number }[] {
-  const d = Math.min(Math.max(day, 1), 365) - 1
-  return (['old', 'new'] as const).flatMap((testament) => {
-    const list = books.filter((b) => b.testament === testament).flatMap((b) => Array.from({ length: b.chapters }, (_, i) => ({ b, c: i + 1 })))
-    const slice = list.slice(Math.floor((d * list.length) / 365), Math.floor(((d + 1) * list.length) / 365))
-    const out: { book: BibleBook; from: number; to: number }[] = []
-    for (const { b, c } of slice) {
+export interface ReadingPlan {
+  id: string
+  title: string
+  description: string
+  days: number
+  /** Each track is read side by side, a little every day. */
+  tracks: string[][]
+}
+const slugs = (from: string, to: string) => books.slice(books.findIndex((b) => b.slug === from), books.findIndex((b) => b.slug === to) + 1).map((b) => b.slug)
+export const readingPlans: ReadingPlan[] = [
+  { id: 'gospels', title: 'The Gospels', days: 30, tracks: [slugs('matthew', 'john')], description: 'The life of Jesus, told four times. A good place to begin.' },
+  { id: 'psalms-proverbs', title: 'Psalms and Proverbs', days: 60, tracks: [['psalms'], ['proverbs']], description: 'Prayers, songs and wisdom for ordinary days.' },
+  { id: 'prophecy', title: 'Daniel and Revelation', days: 17, tracks: [['daniel', 'revelation']], description: 'Two books of prophecy that Adventists have long studied together. Two chapters a day.' },
+  { id: 'beginnings', title: 'Genesis and Exodus', days: 45, tracks: [['genesis', 'exodus']], description: 'Creation, the families of Abraham and Jacob, and the journey out of Egypt.' },
+  { id: 'new-testament', title: 'The New Testament', days: 90, tracks: [slugs('matthew', 'revelation')], description: 'From Matthew to Revelation in about three months.' },
+  { id: 'year', title: 'The whole Bible in a year', days: 365, tracks: [slugs('genesis', 'malachi'), slugs('matthew', 'revelation')], description: 'Some of the Old Testament and some of the New on most days.' },
+]
+
+export interface Reading { book: BibleBook; from: number; to: number }
+/** What to read on one day of a plan. The first day is 1. */
+export function planReading(plan: ReadingPlan, day: number): Reading[] {
+  const d = Math.min(Math.max(day, 1), plan.days) - 1
+  return plan.tracks.flatMap((track) => {
+    const list = track.flatMap((slug) => { const b = bookBySlug(slug)!; return Array.from({ length: b.chapters }, (_, i) => ({ b, c: i + 1 })) })
+    const out: Reading[] = []
+    for (const { b, c } of list.slice(Math.floor((d * list.length) / plan.days), Math.floor(((d + 1) * list.length) / plan.days))) {
       const last = out[out.length - 1]
       if (last?.book === b) last.to = c
       else out.push({ book: b, from: c, to: c })
@@ -182,3 +200,7 @@ export function readingForDay(day: number): { book: BibleBook; from: number; to:
     return out
   })
 }
+export const readingLabel = (r: Reading) => `${refLabel(r.book, r.from)}${r.to > r.from ? `-${r.to}` : ''}`
+
+/** Today in the one-year plan. */
+export const readingForDay = (day: number) => planReading(readingPlans[readingPlans.length - 1], day)

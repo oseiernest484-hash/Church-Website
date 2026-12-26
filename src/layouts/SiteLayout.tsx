@@ -127,7 +127,7 @@ function Footer() {
         <nav aria-label="Footer">
           <h2 className="text-xl text-white">Explore</h2>
           <ul className="mt-3">
-            {[...navigation.slice(1, 10), { to: '/visit', label: 'Visit Our Church' }, { to: '/giving', label: 'Giving' }].map((n) => (
+            {[...navigation.slice(1, 11), { to: '/visit', label: 'Visit Our Church' }, { to: '/giving', label: 'Giving' }].map((n) => (
               <li key={n.to}><Link className={line} to={n.to}>{n.label}</Link></li>
             ))}
           </ul>

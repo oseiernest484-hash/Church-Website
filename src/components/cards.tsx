@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom'
 import * as Icons from 'lucide-react'
 import type { Choral, ChurchEvent, Ministry, NewsArticle, Sermon } from '../types'
-import { dayOfMonth, formatDate, shortMonth, shortWeekday } from '../utils/dates'
-import { Photo } from './Photo'
+import { dayOfMonth, formatDate, shortMonth, shortWeekday, weekdayName } from '../utils/dates'
+import { Photo, VideoThumb } from './Photo'
 import { PlayBadge } from './Media'
 import { SampleTag, Value } from './ui'
 
@@ -10,6 +10,7 @@ const iconMap = {
   Flame: Icons.Flame, HeartHandshake: Icons.HeartHandshake, Flower2: Icons.Flower2, Baby: Icons.Baby, BookOpen: Icons.BookOpen,
   Megaphone: Icons.Megaphone, HeartPulse: Icons.HeartPulse, House: Icons.House, Radio: Icons.Radio, Music: Icons.Music,
   HandHeart: Icons.HandHeart, GraduationCap: Icons.GraduationCap,
+  Compass: Icons.Compass, Sprout: Icons.Sprout,
 }
 export function MinistryIcon({ name, className = 'size-6' }: { name: string; className?: string }) {
   const Icon = iconMap[name as keyof typeof iconMap] ?? Icons.Users
@@ -39,17 +40,18 @@ export function SermonCard({ sermon: s }: { sermon: Sermon }) {
   return (
     <article className="group relative flex flex-col">
       <div className="relative overflow-hidden rounded-[6px]">
-        <Photo id={s.photo} alt="" className="aspect-video w-full" />
+        {s.media.type === 'youtube' ? <VideoThumb videoId={s.media.videoId} photo={s.photo} className="aspect-video w-full" /> : <Photo id={s.photo} alt="" className="aspect-video w-full" />}
         {s.media.type !== 'none' && <PlayBadge small />}
+        {s.duration && <span className="absolute bottom-2 right-2 rounded-[3px] bg-forest-950/90 px-2 text-base text-white">{s.duration}</span>}
       </div>
       <div className="flex flex-1 flex-col pt-4">
         <h3 className={title}>{s.title}</h3>
-        <p className="mt-1 text-muted">{s.bibleText}, {formatDate(s.date)}</p>
-        <p className="mt-1">Speaker: <Value of={s.speaker} /></p>
+        <p className="mt-1 text-muted">{[s.bibleText, formatDate(s.date)].filter(Boolean).join(', ')}</p>
+        {s.speaker && <p className="mt-1">Speaker: {s.speaker}</p>}
         <p className="mt-2 text-muted">{s.description}</p>
         <div className="mt-auto flex items-center gap-3 pt-4">
-          <Link to={`/sermons/${s.slug}`} className="btn btn-green btn-small after:absolute after:inset-0 after:content-['']" aria-label={`${action}: ${s.title}`}>{action}</Link>
-          <SampleTag show={s.isSample} />
+          <Link to={`/sermons/${s.slug}`} className="btn btn-green btn-small after:absolute after:inset-0 after:content-['']" aria-label={`${action}: ${s.title}, ${formatDate(s.date)}`}>{action}</Link>
+          <SampleTag show={!!s.isSample} />
         </div>
       </div>
     </article>
@@ -61,17 +63,17 @@ export function ChoralCard({ choral: c }: { choral: Choral }) {
   return (
     <article className="group relative flex flex-col">
       <div className="relative overflow-hidden rounded-[6px]">
-        <Photo id={c.photo} alt="" className="aspect-[4/3] w-full" />
+        {c.media.type === 'youtube' ? <VideoThumb videoId={c.media.videoId} photo={c.photo} className="aspect-[4/3] w-full" /> : <Photo id={c.photo} alt="" className="aspect-[4/3] w-full" />}
         {c.media.type !== 'none' && <PlayBadge small />}
         {c.duration && <span className="absolute bottom-2 right-2 rounded-[3px] bg-forest-950/90 px-2 text-base text-white">{c.duration}</span>}
       </div>
       <div className="flex flex-1 flex-col pt-3.5">
         <h3 className={title}>{c.title}</h3>
         <p className="mt-1 text-muted">{c.performer}</p>
-        <p className="text-muted">{c.category}</p>
+        <p className="text-muted">{[c.category, c.language].filter(Boolean).join(', ')}</p>
         <div className="mt-auto flex items-center gap-3 pt-3.5">
           <Link to={`/chorals/${c.slug}`} className="btn btn-green btn-small after:absolute after:inset-0 after:content-['']" aria-label={`${action}: ${c.title}`}>{action}</Link>
-          <SampleTag show={c.isSample} />
+          <SampleTag show={!!c.isSample} />
         </div>
       </div>
     </article>
@@ -95,6 +97,7 @@ export function EventRow({ event: e }: { event: ChurchEvent }) {
         <p className="mt-2 flex flex-wrap gap-x-6 gap-y-1.5 text-muted">
           <span>Time: <Value of={eventTime(e)} /></span>
           <span>Venue: <Value of={e.venue} /></span>
+          {e.weekday !== undefined && <span>Every {weekdayName(e.weekday)}</span>}
           <span>{e.category}</span>
         </p>
       </div>

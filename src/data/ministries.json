@@ -3,7 +3,7 @@
     "id": "youth",
     "slug": "youth",
     "name": "Youth Ministries",
-    "photo": "youth",
+    "photo": "masterGuide",
     "icon": "Flame",
     "summary": "Helping young people know Jesus, find their gifts and lead.",
     "purpose": "Adventist Youth work guides children, teenagers and young adults into a personal faith and prepares them for service in church and society.",
@@ -18,13 +18,125 @@
     "contact": null,
     "meets": null,
     "announcement": null,
+    "status": "published",
+    "photos": [
+      "praiseTeam",
+      "flagBearer",
+      "clubLeaders"
+    ]
+  },
+  {
+    "id": "adventist-youth-society",
+    "slug": "adventist-youth-society",
+    "name": "Adventist Youth Society",
+    "photo": "praiseTeam",
+    "icon": "Flame",
+    "summary": "Worship, friendship and service for the young people of the church.",
+    "purpose": "The Adventist Youth Society (AYS) helps young people grow in faith, use their gifts and share Christ with others. It brings the church’s youth together for programmes that they plan and lead.",
+    "about": [
+      "Older teenagers and young adults often serve as counsellors for the Adventurer and Pathfinder clubs, and some train as Master Guides."
+    ],
+    "activities": [
+      "Sabbath afternoon youth programmes",
+      "Bible studies, debates and quizzes",
+      "Weeks of prayer and youth days",
+      "Community service and outreach",
+      "Training as a Master Guide"
+    ],
+    "photos": [
+      "masterGuide",
+      "clubLeaders",
+      "choirBand"
+    ],
+    "videos": [
+      {
+        "id": "lFu7sUqYsYM",
+        "title": "Young Women’s Day, 7 November 2026"
+      }
+    ],
+    "leader": null,
+    "contact": null,
+    "meets": null,
+    "announcement": null,
+    "parent": "youth",
+    "status": "published"
+  },
+  {
+    "id": "pathfinders",
+    "slug": "pathfinders",
+    "name": "Pathfinders",
+    "photo": "flagBearer",
+    "icon": "Compass",
+    "summary": "The Hinterland Falcons Pathfinder Club, for young people aged about 10 to 15.",
+    "purpose": "Pathfinders learn about God, nature and useful skills, and put them to work by serving others. Our club is the Hinterland Falcons. Its emblem carries the year 1989 and the words “We are smart and vigilant in service”.",
+    "about": [
+      "Pathfinders work through six classes, usually one each year: Friend, Companion, Explorer, Ranger, Voyager and Guide. When they complete the requirements, they receive their insignia at an investiture service.",
+      "The photographs on this page come from the club’s induction and investiture on 28 September 2024."
+    ],
+    "activities": [
+      "Class work for Friend, Companion, Explorer, Ranger, Voyager and Guide",
+      "Honours in nature, crafts, health and outreach",
+      "Marching and drill",
+      "Camping and camporees",
+      "Community service"
+    ],
+    "photos": [
+      "clubLeaders",
+      "masterGuide",
+      "choirBand"
+    ],
+    "videos": [
+      {
+        "id": "iewLILjtDuo",
+        "title": "World Pathfinder Day, part 1"
+      }
+    ],
+    "leader": null,
+    "contact": null,
+    "meets": null,
+    "announcement": null,
+    "parent": "youth",
+    "status": "published"
+  },
+  {
+    "id": "adventurers",
+    "slug": "adventurers",
+    "name": "Adventurers",
+    "photo": "adventurers",
+    "icon": "Sprout",
+    "summary": "The Hinterland Eyas Adventurer Club, for children aged about 4 to 9.",
+    "purpose": "Adventurers helps parents guide their children towards Jesus through play, stories and activities. Our club is the Hinterland Eyas. An eyas is a young falcon, not yet ready to leave the nest.",
+    "about": [
+      "Children move through classes that match their age: Little Lamb, Eager Beaver, Busy Bee, Sunbeam, Builder and Helping Hand. At about 10 they can join the Pathfinders."
+    ],
+    "activities": [
+      "Bible stories and songs",
+      "Awards for new skills",
+      "Crafts, games and nature",
+      "Family activities",
+      "World Adventurer Day"
+    ],
+    "photos": [
+      "flagBearer"
+    ],
+    "videos": [
+      {
+        "id": "GXINLZPBj4E",
+        "title": "World Adventurer Day with the Eyas Adventurer Club"
+      }
+    ],
+    "leader": null,
+    "contact": null,
+    "meets": null,
+    "announcement": null,
+    "parent": "youth",
     "status": "published"
   },
   {
     "id": "men",
     "slug": "men",
-    "name": "Men’s Ministries",
-    "photo": "prayingMan",
+    "name": "Adventist Men’s Ministries (AMM)",
+    "photo": "menInWorship",
     "icon": "HeartHandshake",
     "summary": "Encouraging men to grow as disciples, husbands, fathers and servants.",
     "purpose": "Men’s Ministries brings men together for prayer, honest conversation and practical service, so that faith shapes life at home and at work.",
@@ -36,15 +148,20 @@
     ],
     "leader": null,
     "contact": null,
-    "meets": null,
+    "meets": "Mondays",
     "announcement": null,
-    "status": "published"
+    "status": "published",
+    "photos": [
+      "preaching",
+      "speakerAtPulpit",
+      "registrationDesk"
+    ]
   },
   {
     "id": "women",
     "slug": "women",
     "name": "Women’s Ministries",
-    "photo": "women",
+    "photo": "womenInWorship",
     "icon": "Flower2",
     "summary": "Supporting women in faith, friendship, wellbeing and service.",
     "purpose": "Women’s Ministries nurtures women of every age and helps them use their gifts to serve others.",
@@ -57,15 +174,20 @@
     ],
     "leader": null,
     "contact": null,
-    "meets": null,
+    "meets": "Mondays",
     "announcement": null,
-    "status": "published"
+    "status": "published",
+    "photos": [
+      "churchMembers",
+      "choirSinging",
+      "kneeling"
+    ]
   },
   {
     "id": "children",
     "slug": "children",
     "name": "Children’s Ministries",
-    "photo": "classroom",
+    "photo": "adventurers",
     "icon": "Baby",
     "summary": "Teaching children to love Jesus in ways they enjoy and understand.",
     "purpose": "Children’s Ministries helps children from the earliest years to build a lasting friendship with Jesus in a safe and joyful setting.",
@@ -80,7 +202,10 @@
     "contact": null,
     "meets": null,
     "announcement": null,
-    "status": "published"
+    "status": "published",
+    "photos": [
+      "flagBearer"
+    ]
   },
   {
     "id": "sabbath-school",
@@ -98,15 +223,20 @@
     ],
     "leader": null,
     "contact": null,
-    "meets": null,
+    "meets": "Sabbath morning. Teachers meet on Fridays",
     "announcement": null,
-    "status": "published"
+    "status": "published",
+    "photos": [
+      "churchMembers",
+      "menInWorship",
+      "womenInWorship"
+    ]
   },
   {
     "id": "personal-ministries",
     "slug": "personal-ministries",
     "name": "Personal Ministries",
-    "photo": "bibleCover",
+    "photo": "preaching",
     "icon": "Megaphone",
     "summary": "Equipping every member to share the good news.",
     "purpose": "Personal Ministries trains and organises members to share their faith through friendship, literature, Bible studies and evangelism.",
@@ -121,7 +251,12 @@
     "contact": null,
     "meets": null,
     "announcement": null,
-    "status": "published"
+    "status": "published",
+    "photos": [
+      "speakerAtPulpit",
+      "kneeling",
+      "praiseTeam"
+    ]
   },
   {
     "id": "health",
@@ -142,13 +277,14 @@
     "contact": null,
     "meets": null,
     "announcement": null,
-    "status": "published"
+    "status": "published",
+    "photos": []
   },
   {
     "id": "family",
     "slug": "family",
     "name": "Family Ministries",
-    "photo": "family",
+    "photo": "churchMembers",
     "icon": "House",
     "summary": "Strengthening marriages, parenting and home life.",
     "purpose": "Family Ministries helps homes become places where God’s love is seen in daily life, whatever shape the family takes.",
@@ -163,13 +299,18 @@
     "contact": null,
     "meets": null,
     "announcement": null,
-    "status": "published"
+    "status": "published",
+    "photos": [
+      "womenInWorship",
+      "menInWorship",
+      "kneeling"
+    ]
   },
   {
     "id": "communication",
     "slug": "communication",
     "name": "Communication Ministries",
-    "photo": "laptops",
+    "photo": "speakerAtPulpit",
     "icon": "Radio",
     "summary": "Telling the church’s story clearly, truthfully and well.",
     "purpose": "The communication team keeps members informed and helps the wider community understand who we are and what we do.",
@@ -184,13 +325,18 @@
     "contact": null,
     "meets": null,
     "announcement": null,
-    "status": "published"
+    "status": "published",
+    "photos": [
+      "preaching",
+      "choirBand",
+      "masterGuide"
+    ]
   },
   {
     "id": "music",
     "slug": "music",
-    "name": "Music and Choir Ministries",
-    "photo": "choir",
+    "name": "Music, Choir and Singing Band",
+    "photo": "choirSinging",
     "icon": "Music",
     "summary": "Leading the congregation in praise.",
     "purpose": "Music Ministries serves worship through congregational singing, choirs, instruments and training for new musicians.",
@@ -203,9 +349,14 @@
     ],
     "leader": null,
     "contact": null,
-    "meets": null,
+    "meets": "Thursdays (choir and singing band rehearsals)",
     "announcement": null,
-    "status": "published"
+    "status": "published",
+    "photos": [
+      "choirBand",
+      "choirProcession",
+      "praiseTeam"
+    ]
   },
   {
     "id": "community-services",
@@ -226,7 +377,8 @@
     "contact": null,
     "meets": null,
     "announcement": null,
-    "status": "published"
+    "status": "published",
+    "photos": []
   },
   {
     "id": "education",
@@ -247,6 +399,7 @@
     "contact": null,
     "meets": null,
     "announcement": null,
-    "status": "published"
+    "status": "published",
+    "photos": []
   }
 ]

@@ -73,6 +73,7 @@ export default function Bible() {
                 </li>
               ))}
             </ul>
+            <Link to="/online-bible/plans" className="btn btn-line btn-small mt-4">See all reading plans</Link>
           </div>
           <div className="card p-6">
             <h2 className="text-2xl">Today’s verse</h2>
@@ -105,7 +106,7 @@ export default function Bible() {
         </div>
         <div className="mt-14 max-w-3xl text-muted">
           <h2 className="text-2xl">About these translations</h2>
-          <p className="mt-2">Every translation here is complete and may be published freely. No outside service is needed to read them.</p>
+          <p className="mt-2">Open any chapter and select “Twi and English together” to read two translations side by side. Every translation here is complete and may be published freely. No outside service is needed to read them.</p>
           <ul className="mt-3 space-y-1.5">
             {Object.values(versions).map((v) => <li key={v.short}><strong className="text-charcoal">{v.label}.</strong> {v.note}</li>)}
           </ul>

@@ -10,7 +10,7 @@ export default function PrayerRequests() {
   usePageMeta(...(seo['/prayer-requests'] as [string, string]))
   return (
     <>
-      <PageHeader title="Prayer Requests" intro="You do not have to carry it alone. Tell us how we can pray with you." photo="prayingMan" />
+      <PageHeader title="Prayer Requests" intro="You do not have to carry it alone. Tell us how we can pray with you." photo="kneeling" />
       <Section>
         <div className="grid gap-12 lg:grid-cols-[7fr_4fr] lg:gap-16">
           <MessageForm
@@ -31,7 +31,7 @@ export default function PrayerRequests() {
             <div>
               <h2 className="text-2xl">Pray with us in person</h2>
               <dl className="mt-3 space-y-3">
-                <div><dt className="text-muted">Prayer meeting</dt><dd><Value of={site.services.find((s) => s.name === 'Prayer meeting')?.time} /></dd></div>
+                <div><dt className="text-muted">Midweek Prayers</dt><dd>Every Wednesday. Time: <Value of={site.services.find((s) => s.name === 'Midweek Prayers')?.time} /></dd></div>
                 <div><dt className="text-muted">Speak to the pastor</dt><dd><Value of={site.contact.phone} /></dd></div>
               </dl>
             </div>

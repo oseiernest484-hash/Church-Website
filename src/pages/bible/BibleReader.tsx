@@ -1,13 +1,13 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
-import { AArrowDown, AArrowUp, Bookmark, Check, ChevronLeft, ChevronRight, Heart, NotebookPen, X } from 'lucide-react'
+import { AArrowDown, AArrowUp, Bookmark, Check, ChevronLeft, ChevronRight, Columns2, Heart, NotebookPen, X } from 'lucide-react'
 import type { BibleBookText, BibleVersion } from '../../types'
 import { bookBySlug, books, chapterPath, isVersion, linkedVersions, linkedVersionUrl, loadBook, refLabel, versionOptions, versions } from '../../services/bible'
-import { useBibleData } from '../../hooks/useBibleData'
+import { highlightColours, useBibleData, type HighlightColour } from '../../hooks/useBibleData'
 import { usePageMeta } from '../../hooks'
 import { cx, pageUrl } from '../../utils'
 import { CopyButton, EmptyState, SelectField, ShareButton } from '../../components/ui'
-import { BibleSearchBox, BibleTabs, StorageNote } from './shared'
+import { BibleSearchBox, BibleTabs, highlightClass, StorageNote } from './shared'
 
 const sizes = ['text-lg', 'text-xl', 'text-2xl', 'text-3xl']
 
@@ -35,9 +35,14 @@ export default function BibleReader() {
 
   const asked = query.get('version')
   const version: BibleVersion = isVersion(asked) ? asked : isVersion(data.version) ? data.version : 'kjv'
+  // The second translation comes from a shared link, or from the reader's own choice.
+  const askedWith = query.get('with')
+  const second: BibleVersion | null = isVersion(askedWith) ? askedWith : isVersion(data.compare) ? data.compare : null
+  const compare = second && second !== version ? second : null
   const focusVerse = Number(query.get('verse')) || undefined
 
   const [text, setText] = useState<BibleBookText | null>(null)
+  const [other, setOther] = useState<{ version: BibleVersion; text: BibleBookText } | null>(null)
   const [error, setError] = useState(false)
   const [attempt, setAttempt] = useState(0)
   const [selected, setSelected] = useState<number[]>([])
@@ -57,6 +62,13 @@ export default function BibleReader() {
     return () => { live = false }
   }, [slug, valid, version, attempt])
 
+  useEffect(() => {
+    if (!slug || !valid || !compare) return setOther(null)
+    let live = true
+    loadBook(compare, slug).then((t) => live && setOther({ version: compare, text: t })).catch(() => live && setError(true))
+    return () => { live = false }
+  }, [slug, valid, compare, attempt])
+
   const { visit } = data
   useEffect(() => {
     setSelected(focusVerse ? [focusVerse] : [])
@@ -70,6 +82,7 @@ export default function BibleReader() {
 
   const verses = text?.chapters[chapter - 1]
   const favSet = useMemo(() => new Set(data.favourites.filter((f) => f.slug === slug && f.chapter === chapter).map((f) => f.verse)), [data.favourites, slug, chapter])
+  const colourMap = useMemo(() => new Map(data.highlights.filter((h) => h.slug === slug && h.chapter === chapter).map((h) => [h.verse, h.colour])), [data.highlights, slug, chapter])
   const noteMap = useMemo(() => new Map(data.notes.filter((n) => n.slug === slug && n.chapter === chapter).map((n) => [n.verse, n.note])), [data.notes, slug, chapter])
 
   if (!book || !valid) {
@@ -97,7 +110,17 @@ export default function BibleReader() {
 
   const chosen = [...selected].sort((a, b) => a - b)
   const chosenRef = `${name(book, chapter)}:${verseRanges(chosen)}`
-  const chosenText = verses ? `${chosen.map((v) => verses[v - 1]).filter(Boolean).join(' ')}\n${chosenRef} (${versions[version].short})` : ''
+  const otherInfo = compare && other?.version === compare ? versions[compare] : null
+  const otherVerses = otherInfo ? other!.text.chapters[chapter - 1] : undefined
+  // Asante Twi numbers one more verse than the English versions in 3 John 1 and Revelation 12.
+  const count = Math.max(verses?.length ?? 0, otherVerses?.length ?? 0)
+  const passage = (list: string[], v: BibleVersion) => `${chosen.map((n) => list[n - 1]).filter(Boolean).join(' ')}\n${refLabel(book, chapter, undefined, undefined, v)}:${verseRanges(chosen)} (${versions[v].short})`
+  const chosenText = verses ? [passage(verses, version), otherVerses && compare && passage(otherVerses, compare)].filter(Boolean).join('\n\n') : ''
+  const setSecond = (v: BibleVersion | null) => {
+    data.setCompare(v)
+    if (askedWith) { const q = new URLSearchParams(query); q.delete('with'); setQuery(q, { replace: true }) }
+  }
+  const paint = (colour: HighlightColour | null) => { data.highlight(book.slug, chapter, chosen, colour); setSelected([]) }
   const allFavourite = chosen.length > 0 && chosen.every((v) => favSet.has(v))
   const toggle = (v: number) => { setNoteOpen(false); setSelected((p) => (p.includes(v) ? p.filter((x) => x !== v) : [...p, v])) }
 
@@ -127,7 +150,7 @@ export default function BibleReader() {
         </div>
       </div>
 
-      <article className="wrap max-w-[52rem] py-10 pb-48 sm:py-14 sm:pb-48">
+      <article className={cx('wrap py-10 pb-56 sm:py-14 sm:pb-56', compare ? 'max-w-[68rem]' : 'max-w-[52rem]')}>
         <div className="flex flex-wrap items-center justify-between gap-4">
           <h1 lang={info.lang} className="text-4xl sm:text-5xl">{name(book, chapter)}</h1>
           <div className="flex items-center" role="group" aria-label="Reading options">
@@ -136,7 +159,13 @@ export default function BibleReader() {
             <button type="button" className="icon-btn" aria-pressed={bookmarked} onClick={() => data.toggleBookmark(book.slug, chapter)} aria-label={bookmarked ? 'Remove bookmark' : 'Bookmark this chapter'}><Bookmark className={cx('size-6', bookmarked && 'fill-gold-500 text-gold-700')} /></button>
           </div>
         </div>
-        <p className="mt-1 text-muted">{info.lang === 'tw' && `${refLabel(book, chapter)}, `}{info.name}</p>
+        <div className="mt-5 flex flex-wrap items-end gap-x-4 gap-y-3 rounded-[6px] bg-mist p-3">
+          <button type="button" className={cx('btn btn-small', compare ? 'btn-green' : 'btn-line bg-white')} aria-pressed={!!compare} onClick={() => setSecond(compare ? null : version === 'twi' ? 'kjv' : 'twi')}>
+            <Columns2 className="size-5" aria-hidden="true" />{version === 'twi' ? 'English and Twi together' : 'Twi and English together'}
+          </button>
+          {compare && <SelectField className="w-full sm:w-72" label="Second translation" value={compare} onChange={(v) => setSecond(v as BibleVersion)} options={versionOptions.filter((o) => o.value !== version)} />}
+        </div>
+        <p className="mt-4 text-muted">{info.lang === 'tw' && `${refLabel(book, chapter)}, `}{info.name}{otherInfo && ` with the ${otherInfo.name}`}</p>
         {text?.titles?.[chapter] && <p className="mt-5 font-serif text-lg italic text-muted">{text.titles[chapter]}</p>}
 
         {error ? (
@@ -149,16 +178,27 @@ export default function BibleReader() {
           </div>
         ) : (
           <>
-            <p className="mt-5 text-muted">Tap a verse to copy, share, save or add a note.</p>
-            <ol lang={info.lang} className={cx('scripture mt-4', sizes[data.size] ?? sizes[1])}>
-              {verses.map((v, k) => {
+            <p className="mt-5 text-muted">Tap a verse to copy, share, highlight, save or add a note.</p>
+            <ol className={cx('scripture mt-4', sizes[data.size] ?? sizes[1])}>
+              {Array.from({ length: count }, (_, k) => {
                 const n = k + 1
+                const v = verses[k]
+                const w = otherVerses?.[k]
+                const colour = colourMap.get(n)
                 const on = selected.includes(n)
                 return (
-                  <li key={n} id={`verse-${n}`} className={cx('-mx-2 grid grid-cols-[1.75em_1fr] rounded-[4px] px-2 py-1 sm:grid-cols-[2em_1fr]', on && 'bg-gold-100')}>
+                  <li key={n} id={`verse-${n}`} className={cx('-mx-2 grid grid-cols-[1.75em_1fr] rounded-[4px] px-2 py-1 sm:grid-cols-[2em_1fr]', otherVerses && 'border-b border-line py-2.5', on && 'bg-gold-100 outline-2 outline-gold-500')}>
                     <button type="button" aria-pressed={on} aria-label={`Select verse ${n}`} onClick={() => toggle(n)} className="self-start text-left font-sans text-[0.75em] font-bold leading-[2.35] text-forest-600">{n}</button>
                     <div>
-                    {v ? <span className="cursor-pointer" onClick={() => !window.getSelection()?.toString() && toggle(n)}>{v}</span> : <span lang="en" className="font-sans text-base italic text-muted">{info.gap}</span>}
+                    <div className={cx(otherVerses && 'grid gap-x-8 gap-y-1.5 sm:grid-cols-2')}>
+                      {([[v, info], ...(otherInfo ? [[w, otherInfo]] : [])] as [string | undefined, typeof info][]).map(([t, i], col) => (
+                        <p key={i.short} className={cx(col === 1 && 'max-sm:text-forest-700')}>
+                          {t ? <span lang={i.lang} className={cx('cursor-pointer box-decoration-clone', colour && cx('rounded-[3px] px-0.5 text-charcoal', highlightClass[colour]))} onClick={() => !window.getSelection()?.toString() && toggle(n)}>{t}</span>
+                            : <span className="font-sans text-base italic text-muted">{t === undefined ? 'This translation has no verse with this number.' : i.gap}</span>}
+                        </p>
+                      ))}
+                    </div>
+                    {colour && <span className="sr-only">Highlighted in {colour}</span>}
                     {favSet.has(n) && <Heart className="ml-2 inline size-4 fill-gold-500 text-gold-700" aria-label="Favourite" />}
                     {noteMap.has(n) && <span className="mt-1 block rounded-[4px] border-l-4 border-gold-500 bg-mist px-3 py-1.5 font-sans text-base leading-normal"><span className="font-semibold">Your note:</span> {noteMap.get(n)}</span>}
                     </div>
@@ -171,7 +211,7 @@ export default function BibleReader() {
               <ShareButton label="Share chapter" title={name(book, chapter)} text={`${name(book, chapter)} (${info.short})`} url={pageUrl(chapterPath(book.slug, chapter, undefined, version))} />
             </div>
             <div className="mt-8">{pager}</div>
-            {info.credit && <p className="mt-10 text-base text-muted">{info.credit.text} <a className="link" href={info.credit.url} target="_blank" rel="noreferrer">{info.credit.licence}</a></p>}
+            {[info, otherInfo].map((i) => i?.credit && <p key={i.short} className="mt-10 text-base text-muted">{i.credit.text} <a className="link" href={i.credit.url} target="_blank" rel="noreferrer">{i.credit.licence}</a></p>)}
             <section aria-labelledby="elsewhere" className="mt-10 rounded-[6px] bg-forest-50 p-5">
               <h2 id="elsewhere" className="text-xl">Read {refLabel(book, chapter)} in another version</h2>
               <p className="mt-1 text-base text-muted">These versions belong to their publishers, so they open on Bible Gateway.</p>
@@ -201,16 +241,26 @@ export default function BibleReader() {
                 </div>
               </form>
             ) : (
+              <>
+              <div className="mb-2.5 flex items-center gap-2" role="group" aria-label="Highlight colour">
+                <span className="mr-1 font-semibold">Highlight</span>
+                {highlightColours.map((c) => {
+                  const active = chosen.every((n) => colourMap.get(n) === c)
+                  return <button key={c} type="button" aria-label={active ? `Remove ${c} highlight` : `Highlight in ${c}`} aria-pressed={active} onClick={() => paint(active ? null : c)} className={cx('flex size-11 items-center justify-center rounded-full border-2', highlightClass[c], active ? 'border-forest-900' : 'border-forest-200')}>{active && <Check className="size-5" aria-hidden="true" />}</button>
+                })}
+                {chosen.some((n) => colourMap.has(n)) && <button type="button" className="icon-btn" onClick={() => paint(null)} aria-label="Remove highlight"><X className="size-5" /></button>}
+              </div>
               <div className="flex flex-wrap gap-2">
                 <CopyButton text={chosenText} />
-                <ShareButton title={chosenRef} text={chosenText} url={pageUrl(chapterPath(book.slug, chapter, chosen[0], version))} />
-                <button type="button" className="btn btn-line btn-small" aria-pressed={allFavourite} onClick={() => chosen.filter((v) => allFavourite || !favSet.has(v)).forEach((v) => data.toggleFavourite({ slug: book.slug, chapter, verse: v, text: verses[v - 1], version }))}>
+                <ShareButton title={chosenRef} text={chosenText} url={pageUrl(`${chapterPath(book.slug, chapter, chosen[0], version)}${compare ? `&with=${compare}` : ''}`)} />
+                <button type="button" className="btn btn-line btn-small" aria-pressed={allFavourite} onClick={() => chosen.filter((v) => allFavourite || !favSet.has(v)).forEach((v) => data.toggleFavourite({ slug: book.slug, chapter, verse: v, text: verses[v - 1] ?? '', version }))}>
                   <Heart className={cx('size-4', allFavourite && 'fill-gold-500')} aria-hidden="true" />{allFavourite ? 'Remove favourite' : 'Favourite'}
                 </button>
                 <button type="button" className="btn btn-line btn-small" onClick={() => { setDraft(noteMap.get(chosen[0]) ?? ''); setNoteOpen(true); setTimeout(() => noteRef.current?.focus(), 0) }}>
                   <NotebookPen className="size-4" aria-hidden="true" />{noteMap.has(chosen[0]) ? 'Edit note' : 'Add note'}
                 </button>
               </div>
+              </>
             )}
           </div>
         </div>
