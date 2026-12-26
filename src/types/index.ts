@@ -45,7 +45,11 @@ export interface Ministry extends BaseRecord {
   leader: string | null
   contact: string | null
   meets: string | null
+  /** Paragraphs are separated by an empty line. */
   announcement: string | null
+  announcementTitle?: string | null
+  announcementBy?: string | null
+  announcementRole?: string | null
 }
 
 export interface Sermon extends BaseRecord {

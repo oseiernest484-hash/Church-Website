@@ -1,12 +1,12 @@
 import { Link, useParams } from 'react-router-dom'
-import { Check } from 'lucide-react'
+import { Check, Megaphone } from 'lucide-react'
 import { useCollection, usePageMeta } from '../hooks'
 import { toISO } from '../utils/dates'
 import { leadership, leadershipNote } from '../data'
 import { EventRow, MinistryCard, MinistryIcon, TeamCard } from '../components/cards'
 import { OpenOnYouTube, YouTube } from '../components/Media'
 import { Photo } from '../components/Photo'
-import { BackLink, PageHeader, Section, Tbc, Value } from '../components/ui'
+import { BackLink, PageHeader, Section, Value } from '../components/ui'
 import { MissingRecord } from '../components/MissingRecord'
 
 /** Weekly programmes and events that belong to a ministry. */
@@ -35,6 +35,13 @@ export default function MinistryDetail() {
         {parent ? <BackLink to={`/ministries/${parent.slug}`}>{parent.name}</BackLink> : <BackLink to="/ministries">All ministries</BackLink>}
         <div className="mt-6 grid gap-12 lg:grid-cols-[7fr_4fr] lg:gap-16">
           <div className="space-y-12 text-lg">
+            {m.announcement && (
+              <section className="card border-t-4 border-t-gold-500 p-6 sm:p-8">
+                <h2 className="flex gap-3 text-2xl sm:text-3xl"><Megaphone className="mt-0.5 size-7 shrink-0 text-gold-700" aria-hidden="true" />{m.announcementTitle ?? 'Announcement'}</h2>
+                <div className="mt-4 space-y-3">{m.announcement.split('\n\n').map((t) => <p key={t}>{t}</p>)}</div>
+                {m.announcementBy && <p className="mt-5"><strong className="block font-serif text-xl text-forest-800">{m.announcementBy}</strong>{m.announcementRole}</p>}
+              </section>
+            )}
             <section>
               <h2 className="flex items-center gap-3 text-3xl"><span className="text-gold-700"><MinistryIcon name={m.icon} className="size-8" /></span>Purpose</h2>
               <p className="mt-3">{m.purpose}</p>
@@ -77,19 +84,15 @@ export default function MinistryDetail() {
               </section>
             )}
           </div>
-          <aside className="space-y-8 lg:sticky lg:top-20 lg:self-start">
+          <aside className="order-first lg:sticky lg:top-20 lg:order-none lg:self-start">
             <div className="card border-t-4 border-t-gold-500 p-6">
               <h2 className="text-2xl">Get in touch</h2>
               <dl className="mt-4 space-y-4">
                 <div><dt className="text-muted">{teams.length ? `Leader for ${leadership.year}` : 'Leader'}</dt><dd><Value of={m.leader} /></dd></div>
-                <div><dt className="text-muted">Contact</dt><dd><Value of={m.contact} /></dd></div>
-                <div><dt className="text-muted">Meets</dt><dd><Value of={m.meets} /></dd></div>
+                {m.contact && <div><dt className="text-muted">Contact</dt><dd>{m.contact}</dd></div>}
+                {m.meets && <div><dt className="text-muted">Meets</dt><dd>{m.meets}</dd></div>}
               </dl>
               <Link to="/contact" className="btn btn-line mt-6 w-full">Contact the church</Link>
-            </div>
-            <div className="card p-6">
-              <h2 className="text-2xl">Announcements</h2>
-              <p className="mt-3">{m.announcement ?? <Tbc>No announcement yet</Tbc>}</p>
             </div>
           </aside>
         </div>

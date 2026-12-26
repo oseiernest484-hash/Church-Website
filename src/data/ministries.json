@@ -16,14 +16,17 @@
     ],
     "leader": "Kwadwo Antwi",
     "contact": null,
-    "meets": null,
-    "announcement": null,
+    "meets": "Saturday afternoon",
+    "announcement": "All youth members are encouraged to actively participate in church programmes and activities. Let us remain united, committed to God’s work and supportive of one another.\n\nYour presence and participation matter. Stay connected and stay blessed!",
     "status": "published",
     "photos": [
       "praiseTeam",
       "flagBearer",
       "clubLeaders"
-    ]
+    ],
+    "announcementTitle": "Announcement from the Youth Leader",
+    "announcementBy": "Youth Leader",
+    "announcementRole": "Santasi Seventh-day Adventist Church"
   },
   {
     "id": "adventist-youth-society",
@@ -56,10 +59,13 @@
     ],
     "leader": "Kwadwo Antwi",
     "contact": null,
-    "meets": null,
-    "announcement": null,
+    "meets": "Saturday afternoon",
+    "announcement": "All youth members are encouraged to actively participate in church programmes and activities. Let us remain united, committed to God’s work and supportive of one another.\n\nYour presence and participation matter. Stay connected and stay blessed!",
     "parent": "youth",
-    "status": "published"
+    "status": "published",
+    "announcementTitle": "Announcement from the Youth Leader",
+    "announcementBy": "Youth Leader",
+    "announcementRole": "Santasi Seventh-day Adventist Church"
   },
   {
     "id": "pathfinders",
@@ -93,10 +99,13 @@
     ],
     "leader": "Anita Prempeh",
     "contact": null,
-    "meets": null,
-    "announcement": null,
+    "meets": "Saturday, 3:00 pm to 5:00 pm",
+    "announcement": "All Pathfinders are encouraged to remain active, disciplined and committed to our club activities. Let us continue to grow in faith, develop our skills and uphold the values of the Pathfinder Club.\n\nStay focused, stay prepared and keep the Pathfinder spirit alive!",
     "parent": "youth",
-    "status": "published"
+    "status": "published",
+    "announcementTitle": "Announcement from the Pathfinders Leader",
+    "announcementBy": "Anita Prempeh",
+    "announcementRole": "Pathfinders Leader, Santasi SDA Church"
   },
   {
     "id": "adventurers",
@@ -127,10 +136,13 @@
     ],
     "leader": "Dorcas Aidoo",
     "contact": null,
-    "meets": null,
-    "announcement": null,
+    "meets": "Saturday, 3:00 pm to 5:00 pm",
+    "announcement": "All Adventurers and parents are encouraged to actively participate in our club activities. Let us work together to help our children grow in faith, develop good character and learn important life values.\n\nThank you for your continued support and commitment!",
     "parent": "youth",
-    "status": "published"
+    "status": "published",
+    "announcementTitle": "Announcement from the Adventurers Leader",
+    "announcementBy": "Dorcas Aidoo",
+    "announcementRole": "Adventurers Leader, Santasi SDA Church"
   },
   {
     "id": "men",
@@ -148,14 +160,17 @@
     ],
     "leader": "Harrison Donkor",
     "contact": null,
-    "meets": "Mondays, from 6:00 pm",
-    "announcement": null,
+    "meets": "Monday, from 6:00 pm",
+    "announcement": "All men of Santasi SDA Church are invited to our next meeting. Come and fellowship, grow spiritually and strengthen our brotherhood as we work together in God’s service.\n\nDon’t just hear about it—be there! Make your presence count. Join us at our next meeting!",
     "status": "published",
     "photos": [
       "preaching",
       "speakerAtPulpit",
       "registrationDesk"
-    ]
+    ],
+    "announcementTitle": "Announcement from Adventist Men’s Ministries",
+    "announcementBy": "Harrison Donkor",
+    "announcementRole": "Leader, Adventist Men’s Ministries, Santasi SDA Church"
   },
   {
     "id": "women",
@@ -174,14 +189,17 @@
     ],
     "leader": "Diana Mintah",
     "contact": null,
-    "meets": "Mondays, from 6:00 pm",
-    "announcement": null,
+    "meets": "Monday, from 6:00 pm",
+    "announcement": "All women of Santasi SDA Church, this is your invitation to join us at our next Women’s Ministries meeting! Come and connect, share, learn and grow in faith as we strengthen one another in Christ.\n\nDon’t miss this opportunity! Be present, get involved and invite another woman to join you. We look forward to seeing you there!",
     "status": "published",
     "photos": [
       "churchMembers",
       "choirSinging",
       "kneeling"
-    ]
+    ],
+    "announcementTitle": "Announcement from Women’s Ministries",
+    "announcementBy": "Diana Mintah",
+    "announcementRole": "Leader, Women’s Ministries, Santasi SDA Church"
   },
   {
     "id": "children",
@@ -200,12 +218,15 @@
     ],
     "leader": "Cecilia Ntsiful",
     "contact": null,
-    "meets": null,
-    "announcement": null,
+    "meets": "Every Sabbath",
+    "announcement": "Parents and guardians, we invite you to bring your children and let them be part of our Children’s Ministries programmes. It is a wonderful opportunity for them to learn God’s Word, build friendships and grow in faith.\n\nDon’t let your children miss out! Bring them along, encourage their participation and help them grow closer to Jesus. Join us!",
     "status": "published",
     "photos": [
       "flagBearer"
-    ]
+    ],
+    "announcementTitle": "Announcement from Children’s Ministries",
+    "announcementBy": "Cecilia Ntsiful",
+    "announcementRole": "Leader, Children’s Ministries, Santasi SDA Church"
   },
   {
     "id": "sabbath-school",
@@ -223,14 +244,17 @@
     ],
     "leader": "Akwasi Aboagye",
     "contact": null,
-    "meets": "Saturdays, 9:00 am to 10:30 am",
-    "announcement": null,
+    "meets": "Saturday, 9:00 am to 10:30 am",
+    "announcement": "Sabbath School – The Heart of the Church!\n\nJoin us every Sabbath as we study God’s Word, share in fellowship and strengthen our relationship with Christ. Sabbath School is where faith is nurtured, friendships are built and lives are transformed through the study of Scripture.\n\nDon’t miss out! Make Sabbath School a priority. Come early, participate actively and invite someone to join you. Let’s grow together in God’s Word!",
     "status": "published",
     "photos": [
       "churchMembers",
       "menInWorship",
       "womenInWorship"
-    ]
+    ],
+    "announcementTitle": "Announcement from Sabbath School",
+    "announcementBy": "Akwasi Aboagye",
+    "announcementRole": "Leader, Sabbath School, Santasi SDA Church"
   },
   {
     "id": "personal-ministries",
@@ -250,13 +274,16 @@
     "leader": "Emmanuel Ntsiful",
     "contact": null,
     "meets": null,
-    "announcement": null,
+    "announcement": "Every member has a part to play in sharing the love and hope of Jesus Christ. Join Personal Ministries as we reach out to our community, share God’s Word and bring others closer to Christ.\n\nThe mission needs you! Get involved, share your faith and become a blessing to someone. Don’t just be a church member—be a witness for Christ!",
     "status": "published",
     "photos": [
       "speakerAtPulpit",
       "kneeling",
       "praiseTeam"
-    ]
+    ],
+    "announcementTitle": "Announcement from Personal Ministries",
+    "announcementBy": "Emmanuel Ntsiful",
+    "announcementRole": "Leader, Personal Ministries, Santasi SDA Church"
   },
   {
     "id": "health",
@@ -276,9 +303,12 @@
     "leader": "Peter Amponsah",
     "contact": null,
     "meets": null,
-    "announcement": null,
+    "announcement": "Our bodies are God’s gifts, and caring for our health is part of our Christian responsibility. Join Health Ministries as we promote healthy living, encourage wellness and share practical ways to care for our physical, mental and spiritual well-being.\n\nYour health matters! Get involved, embrace healthy living and invite someone to join us. Together, let’s build a healthier church and community!",
     "status": "published",
-    "photos": []
+    "photos": [],
+    "announcementTitle": "Announcement from Health Ministries",
+    "announcementBy": "Peter Amponsah",
+    "announcementRole": "Leader, Health Ministries, Santasi SDA Church"
   },
   {
     "id": "family",
@@ -298,13 +328,16 @@
     "leader": "Tabi Agyei",
     "contact": null,
     "meets": null,
-    "announcement": null,
+    "announcement": "Strong families build a strong church. Join Family Life Ministries as we promote love, unity, understanding and Christ-centred relationships in our homes and communities.\n\nYour family matters! Be part of this ministry, participate in our programmes and take practical steps towards building a stronger, happier and Christ-centred home. Join us!",
     "status": "published",
     "photos": [
       "womenInWorship",
       "menInWorship",
       "kneeling"
-    ]
+    ],
+    "announcementTitle": "Announcement from Family Life Ministries",
+    "announcementBy": "Tabi Agyei",
+    "announcementRole": "Leader, Family Life Ministries, Santasi SDA Church"
   },
   {
     "id": "communication",
@@ -324,13 +357,16 @@
     "leader": "Shadrack Berko",
     "contact": null,
     "meets": null,
-    "announcement": null,
+    "announcement": "The Gospel must reach beyond the church walls! Join us as we use communication, media and digital platforms to share God’s Word, spread the message of hope and connect more people to Christ.\n\nYour voice, skills and creativity can make a difference! Get involved, use your digital platforms to share the Gospel and help us reach more people for Jesus. Be part of the mission!",
     "status": "published",
     "photos": [
       "preaching",
       "choirBand",
       "masterGuide"
-    ]
+    ],
+    "announcementTitle": "Announcement from Communication, Public Ministry and Digital Evangelism",
+    "announcementBy": "Shadrack Berko",
+    "announcementRole": "Leader, Communication, Public Ministry and Digital Evangelism, Santasi SDA Church"
   },
   {
     "id": "music",
@@ -349,14 +385,17 @@
     ],
     "leader": "Japhet Okrah",
     "contact": null,
-    "meets": "Thursdays, from 6:00 pm",
-    "announcement": null,
+    "meets": "Thursday, from 6:00 pm",
+    "announcement": "Music is a powerful way to worship God, inspire hearts and share the Gospel. We invite all singers, instrumentalists and music lovers to be part of our Music Ministry as we use our gifts and talents to glorify God.\n\nDo you have a passion for music? Don’t keep your talent to yourself! Join the Music Ministry, get involved and use your gift in God’s service. Let us make a joyful noise unto the Lord!",
     "status": "published",
     "photos": [
       "choirBand",
       "choirProcession",
       "praiseTeam"
-    ]
+    ],
+    "announcementTitle": "Announcement from Music Ministry",
+    "announcementBy": "Japhet Okrah",
+    "announcementRole": "Leader, Music Ministry, Santasi SDA Church"
   },
   {
     "id": "community-services",
@@ -376,9 +415,12 @@
     "leader": "Augustine Owusu Ansah",
     "contact": null,
     "meets": null,
-    "announcement": null,
+    "announcement": "At Santasi SDA Church, we believe everyone matters and no one should be left behind. The Welfare and Special Needs Ministry is committed to showing Christ’s love through care, compassion, support and practical assistance to those in need.\n\nYou can make a difference! Get involved, extend a helping hand and help us build a caring and inclusive church where everyone feels valued and supported. Join the mission of service!",
     "status": "published",
-    "photos": []
+    "photos": [],
+    "announcementTitle": "Announcement from Welfare and Special Needs Ministry",
+    "announcementBy": "Augustine Owusu Ansah",
+    "announcementRole": "Leader, Welfare and Special Needs Ministry, Santasi SDA Church"
   },
   {
     "id": "education",
@@ -398,8 +440,11 @@
     "leader": "J. Y. Nsiah",
     "contact": null,
     "meets": null,
-    "announcement": null,
+    "announcement": "Education opens doors, builds character and prepares us for a brighter future. Join the Education Ministry as we promote academic excellence, lifelong learning and Christian values among our members, children and young people.\n\nYour growth matters! Get involved, support educational initiatives and encourage the next generation to pursue knowledge with purpose. Together, let’s build a learning community rooted in faith!",
     "status": "published",
-    "photos": []
+    "photos": [],
+    "announcementTitle": "Announcement from Education Ministry",
+    "announcementBy": "J. Y. Nsiah",
+    "announcementRole": "Leader, Education Ministry, Santasi SDA Church"
   }
 ]

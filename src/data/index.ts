@@ -28,6 +28,9 @@ export interface Site {
   youtubeChannelId: string
   live: { day: number; from: number; to: number; schedule: { title: string; when: string; text: string }[] }
   milestones: string[][]
+  giving: { phone: Nullable }
+  /** Spoken in our services. */
+  languages: Nullable
   history: Nullable
   mission: Nullable
   vision: Nullable

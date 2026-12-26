@@ -110,7 +110,6 @@ export default function Bible() {
           <ul className="mt-3 space-y-1.5">
             {Object.values(versions).map((v) => <li key={v.short}><strong className="text-charcoal">{v.label}.</strong> {v.note}</li>)}
           </ul>
-          <p className="mt-3">The NIV, NLT, NKJV, ESV and other copyrighted versions can be added only with their publishers’ permission. Until then, each chapter links to them on Bible Gateway.</p>
         </div>
       </Section>
     </>

@@ -5,7 +5,7 @@ import { site, socialLinks } from '../data'
 import { usePageMeta } from '../hooks'
 import { MessageForm } from '../components/MessageForm'
 import { WeeklyProgramme } from '../components/WeeklyProgramme'
-import { PageHeader, PhoneLinks, Section, Tbc, Value } from '../components/ui'
+import { EmailLink, PageHeader, PhoneLinks, Section, Tbc, Value } from '../components/ui'
 
 export default function Contact() {
   usePageMeta(...(seo['/contact'] as [string, string]))
@@ -13,7 +13,7 @@ export default function Contact() {
   const items = [
     { icon: MapPin, title: 'Address', rows: [['Area', site.locality], ['Address', contact.address], ['Ghana Post GPS', contact.digitalAddress]] },
     { icon: Phone, title: 'Telephone', rows: [['Call', contact.phone && <PhoneLinks className="link" />], ...(contact.whatsapp ? [['WhatsApp', contact.whatsapp] as const] : [])] },
-    { icon: Mail, title: 'Email', rows: [['General enquiries', contact.email && <a className="link" href={`mailto:${contact.email}`}>{contact.email}</a>]] },
+    { icon: Mail, title: 'Email', rows: [['General enquiries', contact.email && <EmailLink className="link" email={contact.email} />]] },
     { icon: Clock, title: 'Office hours', rows: [['Open', contact.officeHours]] },
   ] as const
   return (

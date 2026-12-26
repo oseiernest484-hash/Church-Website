@@ -84,10 +84,11 @@ public class MainActivity extends Activity {
     }
 
     private void openOutside(Uri uri) {
+        boolean email = "mailto".equals(uri.getScheme());
         try {
-            startActivity(new Intent(Intent.ACTION_VIEW, uri).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+            startActivity(new Intent(email ? Intent.ACTION_SENDTO : Intent.ACTION_VIEW, uri).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
         } catch (ActivityNotFoundException e) {
-            Toast.makeText(this, "No app on this phone can open that link", Toast.LENGTH_LONG).show();
+            Toast.makeText(this, email ? "No email app is set up on this phone. Copy the address instead." : "No app on this phone can open that link", Toast.LENGTH_LONG).show();
         }
     }
 

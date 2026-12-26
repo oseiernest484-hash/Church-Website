@@ -219,8 +219,45 @@ export function DownloadLink({ file, name, children, className = 'btn btn-line b
 }
 
 /** Phone numbers from site.json, separated by "/". Each one can be tapped to call. */
-export function PhoneLinks({ className }: { className?: string }) {
-  const numbers = site.contact.phone?.split('/').map((n) => n.trim()).filter(Boolean) ?? []
+export function PhoneLinks({ className, of = site.contact.phone }: { className?: string; of?: string | null }) {
+  const numbers = of?.split('/').map((n) => n.trim()).filter(Boolean) ?? []
   if (!numbers.length) return null
   return <>{numbers.map((n, i) => <span key={n}>{i > 0 && ' or '}<a className={cx('whitespace-nowrap', className)} href={`tel:${n.replace(/\D/g, '').replace(/^0/, '+233')}`}>{n}</a></span>)}</>
+}
+
+export const gmailUrl = (to: string, subject = '', body = '') =>
+  `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(to)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
+
+/**
+ * An email address. A plain mailto link does nothing when no email app is set
+ * up on the phone or computer, so this offers other ways as well.
+ */
+export function EmailLink({ email, className }: { email: string; className?: string }) {
+  const box = useRef<HTMLDialogElement>(null)
+  const id = useId()
+  const [open, setOpen] = useState(false)
+  const close = () => box.current?.close()
+  useEffect(() => {
+    if (open) box.current?.showModal()
+  }, [open])
+  return (
+    <>
+      <a className={className} href={`mailto:${email}`} onClick={(e) => { e.preventDefault(); setOpen(true) }}>{email}</a>
+      {open && <dialog ref={box} onClose={() => setOpen(false)} aria-labelledby={id} onClick={(e) => e.target === box.current && close()} className="m-auto w-[min(26rem,calc(100vw-2rem))] rounded-[6px] bg-white p-0 text-base text-charcoal backdrop:bg-black/60">
+        <div className="p-6">
+          <div className="flex items-start justify-between gap-4">
+            <h2 id={id} className="text-2xl text-forest-900">Email the church</h2>
+            <button type="button" onClick={close} aria-label="Close" className="-mr-2 -mt-2 flex size-11 shrink-0 items-center justify-center rounded-[4px] hover:bg-forest-50"><X className="size-6" aria-hidden="true" /></button>
+          </div>
+          <p className="mt-1 break-words font-semibold">{email}</p>
+          <div className="mt-5 grid gap-3">
+            <a className="btn btn-green" href={`mailto:${email}`}>Open my email app</a>
+            <a className="btn btn-line" href={gmailUrl(email)} target="_blank" rel="noreferrer">Open Gmail on the web</a>
+            <CopyButton text={email} label="Copy the address" className="btn btn-line" />
+          </div>
+          <p className="mt-4 text-muted">If nothing opens, copy the address and paste it into a new email.</p>
+        </div>
+      </dialog>}
+    </>
+  )
 }

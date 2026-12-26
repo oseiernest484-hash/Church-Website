@@ -11,7 +11,7 @@ import { EventRow, MinistryCard, NewsCard, SermonCard } from '../components/card
 import { PlayBadge } from '../components/Media'
 import { Photo, PhotoCredit, VideoThumb } from '../components/Photo'
 import { SabbathPanel } from '../components/SabbathPanel'
-import { CopyButton, Heading, Section, ShareButton, Tbc } from '../components/ui'
+import { CopyButton, Heading, PhoneLinks, Section, ShareButton } from '../components/ui'
 import { WeeklyProgramme } from '../components/WeeklyProgramme'
 import { Weave } from '../components/Weave'
 
@@ -177,7 +177,7 @@ export default function Home() {
           <div>
             <h2 id="giving" className="flex items-center gap-3 text-3xl sm:text-4xl"><HandCoins className="size-9 shrink-0 text-gold-700" aria-hidden="true" />Giving</h2>
             <p className="mt-3 max-w-2xl text-lg">Tithes and offerings support the spread of the gospel, our ministries and people in need. You may give during any worship service.</p>
-            <p className="mt-2">Mobile money and bank details: <Tbc>To be approved by the church treasurer</Tbc></p>
+            <p className="mt-2">Other approved ways to give: <PhoneLinks className="link" of={site.giving.phone} /></p>
           </div>
           <Link to="/giving" className="btn btn-green">Learn about giving</Link>
         </div>

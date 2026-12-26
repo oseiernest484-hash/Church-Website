@@ -35,7 +35,7 @@ export const collections: Record<CollectionName, AdminCollection> = {
       { name: 'leader', label: 'Leader', type: 'text', help: 'Leave empty until confirmed.' },
       { name: 'contact', label: 'Contact', type: 'text', help: 'Leave empty until confirmed.' },
       { name: 'meets', label: 'Meeting time', type: 'text' },
-      { name: 'announcement', label: 'Announcement', type: 'textarea' }, photo,
+      { name: 'announcementTitle', label: 'Announcement heading', type: 'text' }, { name: 'announcement', label: 'Announcement', type: 'textarea' }, { name: 'announcementBy', label: 'Announcement signed by', type: 'text' }, { name: 'announcementRole', label: 'Their role', type: 'text' }, photo,
     ],
   },
   sermons: {

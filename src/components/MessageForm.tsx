@@ -1,6 +1,6 @@
 import { useId, useRef, useState, type ReactNode } from 'react'
 import { cx } from '../utils'
-import { CopyButton, Notice } from './ui'
+import { CopyButton, gmailUrl, Notice } from './ui'
 
 export interface FormField {
   name: string
@@ -64,7 +64,8 @@ export function MessageForm({ fields, subject, submitLabel, email, whatsapp, pri
         <p className="mt-3">This website cannot send or store messages. {email || whatsapp ? 'Choose how you would like to send it.' : 'You can copy the text and give it to the church in person. A way to send it online will appear here once the church approves one.'}</p>
         <pre className="mt-5 whitespace-pre-wrap break-words rounded-[4px] bg-mist p-4 font-sans">{message}</pre>
         <div className="mt-5 flex flex-wrap gap-3">
-          {email && <a className="btn btn-green" href={`mailto:${email}?subject=${encodeURIComponent(subject)}&body=${text}`}>Open in email</a>}
+          {email && <a className="btn btn-green" href={`mailto:${email}?subject=${encodeURIComponent(subject)}&body=${text}`}>Open my email app</a>}
+          {email && <a className="btn btn-line" href={gmailUrl(email, subject, message)} target="_blank" rel="noreferrer">Open Gmail on the web</a>}
           {whatsapp && <a className="btn btn-green" href={`https://wa.me/${whatsapp.replace(/\D/g, '')}?text=${text}`} target="_blank" rel="noreferrer">Open in WhatsApp</a>}
           <CopyButton text={message} label="Copy message" className="btn btn-line" />
           <button type="button" className="btn btn-line" onClick={() => setMessage(null)}>Edit message</button>

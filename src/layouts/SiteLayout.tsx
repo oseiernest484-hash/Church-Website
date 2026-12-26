@@ -5,7 +5,7 @@ import { navigation, officialLinks, site, socialLinks } from '../data'
 import { useCollection } from '../hooks'
 import { cx } from '../utils'
 import { CompactLogo, Logo } from '../components/Logo'
-import { PhoneLinks, Loading, Tbc, Value } from '../components/ui'
+import { EmailLink, PhoneLinks, Loading, Tbc, Value } from '../components/ui'
 import { Weave } from '../components/Weave'
 
 /** Starts each new page at the top, or at the section named in the address. Moves screen readers along too. */
@@ -143,7 +143,7 @@ function Footer() {
           <ul className="mt-4 space-y-3">
             <li className="flex gap-3"><MapPin className="mt-1 size-5 shrink-0 text-gold-300" aria-hidden="true" /><span>{site.locality}<br />{contact.address ?? <>Address: <Tbc dark /></>}{contact.digitalAddress && <><br />GPS: {contact.digitalAddress}</>}</span></li>
             <li className="flex gap-3"><Phone className="mt-1 size-5 shrink-0 text-gold-300" aria-hidden="true" /><span>Phone: <Value of={contact.phone && <PhoneLinks />} dark /></span></li>
-            <li className="flex gap-3"><Mail className="mt-1 size-5 shrink-0 text-gold-300" aria-hidden="true" /><span>Email: <Value of={contact.email && <a href={`mailto:${contact.email}`}>{contact.email}</a>} dark /></span></li>
+            <li className="flex gap-3"><Mail className="mt-1 size-5 shrink-0 text-gold-300" aria-hidden="true" /><span>Email: <Value of={contact.email && <EmailLink email={contact.email} />} dark /></span></li>
           </ul>
           <h2 className="mt-8 text-xl text-white">Follow us</h2>
           <ul className="mt-3 space-y-1.5">
