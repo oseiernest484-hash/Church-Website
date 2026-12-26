@@ -4,14 +4,16 @@ export const cx = (...parts: (string | false | null | undefined)[]) => parts.fil
 export const asset = (path: string) =>
   /^(https?:)?\/\//.test(path) ? path : `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`
 
-/** Lower-cases, strips accents and punctuation. Used by every search box on the site. */
+/** Lower-cases, strips accents and punctuation. Twi ɛ and ɔ match e and o, for phones without a Twi keyboard. */
 export const normalise = (s: string) =>
   s
     .toLowerCase()
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
-    .replace(/[’'`]/g, '')
-    .replace(/[^a-z0-9ɛɔ]+/g, ' ')
+    .replace(/ɛ/g, 'e')
+    .replace(/ɔ/g, 'o')
+    .replace(/[’'`ʼ]/g, '')
+    .replace(/[^a-z0-9]+/g, ' ')
     .trim()
 
 /** True when every word of the query starts a word somewhere in the text. */

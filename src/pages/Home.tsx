@@ -13,7 +13,7 @@ import { CopyButton, Heading, Section, ShareButton, Tbc, Value } from '../compon
 import { Weave } from '../components/Weave'
 
 const resources = [
-  { to: '/online-bible', title: 'Online Bible', text: 'Read and explore Scripture.', detail: 'All 66 books in the King James Version and a modern English translation.', action: 'Open the Bible', photo: 'bibleHands' },
+  { to: '/online-bible', title: 'Online Bible', text: 'Read and explore Scripture.', detail: 'All 66 books in English and Asante Twi.', action: 'Open the Bible', photo: 'bibleHands' },
   { to: '/hymns', title: 'SDA Hymns', text: 'Explore the Seventh-day Adventist hymnal.', detail: 'Find any of the 695 hymns by number, title or theme.', action: 'Find a hymn', photo: 'handUp' },
   { to: '/chorals', title: 'SDA Chorals', text: 'Listen to choir performances and Christian musical presentations.', detail: 'Choirs, quartets, solos and instrumental music.', action: 'Listen to chorals', photo: 'piano' },
 ]

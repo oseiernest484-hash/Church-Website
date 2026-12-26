@@ -45,7 +45,7 @@ export default function MyBible() {
           <List title="Favourite verses" count={d.favourites.length} empty="Tap a verse while reading, then select Favourite.">
             {d.favourites.map((f) => (
               <li key={`${f.slug}${f.chapter}:${f.verse}`} className="flex gap-3 border-b border-line py-4">
-                <div className="flex-1"><Link className="link" to={chapterPath(f.slug, f.chapter, f.verse, f.version)}>{label(f.slug, f.chapter, f.verse)}</Link> <span className="text-muted">({versions[f.version].short})</span><p className="scripture mt-1">{f.text}</p></div>
+                <div className="flex-1"><Link className="link" to={chapterPath(f.slug, f.chapter, f.verse, f.version)}>{refLabel(bookBySlug(f.slug)!, f.chapter, f.verse, undefined, f.version)}</Link> <span className="text-muted">({versions[f.version].short})</span><p lang={versions[f.version].lang} className="scripture mt-1">{f.text}</p></div>
                 <Remove what={label(f.slug, f.chapter, f.verse)} onClick={() => d.toggleFavourite(f)} />
               </li>
             ))}

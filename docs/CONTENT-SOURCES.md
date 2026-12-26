@@ -6,8 +6,13 @@
 | --- | --- | --- |
 | King James Version (1769) | Public domain | [thiagobodruk/bible](https://github.com/thiagobodruk/bible), compared verse by verse with [scrollmapper/bible_databases](https://github.com/scrollmapper/bible_databases). Marginal notes that had slipped into some verses were removed |
 | Berean Standard Bible | Public domain since 30 April 2023 ([statement](https://berean.bible/licensing.htm)) | scrollmapper/bible_databases |
+| Asante Twi Contemporary Bible | © 1996, 2020 Biblica, Inc., [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Supplied by the church, and identical to the copy in [tooji-library](https://github.com/EveryJE/tooji-library) from eBible.org. Book names follow eBible.org |
+| American Standard Version (1901) | Public domain | Supplied by the church. Footnotes removed |
+| Young's Literal Translation (1898) | Public domain | Supplied by the church |
 
-Both files contain 66 books and 31,102 verse positions. The Berean Standard Bible leaves 16 of them empty on purpose, because it does not include those verses in its main text.
+The Asante Twi text joins Numbers 5:19-22 and Mark 6:22-23 into single verses. Its licence covers the files in `public/bible/twi`, not the rest of this project.
+
+The KJV and BSB files contain 66 books and 31,102 verse positions. The Berean Standard Bible leaves 16 of them empty on purpose, because it does not include those verses in its main text.
 
 In some countries, including the United Kingdom, the Crown holds printing rights to the King James Version.
 

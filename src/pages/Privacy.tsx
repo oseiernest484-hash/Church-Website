@@ -45,7 +45,7 @@ export default function Privacy() {
             <ul className="mt-4 border-t border-line text-base">{Object.entries(photos).filter(([, p]) => p.by).map(([id, p]) => <li key={id} className="border-b border-line py-2"><a className="link" href={p.page} target="_blank" rel="noreferrer">{p.alt}</a><span className="text-muted">, {p.by}</span></li>)}</ul>
           </section>
           <section><h2 className={h}>Bible and hymn texts</h2>
-            <p className="mt-3">The King James Version and the Berean Standard Bible are in the public domain. Hymn words are shown only where the text is in the public domain.</p>
+            <p className="mt-3">The King James Version, the American Standard Version, Young’s Literal Translation and the Berean Standard Bible are in the public domain. The Asante Twi Contemporary Bible is © 1996, 2020 Biblica, Inc. and is used under the Creative Commons licence CC BY-SA 4.0. Hymn words are shown only where the text is in the public domain.</p>
           </section>
         </div>
       </Section>

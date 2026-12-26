@@ -82,7 +82,7 @@ function BibleAdmin() {
     <div className="max-w-4xl">
       <h1 className="text-4xl">Bible Resources</h1>
       <h2 className="mt-8 text-2xl">Translations</h2>
-      <ul className="mt-3 border-t border-line">{Object.entries(versions).map(([k, v]) => <li key={k} className="border-b border-line py-3"><strong>{v.name} ({v.short})</strong>, {books.length} books, complete. <span className="text-muted">{v.note}</span></li>)}</ul>
+      <ul className="mt-3 border-t border-line">{Object.entries(versions).map(([k, v]) => <li key={k} className="border-b border-line py-3"><strong>{v.label}</strong>, {books.length} books, complete. <span className="text-muted">{v.note}</span></li>)}</ul>
       <h2 className="mt-10 text-2xl">Daily verses</h2>
       <p className="mt-2 text-muted">The home page moves through these {dailyVerses.length} verses in order, one each day. The list is kept in <strong>src/data/dailyVerses.json</strong>.</p>
       <ul className="mt-4 grid gap-x-8 border-t border-line sm:grid-cols-2">{dailyVerses.map((v) => <li key={v.reference} className="border-b border-line py-2.5"><Link className="link" to={chapterPath(v.book, v.chapter, v.verse)}>{v.reference}</Link></li>)}</ul>

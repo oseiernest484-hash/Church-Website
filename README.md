@@ -12,7 +12,7 @@ Built with React, TypeScript, Vite, Tailwind CSS and Lucide icons. It is a stati
 
 | Section | Status |
 | --- | --- |
-| Online Bible | Complete King James Version and Berean Standard Bible, with search, bookmarks, favourites, notes, progress and a one-year plan |
+| Online Bible | Complete Bibles in Asante Twi and English (KJV, BSB, ASV and YLT), with search, bookmarks, favourites, notes, progress and a one-year plan |
 | SDA Hymns | All 695 hymn numbers and titles. Words for 34 hymns in the public domain. Four demonstration tunes |
 | Chorals, Sermons, Events, News, Gallery | Working pages with sample content |
 | Sabbath times | Sunset is calculated for Kumasi every week |
@@ -120,7 +120,8 @@ Publish a photograph only with the permission of the people in it. For children,
 See [docs/CONTENT-SOURCES.md](docs/CONTENT-SOURCES.md). In short:
 
 - Do not paste hymn words or recordings into the project unless they are in the public domain or you have written permission. Most of the SDA Hymnal is still under copyright.
-- Do not add other Bible translations, including the Twi Bible, without the publisher's permission.
+- Do not add other Bible translations (such as NIV, NLT, NKJV, ESV, Amplified or The Message) without the publisher's written permission. This repository is public, so the files alone would be publishing.
+- Keep the Biblica credit beside the Asante Twi text. Its licence requires it.
 - The logo in `public` was supplied by the church and contains the registered symbol of the Seventh-day Adventist Church. Do not redraw, recolour or stretch it, and follow the world church's logo guidelines.
 
 ## Privacy and safety

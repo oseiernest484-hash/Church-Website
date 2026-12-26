@@ -5,10 +5,44 @@ import booksJson from '../data/bibleBooks.json'
 export const books = booksJson as BibleBook[]
 export const bookBySlug = (slug?: string) => books.find((b) => b.slug === slug)
 
-export const versions: Record<BibleVersion, { short: string; name: string; note: string }> = {
-  kjv: { short: 'KJV', name: 'King James Version', note: 'Public domain text of 1769.' },
-  bsb: { short: 'BSB', name: 'Berean Standard Bible', note: 'Modern English, dedicated to the public domain in 2023.' },
+export interface VersionInfo {
+  /** Shown after references, as in "John 3:16 (KJV)". */
+  short: string
+  name: string
+  /** What the menus show. */
+  label: string
+  note: string
+  lang: 'en' | 'tw'
+  /** Explains a verse number that has no text of its own. */
+  gap: string
+  /** Credit that the licence requires beside the text. */
+  credit?: { text: string; licence: string; url: string }
 }
+
+const omitted = 'Not in the main text of this translation. Some manuscripts include it, and the King James Version prints it.'
+
+/** Only translations that the church may legally publish belong here. */
+export const versions: Record<BibleVersion, VersionInfo> = {
+  kjv: { short: 'KJV', name: 'King James Version', label: 'King James Version (KJV)', lang: 'en', gap: omitted, note: 'Public domain text of 1769.' },
+  twi: {
+    short: 'Asante Twi', name: 'Asante Twi Contemporary Bible', label: 'Asante Twi', lang: 'tw', gap: 'In this translation, these words are part of the verse before.',
+    note: '© 1996, 2020 Biblica, Inc., shared under the Creative Commons licence CC BY-SA 4.0.',
+    credit: {
+      text: 'Asante Twi Contemporary Bible, copyright © 1996, 2020 by Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible. Headings and notes are left out here, and spacing was tidied. Licence:',
+      licence: 'CC BY-SA 4.0', url: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    },
+  },
+  bsb: { short: 'BSB', name: 'Berean Standard Bible', label: 'Berean Standard Bible (BSB)', lang: 'en', gap: omitted, note: 'Modern English, dedicated to the public domain in 2023.' },
+  asv: { short: 'ASV', name: 'American Standard Version', label: 'American Standard Version (ASV)', lang: 'en', gap: omitted, note: 'Public domain text of 1901.' },
+  ylt: { short: 'YLT', name: 'Young’s Literal Translation', label: 'Young’s Literal Translation (YLT)', lang: 'en', gap: omitted, note: 'Public domain text of 1898. It follows the Hebrew and Greek word order closely.' },
+}
+export const isVersion = (v: string | null | undefined): v is BibleVersion => !!v && Object.hasOwn(versions, v)
+export const versionOptions = Object.entries(versions).map(([value, v]) => ({ value, label: v.label }))
+
+/** Copyrighted versions. We may link to them, but not publish them without the owner's permission. */
+export const linkedVersions = ['NIV', 'NLT', 'NKJV', 'ESV', 'AMP', 'MSG', 'ISV']
+export const linkedVersionUrl = (book: BibleBook, chapter: number, code: string) =>
+  `https://www.biblegateway.com/passage/?search=${encodeURIComponent(`${book.name} ${chapter}`)}&version=${code}`
 
 const cache = new Map<string, Promise<BibleBookText>>()
 
@@ -27,14 +61,15 @@ export function loadBook(version: BibleVersion, slug: string): Promise<BibleBook
   return hit
 }
 
-export const bookLabel = (book: BibleBook) => (book.slug === 'psalms' ? 'Psalm' : book.name)
-export const refLabel = (book: BibleBook, chapter: number, verse?: number, end?: number) =>
-  `${bookLabel(book)} ${chapter}${verse ? `:${verse}${end && end !== verse ? `-${end}` : ''}` : ''}`
+export const bookLabel = (book: BibleBook, version?: BibleVersion) =>
+  version === 'twi' ? book.twi : book.slug === 'psalms' ? 'Psalm' : book.name
+export const refLabel = (book: BibleBook, chapter: number, verse?: number, end?: number, version?: BibleVersion) =>
+  `${bookLabel(book, version)} ${chapter}${verse ? `:${verse}${end && end !== verse ? `-${end}` : ''}` : ''}`
 
 export const chapterPath = (slug: string, chapter: number, verse?: number, version?: BibleVersion) => {
   const q = new URLSearchParams()
   if (verse) q.set('verse', String(verse))
-  if (version && version !== 'kjv') q.set('version', version)
+  if (version) q.set('version', version)
   const s = q.toString()
   return `/online-bible/${slug}/${chapter}${s ? `?${s}` : ''}`
 }
@@ -55,11 +90,12 @@ export interface Reference {
   endVerse?: number
 }
 
-/** Understands "John 3:16", "ps 23", "1 Cor 13:4-7", "II Tim 3 16" and similar. */
+const foldTwi = (s: string) => s.toLowerCase().replace(/ɛ/g, 'e').replace(/ɔ/g, 'o')
+
+/** Understands "John 3:16", "ps 23", "1 Cor 13:4-7", "II Tim 3 16", "Yohane 3:16" and similar. */
 export function parseReference(input: string): Reference | null {
-  const text = input
+  const text = foldTwi(input)
     .trim()
-    .toLowerCase()
     .replace(/^(first|1st|i)\s+(?=[a-z])/, '1 ')
     .replace(/^(second|2nd|ii)\s+(?=[a-z])/, '2 ')
     .replace(/^(third|3rd|iii)\s+(?=[a-z])/, '3 ')
@@ -72,10 +108,11 @@ export function parseReference(input: string): Reference | null {
   const book =
     (slug && bookBySlug(slug)) ||
     books.find((b) => b.slug.replace(/-/g, '') === name) ||
+    books.find((b) => foldTwi(b.twi).replace(/\s/g, '') === name) ||
     books.find((b) => b.slug.replace(/-/g, '').startsWith(name))
   if (!book) return null
   // A bare word is only treated as a book when it is a full match, so "hope" stays a keyword search.
-  if (!m[2] && !slug && book.slug.replace(/-/g, '') !== name) return null
+  if (!m[2] && !slug && book.slug.replace(/-/g, '') !== name && foldTwi(book.twi).replace(/\s/g, '') !== name) return null
   let chapter = Number(m[2] ?? 1)
   let verse = m[3] ? Number(m[3]) : undefined
   // "Jude 3" means verse 3, because Jude has only one chapter.

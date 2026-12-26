@@ -1,3 +1,4 @@
+import type { BibleVersion } from '../../types'
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { chapterPath, parseReference } from '../../services/bible'
@@ -5,13 +6,14 @@ import { SearchField } from '../../components/ui'
 import { cx, isApp, normalise } from '../../utils'
 
 /** One box for both jobs: "John 3:16" opens the passage, anything else searches the text. */
-export function BibleSearchBox({ initial = '' }: { initial?: string }) {
+/** `version` is set when the page shows a translation asked for in its address, so the results stay in it. */
+export function BibleSearchBox({ initial = '', version }: { initial?: string; version?: BibleVersion }) {
   const [q, setQ] = useState(initial)
   const navigate = useNavigate()
   const ref = parseReference(q)
   const go = () => {
-    if (ref) navigate(chapterPath(ref.book.slug, ref.chapter, ref.verse))
-    else if (q.trim()) navigate(`/online-bible/search?q=${encodeURIComponent(q.trim())}`)
+    if (ref) navigate(chapterPath(ref.book.slug, ref.chapter, ref.verse, version))
+    else if (q.trim()) navigate(`/online-bible/search?q=${encodeURIComponent(q.trim())}${version ? `&version=${version}` : ''}`)
   }
   return (
     <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
@@ -51,6 +53,6 @@ export function Highlight({ text, query }: { text: string; query: string }) {
   const phrase = /^["“](.+)["”]$/.exec(query.trim())
   const words = normalise(phrase ? phrase[1] : query).split(' ').filter(Boolean)
   if (!words.length) return <>{text}</>
-  const parts = text.split(/([A-Za-z’'ɛɔƐƆ]+)/)
+  const parts = text.split(/([\p{L}’'ʼ]+)/u)
   return <>{parts.map((p, i) => (i % 2 && words.some((w) => normalise(p).startsWith(w)) ? <mark key={i}>{p}</mark> : p))}</>
 }

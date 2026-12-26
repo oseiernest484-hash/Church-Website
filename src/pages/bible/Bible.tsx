@@ -57,7 +57,7 @@ export default function Bible() {
 
   return (
     <>
-      <PageHeader title="Online Bible" intro="All 66 books, ready to read, search and share." photo="bibleHands" compact>
+      <PageHeader title="Online Bible" intro="All 66 books in English and Asante Twi, ready to read, search and share." photo="bibleHands" compact>
         <BibleSearchBox />
       </PageHeader>
       <BibleTabs current="/online-bible" />
@@ -105,11 +105,11 @@ export default function Bible() {
         </div>
         <div className="mt-14 max-w-3xl text-muted">
           <h2 className="text-2xl">About these translations</h2>
-          <p className="mt-2">Both translations are complete and in the public domain, so the church may publish them freely. No outside service is needed to read them.</p>
+          <p className="mt-2">Every translation here is complete and may be published freely. No outside service is needed to read them.</p>
           <ul className="mt-3 space-y-1.5">
-            {Object.values(versions).map((v) => <li key={v.short}><strong className="text-charcoal">{v.name} ({v.short}).</strong> {v.note}</li>)}
+            {Object.values(versions).map((v) => <li key={v.short}><strong className="text-charcoal">{v.label}.</strong> {v.note}</li>)}
           </ul>
-          <p className="mt-3">Other translations, including the Twi Bible, can be added when their publishers give written permission.</p>
+          <p className="mt-3">The NIV, NLT, NKJV, ESV and other copyrighted versions can be added only with their publishers’ permission. Until then, each chapter links to them on Bible Gateway.</p>
         </div>
       </Section>
     </>

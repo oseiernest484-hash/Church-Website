@@ -122,9 +122,11 @@ export interface Hymn {
   detail?: HymnDetail
 }
 
-export type BibleVersion = 'kjv' | 'bsb'
+export type BibleVersion = 'kjv' | 'twi' | 'bsb' | 'asv' | 'ylt'
 export interface BibleBook {
   name: string
+  /** Asante Twi name. */
+  twi: string
   slug: string
   testament: 'old' | 'new'
   chapters: number
