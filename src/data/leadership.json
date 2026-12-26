@@ -1,0 +1,637 @@
+{
+ "year": "2027",
+ "proposed": true,
+ "elders": [
+  "Charles Adu Mensah",
+  "Adu Poku Brempong",
+  "Kwame Prempeh",
+  "William Osei Mensah",
+  "Samuel Oppong Mintah",
+  "Bright Anokye",
+  "Richmond Twumasi"
+ ],
+ "groups": [
+  {
+   "title": "Church officers",
+   "teams": [
+    {
+     "name": "Deacons",
+     "ministries": [],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Seth Denis Arhin"
+      },
+      {
+       "role": "First assistant",
+       "name": "Alex Asare"
+      },
+      {
+       "role": "Second assistant",
+       "name": "George Kumi"
+      }
+     ]
+    },
+    {
+     "name": "Deaconesses",
+     "ministries": [],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Mercy Owusu Ansah"
+      },
+      {
+       "role": "First assistant",
+       "name": "Georgina Tuffour"
+      },
+      {
+       "role": "Second assistant",
+       "name": "Florence Boahen"
+      }
+     ]
+    },
+    {
+     "name": "Church clerks",
+     "ministries": [],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Mavis Asiedu Gyamfi"
+      },
+      {
+       "role": "First assistant",
+       "name": "Bekoe David"
+      },
+      {
+       "role": "Second assistant",
+       "name": "Desmond Adu Gyamfi"
+      }
+     ]
+    },
+    {
+     "name": "Church treasurers",
+     "ministries": [],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Stephen Attakora Amaniampong"
+      },
+      {
+       "role": "Assistant",
+       "name": "Clement Dwumfour"
+      }
+     ]
+    },
+    {
+     "name": "Church auditors",
+     "ministries": [],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Mary Boakye Marfo"
+      }
+     ]
+    },
+    {
+     "name": "Stewardship",
+     "ministries": [],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Robert Aidoo"
+      },
+      {
+       "role": "Assistant",
+       "name": "Margaret Opoku"
+      }
+     ]
+    },
+    {
+     "name": "Ushers",
+     "ministries": [],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Seth Danquah"
+      },
+      {
+       "role": "Assistant",
+       "name": "Grace Berchie"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Teaching, outreach and care",
+   "teams": [
+    {
+     "name": "Sabbath School",
+     "ministries": [
+      "sabbath-school"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Akwasi Aboagye"
+      },
+      {
+       "role": "Assistant",
+       "name": "Emmanuel Amoateng"
+      },
+      {
+       "role": "Secretary",
+       "name": "Patricia Badu Duah"
+      }
+     ]
+    },
+    {
+     "name": "Personal Ministries",
+     "ministries": [
+      "personal-ministries"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Emmanuel Ntsiful"
+      },
+      {
+       "role": "Assistant",
+       "name": "Clinton Amoateng Boateng"
+      },
+      {
+       "role": "Secretary",
+       "name": "Kwaku Annor Wusu"
+      }
+     ]
+    },
+    {
+     "name": "Interest Coordinator",
+     "ministries": [
+      "personal-ministries"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Seth Asirifi"
+      },
+      {
+       "role": "Secretary",
+       "name": "Nixon Kumah"
+      }
+     ]
+    },
+    {
+     "name": "Adventist-Muslim Relations",
+     "ministries": [
+      "personal-ministries"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Asare Tenkorang"
+      }
+     ]
+    },
+    {
+     "name": "Communication, Public Ministry and Digital Evangelism",
+     "ministries": [
+      "communication"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Shadrack Berko"
+      },
+      {
+       "role": "Assistant",
+       "name": "Ernest Osei"
+      }
+     ]
+    },
+    {
+     "name": "Health Ministries",
+     "ministries": [
+      "health"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Peter Amponsah"
+      },
+      {
+       "role": "Assistant",
+       "name": "Japhet Boakye Marfo"
+      }
+     ]
+    },
+    {
+     "name": "Welfare and Special Needs",
+     "ministries": [
+      "community-services"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Augustine Owusu Ansah"
+      },
+      {
+       "role": "Assistant",
+       "name": "C.A. Boahen"
+      },
+      {
+       "role": "Secretary",
+       "name": "Philip Korang"
+      }
+     ]
+    },
+    {
+     "name": "Education",
+     "ministries": [
+      "education"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "J. Y. Nsiah"
+      },
+      {
+       "role": "Assistant",
+       "name": "Lydia B. Kyei"
+      },
+      {
+       "role": "Secretary",
+       "name": "Paul Bampo Fotiah"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Music",
+   "teams": [
+    {
+     "name": "Music",
+     "ministries": [
+      "music"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Japhet Okrah"
+      }
+     ]
+    },
+    {
+     "name": "Church Choir",
+     "ministries": [
+      "music"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Janet Kusi Appiah"
+      },
+      {
+       "role": "Assistant",
+       "name": "Emmanuel Owusu Ansah"
+      },
+      {
+       "role": "Secretary",
+       "name": "Laura Sosu-Honu"
+      },
+      {
+       "role": "Patron",
+       "name": "Augustine Owusu"
+      }
+     ]
+    },
+    {
+     "name": "Singing Band",
+     "ministries": [
+      "music"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Daniel Darko"
+      },
+      {
+       "role": "Assistant",
+       "name": "Florence Owusu"
+      },
+      {
+       "role": "Secretary",
+       "name": "Seth Agyenim Boateng"
+      },
+      {
+       "role": "Patron",
+       "name": "Augustine Owusu Ansah"
+      }
+     ]
+    },
+    {
+     "name": "Youth Choir",
+     "ministries": [
+      "music",
+      "youth"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Nixon Kumah"
+      },
+      {
+       "role": "Assistant",
+       "name": "Shalom Afriyie Opoku Asante"
+      },
+      {
+       "role": "Secretary",
+       "name": "Richlove Amankwaah"
+      }
+     ]
+    },
+    {
+     "name": "Organists",
+     "ministries": [
+      "music"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Emmanuel Opoku"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Family and fellowship",
+   "teams": [
+    {
+     "name": "Family Life Ministries",
+     "ministries": [
+      "family"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Tabi Agyei"
+      },
+      {
+       "role": "Assistant",
+       "name": "James Mensah Donkor"
+      },
+      {
+       "role": "Secretary",
+       "name": "Sylvia Gyamfi"
+      }
+     ]
+    },
+    {
+     "name": "Women’s Ministries",
+     "ministries": [
+      "women"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Diana Mintah"
+      },
+      {
+       "role": "Assistant",
+       "name": "Vida Agyei"
+      },
+      {
+       "role": "Secretary",
+       "name": "Gloria Acheampong"
+      }
+     ]
+    },
+    {
+     "name": "Young Women",
+     "ministries": [
+      "women"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Elizabeth Yeboah"
+      },
+      {
+       "role": "Assistant",
+       "name": "Sarah Appiah"
+      },
+      {
+       "role": "Secretary",
+       "name": "Mary Dwomoh"
+      }
+     ]
+    },
+    {
+     "name": "Adventist Men’s Ministries",
+     "ministries": [
+      "men"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Harrison Donkor"
+      },
+      {
+       "role": "Assistant",
+       "name": "Samuel Appiah"
+      },
+      {
+       "role": "Secretary",
+       "name": "Seth Asirifi"
+      }
+     ]
+    },
+    {
+     "name": "Young Gents Ministries",
+     "ministries": [
+      "men"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Augustine Boakye"
+      },
+      {
+       "role": "Assistant",
+       "name": "Wilfred Owusu Nuako"
+      },
+      {
+       "role": "Secretary",
+       "name": "Desmond Adu Gyamfi"
+      }
+     ]
+    },
+    {
+     "name": "Singles",
+     "ministries": [
+      "family"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Bekoe David"
+      },
+      {
+       "role": "Assistant",
+       "name": "Anna Achiaa"
+      },
+      {
+       "role": "Secretary",
+       "name": "Ellen Agyei Badu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Children and youth",
+   "teams": [
+    {
+     "name": "Children’s Ministries",
+     "ministries": [
+      "children"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Cecilia Ntsiful"
+      },
+      {
+       "role": "First assistant",
+       "name": "Richard Kwame Dadzie"
+      },
+      {
+       "role": "Second assistant",
+       "name": "Lydia B. Kyei"
+      },
+      {
+       "role": "Secretary",
+       "name": "Philip Korang"
+      }
+     ]
+    },
+    {
+     "name": "Adventurers",
+     "ministries": [
+      "adventurers"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Dorcas Aidoo"
+      },
+      {
+       "role": "Secretary",
+       "name": "Selina Avadzi"
+      },
+      {
+       "role": "Deputy, girls",
+       "name": "Faustina Kyeremeh"
+      },
+      {
+       "role": "Deputy, boys",
+       "name": "Victor Agyemang"
+      }
+     ]
+    },
+    {
+     "name": "Pathfinders",
+     "ministries": [
+      "pathfinders"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Anita Prempeh"
+      },
+      {
+       "role": "Secretary",
+       "name": "Richlove Amankwaah"
+      },
+      {
+       "role": "Deputy, boys",
+       "name": "Emmanuel Owusu Ansah"
+      },
+      {
+       "role": "Deputy, girls",
+       "name": "Princess Diana Donkor"
+      }
+     ]
+    },
+    {
+     "name": "Ambassadors (PCM)",
+     "ministries": [
+      "youth"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Paul Bampo Fotiah"
+      }
+     ]
+    },
+    {
+     "name": "Adventist Youth Ministries (AYM) and Young Adults",
+     "ministries": [
+      "youth",
+      "adventist-youth-society"
+     ],
+     "officers": [
+      {
+       "role": "Leader",
+       "name": "Kwadwo Antwi"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "board": [
+  "Adu Poku Brempong",
+  "Akwasi Aboagye",
+  "Anita Prempeh",
+  "Asare Tenkorang",
+  "Augustine Boakye",
+  "Augustine Owusu Ansah",
+  "Bekoe David",
+  "Bright Anokye",
+  "Cecilia Ntsiful",
+  "Charles Adu Mensah",
+  "Daniel Darko",
+  "Diana Mintah",
+  "Dorcas Aidoo",
+  "Elizabeth Yeboah",
+  "Emmanuel Ntsiful",
+  "Emmanuel Opoku",
+  "Harrison Donkor",
+  "J. Y. Nsiah",
+  "Janet Kusi Appiah",
+  "Japhet Okrah",
+  "Kwadwo Antwi",
+  "Kwaku Annor Wusu",
+  "Kwame Prempeh",
+  "Mary Boakye Marfo",
+  "Mavis Asiedu Gyamfi",
+  "Mercy Owusu Ansah",
+  "Nixon Kumah",
+  "Paul Bampo Fotiah",
+  "Peter Amponsah",
+  "Richmond Twumasi",
+  "Robert Aidoo",
+  "Samuel Oppong Mintah",
+  "Seth Asirifi",
+  "Seth Danquah",
+  "Seth Denis Arhin",
+  "Shadrack Berko",
+  "Stephen Attakora Amaniampong",
+  "Tabi Agyei",
+  "William Osei Mensah"
+ ]
+}

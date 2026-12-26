@@ -2,7 +2,8 @@ import { Link, useParams } from 'react-router-dom'
 import { Check } from 'lucide-react'
 import { useCollection, usePageMeta } from '../hooks'
 import { toISO } from '../utils/dates'
-import { EventRow, MinistryCard, MinistryIcon } from '../components/cards'
+import { leadership, leadershipNote } from '../data'
+import { EventRow, MinistryCard, MinistryIcon, TeamCard } from '../components/cards'
 import { OpenOnYouTube, YouTube } from '../components/Media'
 import { Photo } from '../components/Photo'
 import { BackLink, PageHeader, Section, Tbc, Value } from '../components/ui'
@@ -19,6 +20,7 @@ export default function MinistryDetail() {
   const m = all.find((x) => x.slug === slug)
   usePageMeta(m?.name ?? 'Ministry not found', m?.summary)
   if (!m) return <MissingRecord title="That ministry was not found" to="/ministries" label="See all ministries" />
+  const teams = leadership.groups.flatMap((g) => g.teams).filter((t) => t.ministries.includes(m.slug))
   const today = toISO(new Date())
   const upcoming = events.filter((e) => eventSlugs[m.slug]?.includes(e.slug) && e.date >= today).slice(0, 3)
   const groups = all.filter((x) => x.parent === m.slug)
@@ -60,6 +62,13 @@ export default function MinistryDetail() {
               <h2 className="text-3xl">Upcoming programmes</h2>
               {upcoming.length ? <div className="mt-4 border-b border-line text-base">{upcoming.map((e) => <EventRow key={e.id} event={e} />)}</div> : <p className="mt-3">Nothing is listed yet. <Link className="link" to="/events">See all church events</Link></p>}
             </section>
+            {teams.length > 0 && (
+              <section>
+                <h2 className="text-3xl">{teams.length > 1 ? 'Leaders and teams' : 'Leaders'}</h2>
+                <ul className="mt-4 grid gap-4 text-base sm:grid-cols-2">{teams.map((t) => <TeamCard key={t.name} team={t} />)}</ul>
+                <p className="mt-3 text-base text-muted">{leadershipNote} <Link className="link" to="/about/leaders">See all church leaders</Link></p>
+              </section>
+            )}
             {!!m.photos?.length && (
               <section>
                 <h2 className="text-3xl">Photographs</h2>
@@ -72,7 +81,7 @@ export default function MinistryDetail() {
             <div className="card border-t-4 border-t-gold-500 p-6">
               <h2 className="text-2xl">Get in touch</h2>
               <dl className="mt-4 space-y-4">
-                <div><dt className="text-muted">Leader</dt><dd><Value of={m.leader} /></dd></div>
+                <div><dt className="text-muted">{teams.length ? `Leader for ${leadership.year}` : 'Leader'}</dt><dd><Value of={m.leader} /></dd></div>
                 <div><dt className="text-muted">Contact</dt><dd><Value of={m.contact} /></dd></div>
                 <div><dt className="text-muted">Meets</dt><dd><Value of={m.meets} /></dd></div>
               </dl>

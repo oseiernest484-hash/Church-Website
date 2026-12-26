@@ -5,6 +5,7 @@ import SiteLayout from './layouts/SiteLayout'
 import Home from './pages/Home'
 
 const About = lazy(() => import('./pages/About'))
+const Leaders = lazy(() => import('./pages/Leaders'))
 const Beliefs = lazy(() => import('./pages/Beliefs'))
 const Ministries = lazy(() => import('./pages/Ministries'))
 const MinistryDetail = lazy(() => import('./pages/MinistryDetail'))
@@ -41,6 +42,7 @@ export default function App() {
       <Route element={<SiteLayout />}>
         <Route index element={<Home />} />
         <Route path="about" element={<About />} />
+        <Route path="about/leaders" element={<Leaders />} />
         <Route path="about/beliefs" element={<Beliefs />} />
         <Route path="ministries" element={<Ministries />} />
         <Route path="ministries/:slug" element={<MinistryDetail />} />

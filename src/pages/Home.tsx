@@ -71,24 +71,19 @@ export default function Home() {
       <Hero />
 
       <Section labelledBy="message">
-        <div className="grid items-center gap-10 lg:grid-cols-[5fr_6fr] lg:gap-16">
-          <figure>
-            <Photo id="churchMembers" sizes="(min-width: 64rem) 34rem, 100vw" className="aspect-[4/3] w-full rounded-[6px]" />
-            <figcaption className="mt-2 text-muted"><PhotoCredit id="churchMembers" /></figcaption>
-          </figure>
+        <div className="mx-auto max-w-3xl">
           <div>
-            <h2 id="message" className="text-3xl sm:text-[2.6rem]">You have a place among us</h2>
+            <h2 id="message" className="text-3xl sm:text-[2.6rem]">{site.pastor.message ? 'A Message from the Pastor' : 'You have a place among us'}</h2>
             <div className="prose-church mt-5 text-lg">
-              {site.pastor.message ? <p>{site.pastor.message}</p> : (
+              {site.pastor.message ? site.pastor.message.split('\n\n').map((t) => <p key={t}>{t}</p>) : (
                 <>
                   <p>We are a Seventh-day Adventist congregation in Santasi. We meet every Sabbath to worship God, study the Bible and care for one another.</p>
                   <p>Whether you have followed Jesus for many years or are only beginning to ask questions, you are welcome here.</p>
-                  <p>Pastor’s message: <Tbc>To be supplied by the church pastor</Tbc></p>
                 </>
               )}
-              {site.pastor.name && <p className="font-semibold">{site.pastor.name}, church pastor</p>}
+              {site.pastor.message && site.pastor.name && <p><strong className="block font-serif text-xl text-forest-800">{site.pastor.name}</strong>{site.pastor.title}</p>}
             </div>
-            <Link to="/about" className="btn btn-line mt-7">Read about our mission</Link>
+            <div className="mt-7 flex flex-wrap gap-3"><Link to="/visit" className="btn btn-green">Plan a visit</Link><Link to="/about/leaders" className="btn btn-line">Meet our leaders</Link></div>
           </div>
         </div>
       </Section>

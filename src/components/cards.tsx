@@ -1,3 +1,4 @@
+import type { Team } from '../data'
 import { Link } from 'react-router-dom'
 import * as Icons from 'lucide-react'
 import type { Choral, ChurchEvent, Ministry, NewsArticle, Sermon } from '../types'
@@ -114,5 +115,15 @@ export function NewsCard({ article: a }: { article: NewsArticle }) {
       <p className="mt-2">{a.excerpt}</p>
       <p className="mt-2 text-muted">{a.author}</p>
     </article>
+  )
+}
+
+/** A team and its officers, from leadership.json. */
+export function TeamCard({ team }: { team: Team }) {
+  return (
+    <li className="card p-5">
+      <h3 className="text-xl leading-snug">{team.name}</h3>
+      <dl className="mt-3 space-y-2">{team.officers.map((o) => <div key={o.role}><dt className="text-base leading-tight text-muted">{o.role}</dt><dd className="font-semibold leading-snug">{o.name}</dd></div>)}</dl>
+    </li>
   )
 }

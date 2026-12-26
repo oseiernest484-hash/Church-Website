@@ -92,7 +92,7 @@ export default function Chorals() {
             <h3 className="mt-7 text-2xl">Activities</h3>
             <ul className="mt-2 list-disc space-y-1 pl-6 marker:text-gold-500">{['Special music during Divine Service', 'Songs for evangelistic meetings and visitation', 'Training in voice and music reading', 'Concerts and special programmes'].map((a) => <li key={a}>{a}</li>)}</ul>
             <dl className="mt-7 grid gap-4 sm:grid-cols-2">
-              {([['Choir name', site.choir.name], ['Choir director', site.choir.director], ['Rehearsal day', site.choir.rehearsalDay], ['Rehearsal time', site.choir.rehearsalTime]] as const).map(([k, v]) => <div key={k}><dt className="text-muted">{k}</dt><dd><Value of={v} /></dd></div>)}
+              {([['Choir name', site.choir.name], ['Choir leader', site.choir.leader], ['Rehearsal day', site.choir.rehearsalDay], ['Rehearsal time', site.choir.rehearsalTime]] as const).map(([k, v]) => <div key={k}><dt className="text-muted">{k}</dt><dd><Value of={v} /></dd></div>)}
             </dl>
             <div className="mt-7 flex flex-wrap gap-3"><Link to="/ministries/music" className="btn btn-green">Music ministry</Link><button type="button" className="btn btn-line" onClick={() => { set('show', 'sheet', 'all'); window.scrollTo({ top: 0 }) }}><FileMusic className="size-5" aria-hidden="true" />Sheet music</button><Link to="/events?category=Music" className="btn btn-line">Special programmes</Link></div>
           </div>

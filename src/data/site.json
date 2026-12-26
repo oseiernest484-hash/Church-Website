@@ -11,8 +11,9 @@
     "label": "Kumasi"
   },
   "pastor": {
-    "name": null,
-    "message": null
+    "name": "Pastor Stephen Oppong Addo",
+    "title": "District Pastor, Santasi Seventh-day Adventist Church",
+    "message": "Welcome to Santasi Seventh-day Adventist Church!\n\nIt is a joy to welcome you to our online home. Whether you are a member of our congregation, a first-time visitor or someone seeking a closer relationship with God, we are delighted to have you here.\n\nAt Santasi SDA Church, we believe that every person matters to God and has a place in His family. Our desire is to grow together in faith, strengthen one another through fellowship, study God’s Word and share the hope of Jesus Christ with our community.\n\nAs you explore our website, we invite you to join our worship services, listen to inspiring messages, study the Bible, participate in our church programmes and become part of our growing community.\n\nMay this platform encourage your spiritual journey and remind you that God’s love, grace and promises remain available to all.\n\nMay God richly bless you."
   },
   "contact": {
     "address": "Santasi Station, Kumasi",
@@ -90,50 +91,42 @@
   "leadership": [
     {
       "role": "Church pastor",
-      "name": null,
-      "photo": null,
+      "name": "Pastor Stephen Oppong Addo",
       "about": "Leads the congregation, preaches, teaches and cares for members. Assigned by the conference."
     },
     {
       "role": "Head elder",
-      "name": null,
-      "photo": null,
+      "name": "Charles Adu Mensah",
       "about": "Leads the elders and guides the church when the pastor is away."
     },
     {
       "role": "Church clerk",
-      "name": null,
-      "photo": null,
+      "name": "Mavis Asiedu Gyamfi",
       "about": "Keeps membership records, minutes and letters of transfer."
     },
     {
       "role": "Church treasurer",
-      "name": null,
-      "photo": null,
+      "name": "Stephen Attakora Amaniampong",
       "about": "Receives, records and reports the church’s tithes and offerings."
     },
     {
       "role": "Head deacon",
-      "name": null,
-      "photo": null,
+      "name": "Seth Denis Arhin",
       "about": "Leads the deacons, who care for the building, order and people in need."
     },
     {
       "role": "Head deaconess",
-      "name": null,
-      "photo": null,
+      "name": "Mercy Owusu Ansah",
       "about": "Leads the deaconesses, who care for members, visitors and the communion service."
     },
     {
       "role": "Sabbath School superintendent",
-      "name": null,
-      "photo": null,
+      "name": "Akwasi Aboagye",
       "about": "Leads the Sabbath School and its teachers."
     },
     {
       "role": "Communication leader",
-      "name": null,
-      "photo": null,
+      "name": "Shadrack Berko",
       "about": "Leads the livestream, website and social media."
     }
   ],
@@ -144,7 +137,7 @@
     "name": "Santasi SDA Church Choir",
     "rehearsalDay": "Thursday",
     "rehearsalTime": "From 6:00 pm",
-    "director": null
+    "leader": "Janet Kusi Appiah"
   },
   "conference": "Ashanti South Ghana Conference",
   "district": "Santasi District",

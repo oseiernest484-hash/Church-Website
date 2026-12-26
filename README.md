@@ -173,3 +173,7 @@ Pages read content through `useCollection`, which uses the `ContentRepository` i
 - Hymn themes were grouped for this website. The hymnal's own sections are also shown.
 - Sunset times are calculated and may differ from official times by a minute or two.
 - The website is in English only. The fonts already support Twi letters.
+
+## Church leaders
+
+`src/data/leadership.json` lists the leaders for the year, by team. `src/data/site.json` holds the pastor and the main officers shown on the About page, and `ministries.json` holds each ministry's leader. The list is marked as proposed. After the church approves it, change `"proposed": true` to `false`.

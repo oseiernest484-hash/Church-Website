@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom'
-import { UserRound } from 'lucide-react'
 import seo from '../data/seo.json'
-import { beliefs, officialLinks, site } from '../data'
+import { beliefs, leadershipNote, officialLinks, site } from '../data'
 import { useCollection, usePageMeta } from '../hooks'
 import { cx } from '../utils'
 import { Photo, PhotoCredit } from '../components/Photo'
@@ -104,19 +103,17 @@ export default function About() {
 
             <section id="our-leadership" className={block}>
               <h2 className={h}>Our Leadership</h2>
-              <p className="mt-4">Members of the congregation choose their local officers, who serve together with the pastor assigned by the conference.</p>
+              <p className="mt-4">Members of the congregation choose their local officers, who serve together with the pastor assigned by the conference. {leadershipNote}</p>
               <ul className="mt-6 grid gap-4 sm:grid-cols-2">
                 {site.leadership.map((l) => (
-                  <li key={l.role} className="card flex gap-4 p-4">
-                    {l.photo ? <Photo id={l.photo} alt={l.name ?? l.role} sizes="6rem" className="size-20 shrink-0 rounded-full" /> : <span className="flex size-20 shrink-0 items-center justify-center rounded-full bg-forest-100 text-forest-600"><UserRound className="size-10" aria-hidden="true" /></span>}
-                    <div>
-                      <h3 className="text-xl leading-tight">{l.role}</h3>
+                  <li key={l.role} className="card p-5">
+                    <h3 className="text-xl leading-tight">{l.role}</h3>
                       <p className="mt-1 font-semibold"><Value of={l.name} /></p>
                       <p className="mt-1 text-base leading-snug text-muted">{l.about}</p>
-                    </div>
                   </li>
                 ))}
               </ul>
+              <Link className="btn btn-green mt-6" to="/about/leaders">See all church leaders</Link>
             </section>
 
             <section id="our-structure" className={block}>

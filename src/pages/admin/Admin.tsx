@@ -165,11 +165,11 @@ export default function Admin() {
               <Route path="prayer-requests" element={<PrayerAdmin />} />
               <Route path="church-information" element={<SiteForm key="church" title="Church Information" intro="Who we are, who leads us and when we meet. Leave a box empty until the church has confirmed the fact." groups={[
                 { title: 'Identity', fields: [{ path: 'name', label: 'Full name' }, { path: 'slogan', label: 'Slogan' }, { path: 'description', label: 'Short description', long: true }] },
-                { title: 'Pastor', fields: [{ path: 'pastor.name', label: 'Name' }, { path: 'pastor.message', label: 'Welcome message', long: true }] },
+                { title: 'Pastor', fields: [{ path: 'pastor.name', label: 'Name' }, { path: 'pastor.title', label: 'Title' }, { path: 'pastor.message', label: 'Welcome message', long: true }] },
                 { title: 'About us', fields: [{ path: 'history', label: 'History of the congregation', long: true }, { path: 'mission', label: 'Mission', long: true }, { path: 'vision', label: 'Vision', long: true }] },
                 { title: 'Service days and times', fields: site.services.flatMap((_, i) => [serviceFields('day')[i], serviceFields('time')[i]]) },
                 { title: 'Church officers', fields: site.leadership.map((l, i) => ({ path: `leadership.${i}.name`, label: l.role })) },
-                { title: 'Choir', fields: [{ path: 'choir.name', label: 'Choir name' }, { path: 'choir.director', label: 'Director' }, { path: 'choir.rehearsalDay', label: 'Rehearsal day' }, { path: 'choir.rehearsalTime', label: 'Rehearsal time' }] },
+                { title: 'Choir', fields: [{ path: 'choir.name', label: 'Choir name' }, { path: 'choir.leader', label: 'Leader' }, { path: 'choir.rehearsalDay', label: 'Rehearsal day' }, { path: 'choir.rehearsalTime', label: 'Rehearsal time' }] },
               ]} />} />
               <Route path="visitor-information" element={<SiteForm key="visitor" title="Visitor Information" intro="What a first-time visitor needs in order to find the church." groups={[
                 { title: 'Finding the church', fields: [{ path: 'contact.address', label: 'Church address' }, { path: 'contact.digitalAddress', label: 'Ghana Post GPS address' }, { path: 'contact.mapUrl', label: 'Google Maps link' }] },

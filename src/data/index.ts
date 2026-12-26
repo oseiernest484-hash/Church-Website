@@ -1,5 +1,6 @@
 import siteJson from './site.json'
 import photosJson from './photos.json'
+import leadershipJson from './leadership.json'
 import versesJson from './dailyVerses.json'
 import beliefsJson from './beliefs.json'
 import type { Photo } from '../types'
@@ -14,14 +15,14 @@ export interface Site {
   locality: string
   description: string
   coordinatesForSunset: { latitude: number; longitude: number; label: string }
-  pastor: { name: Nullable; message: Nullable }
+  pastor: { name: Nullable; title: Nullable; message: Nullable }
   contact: Record<
     'address' | 'digitalAddress' | 'phone' | 'whatsapp' | 'email' | 'prayerEmail' | 'officeHours' | 'mapUrl',
     Nullable
   >
   social: Record<string, Nullable>
   services: { name: string; day: Nullable; time: Nullable; description: string }[]
-  leadership: { role: string; name: Nullable; photo: Nullable; about: string }[]
+  leadership: { role: string; name: Nullable; about: string }[]
   conference: string
   district: string
   youtubeChannelId: string
@@ -30,12 +31,16 @@ export interface Site {
   history: Nullable
   mission: Nullable
   vision: Nullable
-  choir: { name: Nullable; rehearsalDay: Nullable; rehearsalTime: Nullable; director: Nullable }
+  choir: { name: Nullable; rehearsalDay: Nullable; rehearsalTime: Nullable; leader: Nullable }
 }
 
 export const site = siteJson as Site
 /** Only the accounts the church has. Empty ones in site.json are not shown. */
 export const socialLinks = Object.entries(site.social).filter((e): e is [string, string] => !!e[1])
+export interface Team { name: string; /** Ministry pages that show this team. */ ministries: string[]; officers: { role: string; name: string }[] }
+/** Set "proposed" to false in leadership.json once the church has approved the list. */
+export const leadership = leadershipJson as { year: string; proposed: boolean; elders: string[]; board: string[]; groups: { title: string; teams: Team[] }[] }
+export const leadershipNote = leadership.proposed ? `From the church’s proposed leadership list for ${leadership.year}.` : `Church leaders for ${leadership.year}.`
 export const photos = photosJson as Record<string, Photo>
 export const dailyVerses = versesJson
 export const beliefs = beliefsJson
