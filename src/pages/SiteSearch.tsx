@@ -35,7 +35,7 @@ export default function SiteSearch() {
   const groups = useMemo(() => {
     if (!d) return null
     const number = /^\d{1,3}$/.test(d) ? Number(d) : null
-    const pages: Hit[] = [...navigation, { to: '/visit', label: 'Visit Our Church' }, { to: '/giving', label: 'Giving and Stewardship' }, { to: '/about/leaders', label: 'Church Leaders' }, { to: '/about/beliefs', label: 'Our Beliefs' }, { to: '/online-bible/plans', label: 'Bible Reading Plans' }, { to: '/privacy', label: 'Privacy' }].flatMap((n) => {
+    const pages: Hit[] = [...navigation, { to: '/visit', label: 'Visit Our Church' }, { to: '/giving', label: 'Giving and Stewardship' }, { to: '/sabbath-school', label: 'Sabbath School 2027' }, { to: '/about/leaders', label: 'Church Leaders' }, { to: '/about/beliefs', label: 'Our Beliefs' }, { to: '/online-bible/plans', label: 'Bible Reading Plans' }, { to: '/privacy', label: 'Privacy' }].flatMap((n) => {
       const meta = (seo as Record<string, string[]>)[n.to]
       return matches(d, n.label, meta?.[1]) ? [{ to: n.to, title: n.label, text: meta?.[1] ?? '' }] : []
     })

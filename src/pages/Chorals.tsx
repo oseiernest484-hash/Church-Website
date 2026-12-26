@@ -34,7 +34,7 @@ export default function Chorals() {
 
   return (
     <>
-      <PageHeader title="SDA Santasi Chorals" intro="Choirs, quartets, soloists and instruments, offered in praise to God." photo="choirSinging" />
+      <PageHeader title="Santasi SDA Church Chorals" intro="Choirs, quartets, soloists and instruments, offered in praise to God." photo="choirSinging" />
       <FilterBar query={f.query} onQuery={f.setQuery} category={f.category} onCategory={f.setCategory} options={categories.chorals} label="Search chorals" placeholder="Title, words, composer or arranger" />
       <div className="border-b border-line bg-mist pb-6">
         <div className="wrap grid gap-4 sm:grid-cols-2 lg:max-w-3xl lg:mr-auto lg:ml-0">

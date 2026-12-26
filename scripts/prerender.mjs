@@ -20,7 +20,7 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g
 const shorten = (s, n = 180) => (s.length <= n ? s : `${s.slice(0, s.lastIndexOf(' ', n - 1))}…`)
 
 const pages = new Map()
-const add = (path, title, description, indexed = true) => pages.set(path, { title: title.includes('SDA Santasi') ? title : `${title} | SDA Santasi`, description: shorten(description), indexed })
+const add = (path, title, description, indexed = true) => pages.set(path, { title: title.includes('SDA Church – Santasi') ? title : `${title} | SDA Church – Santasi`, description: shorten(description), indexed })
 
 for (const [path, [title, description]] of Object.entries(json('seo'))) add(path, title, description)
 const records = [['ministries', 'name', 'summary'], ['sermons', 'title', 'description'], ['chorals', 'title', 'description'], ['events', 'title', 'description'], ['news', 'headline', 'excerpt']]
@@ -60,7 +60,7 @@ for (const [path, page] of pages) {
   writeFileSync(file, render(page, path))
 }
 // Unknown addresses load the app, which shows its own "not found" page.
-writeFileSync(join(dist, '404.html'), render({ title: 'Page not found | SDA Santasi', description: 'That page could not be found.', indexed: false }, null))
+writeFileSync(join(dist, '404.html'), render({ title: 'Page not found | SDA Church – Santasi', description: 'That page could not be found.', indexed: false }, null))
 writeFileSync(join(dist, '.nojekyll'), '')
 
 if (origin) {

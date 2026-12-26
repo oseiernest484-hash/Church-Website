@@ -11,6 +11,8 @@ import { EventRow, MinistryCard, NewsCard, SermonCard } from '../components/card
 import { PlayBadge } from '../components/Media'
 import { Photo, PhotoCredit, VideoThumb } from '../components/Photo'
 import { SabbathPanel } from '../components/SabbathPanel'
+import { LessonCard } from '../components/LessonCard'
+import { currentLesson } from '../utils/sabbathSchool'
 import { GivingDetails } from '../components/GivingDetails'
 import { CopyButton, Heading, Section, ShareButton } from '../components/ui'
 import { WeeklyProgramme } from '../components/WeeklyProgramme'
@@ -59,6 +61,7 @@ export default function Home() {
   const events = useCollection('events')
   const news = useCollection('news')
   const today = toISO(new Date())
+  const lesson = currentLesson()
   const upcoming = useMemo(() => events.filter((e) => e.date >= today).sort((a, b) => a.date.localeCompare(b.date)).slice(0, 3), [events, today])
   const latest = useMemo(() => [...sermons].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3), [sermons])
   const announcements = useMemo(() => [...news].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3), [news])
@@ -97,6 +100,19 @@ export default function Home() {
           <WeeklyProgramme details className="self-start" />
         </div>
       </Section>
+
+      {lesson && (
+        <Section labelledBy="lesson">
+          <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-16">
+            <div>
+              <h2 id="lesson" className="text-3xl sm:text-4xl">Sabbath School 2027</h2>
+              <p className="mt-3 text-lg">Study this week’s lesson at home, then talk about it in class on Sabbath at 9:00 am. Open each Bible reading in English or Asante Twi.</p>
+              <Link to="/sabbath-school" className="btn btn-line mt-6">See all the lessons</Link>
+            </div>
+            <LessonCard lesson={lesson} current />
+          </div>
+        </Section>
+      )}
 
       <Section labelledBy="resources">
         <Heading id="resources" title="Our digital resources" intro="Free to use on any phone, tablet or computer." />
@@ -196,8 +212,8 @@ export default function Home() {
             </div>
           </div>
           <figure>
-            <Photo id="kumasi" sizes="(min-width: 64rem) 36rem, 100vw" className="aspect-[3/2] w-full rounded-[6px]" />
-            <figcaption className="mt-2 text-muted">Adum, central Kumasi. Photograph by <a className="underline" href="https://unsplash.com/photos/RjkZHESUuPw" target="_blank" rel="noreferrer">Reuben Hayfron</a> on Unsplash.</figcaption>
+            <Photo id="churchMembers" sizes="(min-width: 64rem) 36rem, 100vw" className="aspect-[3/2] w-full rounded-[6px]" />
+            <figcaption className="mt-2 text-muted"><PhotoCredit id="churchMembers" /></figcaption>
           </figure>
         </div>
       </Section>

@@ -40,7 +40,7 @@ export default function Privacy() {
             <p className="mt-3">Santasi SDA Church respects the privacy of its members, visitors and website users. Personal information that you send to the church will be handled responsibly and only for legitimate church purposes.</p>
             <p className="mt-3">To ask about privacy, or to see or correct your information, please contact:</p>
             <dl className="card mt-4 space-y-3 p-5">
-              <div><dt className="text-muted">Privacy contact person</dt><dd className="font-semibold">{site.privacyContact.role}</dd></div>
+              <div><dt className="text-muted">Privacy contact person</dt><dd><strong className="block font-semibold">{site.privacyContact.name}</strong>{site.privacyContact.role}</dd></div>
               <div><dt className="text-muted">Telephone</dt><dd><PhoneLinks className="link" of={site.privacyContact.phone} /></dd></div>
               <div><dt className="text-muted">Email</dt><dd><EmailLink className="link" email={site.privacyContact.email} /></dd></div>
             </dl>

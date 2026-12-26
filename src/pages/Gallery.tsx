@@ -69,7 +69,7 @@ export default function Gallery() {
   const count = (items: GalleryImage[]) => [plural(items.filter((g) => !g.videoId).length, 'photograph'), plural(items.filter((g) => g.videoId).length, 'video')].filter((t) => !t.startsWith('0')).join(', ')
   return (
     <>
-      <PageHeader title="Gallery" intro="Moments of worship, music and friendship at SDA Santasi." />
+      <PageHeader title="Gallery" intro="Moments of worship, music and friendship at Santasi SDA Church." />
       <Section className="!pt-10">
         <h2 className="text-3xl">Albums</h2>
         <ul className="mt-5 grid grid-cols-2 gap-4 lg:grid-cols-5">

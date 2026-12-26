@@ -69,8 +69,8 @@ export default function Visit() {
             {!contact.mapUrl && <p className="mt-3 text-muted">The map opens on the Santasi area. The church’s exact location will be added when it is confirmed.</p>}
           </div>
           <figure>
-            <Photo id="kumasi" sizes="(min-width: 64rem) 36rem, 100vw" className="aspect-[4/3] w-full rounded-[6px]" />
-            <figcaption className="mt-2 text-muted"><PhotoCredit id="kumasi" /></figcaption>
+            <Photo id="choirProcession" sizes="(min-width: 64rem) 36rem, 100vw" className="aspect-[4/3] w-full rounded-[6px]" />
+            <figcaption className="mt-2 text-muted"><PhotoCredit id="choirProcession" /></figcaption>
           </figure>
         </div>
       </Section>
@@ -90,7 +90,7 @@ export default function Visit() {
           <h2 className="text-3xl sm:text-4xl">Tell us you are coming</h2>
           <p className="mb-7 mt-2 text-lg">This is not required. It simply helps us to welcome you by name.</p>
           <MessageForm
-            subject="I would like to visit SDA Santasi" submitLabel="Prepare my message" email={contact.email} whatsapp={contact.whatsapp}
+            subject="I would like to visit Santasi SDA Church" submitLabel="Prepare my message" email={contact.email} whatsapp={contact.whatsapp}
             fields={[
               { name: 'name', label: 'Your name', required: true, autoComplete: 'name', missing: 'Enter your name' },
               { name: 'phone', label: 'Phone number', type: 'tel', autoComplete: 'tel' },

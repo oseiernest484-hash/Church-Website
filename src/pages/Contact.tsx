@@ -38,7 +38,7 @@ export default function Contact() {
           <div>
             <h2 className="mb-6 text-3xl">Write to us</h2>
             <MessageForm
-              subject="Message from the SDA Santasi website" submitLabel="Prepare my message" email={contact.email} whatsapp={contact.whatsapp}
+              subject="Message from the Santasi SDA Church website" submitLabel="Prepare my message" email={contact.email} whatsapp={contact.whatsapp}
               fields={[
                 { name: 'name', label: 'Name', required: true, autoComplete: 'name', missing: 'Enter your name' },
                 { name: 'email', label: 'Email', type: 'email', autoComplete: 'email' },

@@ -1,3 +1,4 @@
+import { site } from '../data'
 import { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from 'react'
 import { repository } from '../services/repository'
 import type { Collections, CollectionName } from '../types'
@@ -53,7 +54,7 @@ export function clearLocalData() {
 
 export function usePageMeta(title: string, description?: string) {
   useEffect(() => {
-    document.title = title.includes('SDA Santasi') ? title : `${title} | SDA Santasi`
+    document.title = title.includes(site.shortName) ? title : `${title} | ${site.shortName}`
     const set = (selector: string, value: string) => document.querySelector(selector)?.setAttribute('content', value)
     set('meta[property="og:title"]', document.title)
     if (description) {

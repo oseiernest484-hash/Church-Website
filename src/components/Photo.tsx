@@ -48,17 +48,9 @@ export function Photo({ id, className, sizes = '(min-width: 64rem) 33vw, 100vw',
 
 export function PhotoCredit({ id, className }: { id: string; className?: string }) {
   const photo = photos[id]
-  if (!photo?.by) return null
-  if (!photo.page) return <span className={cx('text-sm', className)}>Photograph: {photo.by}</span>
-  return (
-    <span className={cx('text-sm', className)}>
-      Demonstration photograph by{' '}
-      <a href={photo.page} target="_blank" rel="noreferrer" className="underline underline-offset-2">
-        {photo.by}
-      </a>{' '}
-      on Unsplash. It does not show SDA Santasi.
-    </span>
-  )
+  // General photographs are credited together on the Privacy page.
+  if (!photo?.by || photo.page) return null
+  return <span className={cx('text-sm', className)}>Photograph: {photo.by}</span>
 }
 
 /** The picture for a YouTube video. Falls back to a church photograph. */

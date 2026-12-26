@@ -139,7 +139,7 @@ export function CollectionManager({ name }: { name: CollectionName }) {
     matches(q, ...config.fields.filter((f) => ['text', 'textarea', 'select'].includes(f.type)).map((f) => r[f.name] as string))), [rows, status, category, q, config])
 
   const blank = (): Row => ({
-    id: '', slug: '', status: 'draft', photo: 'choir', icon: 'Users', media: { type: 'none' }, date: toISO(new Date()), activities: [], body: [], leader: null, contact: null, meets: null, announcement: null,
+    id: '', slug: '', status: 'draft', photo: 'choirBand', icon: 'Users', media: { type: 'none' }, date: toISO(new Date()), activities: [], body: [], leader: null, contact: null, meets: null, announcement: null,
     speaker: null, composer: null, duration: null, startTime: null, endTime: null, venue: null, details: '',
   })
   const onSave = (r: Row) => {

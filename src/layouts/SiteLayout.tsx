@@ -1,7 +1,7 @@
 import { Suspense, useEffect, useRef, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation, useNavigationType } from 'react-router-dom'
 import { Mail, MapPin, Menu, Phone, Search, X } from 'lucide-react'
-import { navigation, officialLinks, site, socialLinks } from '../data'
+import { extraPages, navigation, officialLinks, site, socialLinks } from '../data'
 import { useCollection } from '../hooks'
 import { cx } from '../utils'
 import { CompactLogo, Logo } from '../components/Logo'
@@ -73,12 +73,12 @@ function Header() {
       )}
       <header className="sticky top-0 z-40 border-b border-line bg-white nav:static">
         <div className="wrap flex items-center gap-2 py-2.5 nav:py-3">
-          <Link to="/" className="mr-auto" aria-label="SDA Santasi home">
+          <Link to="/" className="mr-auto" aria-label={`${site.shortName}, home`}>
             <span className="nav:hidden"><CompactLogo /></span>
             <Logo className="hidden h-26 nav:block" />
           </Link>
           <Link to="/search" className="icon-btn" aria-label="Search this website"><Search className="size-6" /></Link>
-          <Link to="/giving" className="link hidden min-h-11 items-center px-3 nav:inline-flex">Giving</Link>
+          {extraPages.map((n) => <Link key={n.to} to={n.to} className="link hidden min-h-11 items-center nav:mx-3 nav:inline-flex">{n.label}</Link>)}
           <Link to="/visit" className="btn btn-gold hidden sm:inline-flex">Visit Our Church</Link>
           <button ref={button} type="button" className="icon-btn nav:hidden" aria-expanded={open} aria-controls="mobile-menu" aria-label={open ? 'Close menu' : 'Open menu'} onClick={() => setOpen((o) => !o)}>
             {open ? <X className="size-7" /> : <Menu className="size-7" />}
@@ -88,7 +88,7 @@ function Header() {
           <nav id="mobile-menu" aria-label="Main menu" className="on-dark absolute inset-x-0 top-full h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain bg-forest-900 pb-24 text-white nav:hidden">
             <div className="h-4"><Weave scale={0.28} direction="across" /></div>
             <ul className="wrap grid py-3 sm:grid-cols-2 sm:gap-x-8">
-              {[...navigation, { to: '/giving', label: 'Giving' }].map((n) => (
+              {[...navigation, ...extraPages].map((n) => (
                 <li key={n.to} className="border-b border-forest-700">
                   <NavLink to={n.to} end={n.to === '/'} className={({ isActive }) => cx('flex min-h-13 items-center text-xl font-semibold', isActive ? 'text-gold-300' : 'text-white')}>
                     {n.label}
@@ -127,7 +127,7 @@ function Footer() {
         <nav aria-label="Footer">
           <h2 className="text-xl text-white">Explore</h2>
           <ul className="mt-3">
-            {[...navigation.slice(1, 11), { to: '/visit', label: 'Visit Our Church' }, { to: '/giving', label: 'Giving' }].map((n) => (
+            {[...navigation.slice(1, 11), { to: '/visit', label: 'Visit Our Church' }, ...extraPages].map((n) => (
               <li key={n.to}><Link className={line} to={n.to}>{n.label}</Link></li>
             ))}
           </ul>

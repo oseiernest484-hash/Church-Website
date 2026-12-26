@@ -29,7 +29,7 @@ export interface Site {
   live: { day: number; from: number; to: number; schedule: { title: string; when: string; text: string }[] }
   milestones: string[][]
   giving: { method: Nullable; phone: Nullable; accountName: Nullable }
-  privacyContact: { role: string; phone: string; email: string }
+  privacyContact: { name: string; role: string; phone: string; email: string }
   parking: Nullable
   accessibility: Nullable
   /** Spoken in our services. */
@@ -66,6 +66,9 @@ export const navigation = [
   { to: '/prayer-requests', label: 'Prayer' },
   { to: '/contact', label: 'Contact' },
 ]
+
+/** The desktop menu bar is full, so these are in the header, the phone menu and the footer. */
+export const extraPages = [{ to: '/sabbath-school', label: 'Sabbath School' }, { to: '/giving', label: 'Giving' }]
 
 export const categories = {
   sermons: ['Sabbath Sermons', 'Evangelistic Messages', 'Bible Studies', 'Youth Messages', 'Family Life', 'Christian Living', 'Prophecy', 'Prayer and Spiritual Growth'],

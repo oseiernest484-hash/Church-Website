@@ -26,7 +26,7 @@ export default function MinistryDetail() {
   const groups = all.filter((x) => x.parent === m.slug)
   const parent = all.find((x) => x.slug === m.parent)
   const clubs = parent ? all.filter((x) => x.parent === m.parent && x.slug !== m.slug) : []
-  const related: [string, string][] = m.slug === 'music' ? [['Listen to chorals', '/chorals'], ['Find a hymn', '/hymns']] : m.slug === 'sabbath-school' ? [['Open the Online Bible', '/online-bible']] : []
+  const related: [string, string][] = m.slug === 'music' ? [['Listen to chorals', '/chorals'], ['Find a hymn', '/hymns']] : m.slug === 'sabbath-school' ? [['See this week’s lesson', '/sabbath-school'], ['Open the Online Bible', '/online-bible']] : []
 
   return (
     <>

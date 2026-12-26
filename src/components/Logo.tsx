@@ -21,7 +21,7 @@ export function CompactLogo() {
     <span className="flex items-center gap-2 min-[390px]:gap-2.5">
       <Mark />
       <span className="leading-tight">
-        <span className="block font-serif text-[1.4rem] font-bold leading-none text-forest-900">{site.shortName}</span>
+        <span className="block font-serif whitespace-nowrap text-[clamp(0.95rem,4.5vw,1.4rem)] font-bold leading-none text-forest-900">{site.shortName}</span>
         <span className="mt-1 block whitespace-nowrap max-[349px]:hidden text-[0.78rem] leading-none text-muted min-[390px]:text-[0.9rem]">Seventh-day Adventist Church</span>
       </span>
     </span>
