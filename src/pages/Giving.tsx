@@ -33,11 +33,10 @@ export default function Giving() {
           <aside className="space-y-6 lg:sticky lg:top-20 lg:self-start">
             <div className="card border-t-4 border-t-gold-500 p-6">
               <h2 className="text-2xl">How to give</h2>
-              <p className="mt-3">Members and visitors may give during worship services.</p>
-              <h3 className="mb-2 mt-5 text-xl">Give by mobile money</h3>
-              <GivingDetails />
+              <p className="mt-3">Members and visitors may give during worship services, or by mobile money at any time.</p>
               <Link to="/ministries" className="btn btn-line mt-5 w-full">Volunteer in a ministry</Link>
             </div>
+            <GivingDetails />
             <Notice title="Protect yourself from fraud">
               <p>This website does not take payments. Before you confirm, check that your phone shows the name {site.giving.accountName}.</p>
               <p>If the name is different, or someone asks you to send money to another number, stop and call the church on <PhoneLinks className="link" />.</p>

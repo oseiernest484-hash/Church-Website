@@ -175,13 +175,13 @@ export default function Home() {
       </Section>
 
       <Section labelledBy="giving">
-        <div className="grid gap-8 rounded-[6px] border-l-8 border-gold-500 bg-gold-100 p-6 sm:p-10 lg:grid-cols-[1fr_auto] lg:items-center">
+        <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-16">
           <div>
             <h2 id="giving" className="flex items-center gap-3 text-3xl sm:text-4xl"><HandCoins className="size-9 shrink-0 text-gold-700" aria-hidden="true" />Giving</h2>
-            <p className="mt-3 max-w-2xl text-lg">Tithes and offerings support the spread of the gospel, our ministries and people in need. You may give during any worship service.</p>
-            <div className="mt-5"><GivingDetails /></div>
+            <p className="mt-3 text-lg">Tithes and offerings support the spread of the gospel, our ministries and people in need. You may give during any worship service, or by mobile money.</p>
+            <Link to="/giving" className="btn btn-green mt-6">Learn about giving</Link>
           </div>
-          <Link to="/giving" className="btn btn-green">Learn about giving</Link>
+          <GivingDetails />
         </div>
       </Section>
 

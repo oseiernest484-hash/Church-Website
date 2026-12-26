@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import seo from '../data/seo.json'
-import { photos } from '../data'
+import { photos, site } from '../data'
 import { clearLocalData, usePageMeta } from '../hooks'
 import { isApp } from '../utils'
-import { PageHeader, Section, Tbc } from '../components/ui'
+import { EmailLink, PageHeader, PhoneLinks, Section } from '../components/ui'
 
 export default function Privacy() {
   usePageMeta(...(seo['/privacy'] as [string, string]))
@@ -35,7 +35,15 @@ export default function Privacy() {
           </section>
           <section><h2 className={h}>Ghana’s data protection law</h2>
             <p className="mt-3">Ghana’s Data Protection Act, 2012 (Act 843) gives extra protection to information about a person’s religious beliefs and health. Before this website begins to collect prayer requests, visitor details or membership information, the church should obtain clear consent, limit who can read the information and register with the Data Protection Commission as the law requires. <a className="link" href="https://dataprotection.org.gh" target="_blank" rel="noreferrer">Data Protection Commission</a></p>
-            <p className="mt-3">Questions about privacy: <Tbc>Church contact person to be named</Tbc></p>
+          </section>
+          <section id="contact"><h2 className={h}>Questions about your information</h2>
+            <p className="mt-3">Santasi SDA Church respects the privacy of its members, visitors and website users. Personal information that you send to the church will be handled responsibly and only for legitimate church purposes.</p>
+            <p className="mt-3">To ask about privacy, or to see or correct your information, please contact:</p>
+            <dl className="card mt-4 space-y-3 p-5">
+              <div><dt className="text-muted">Privacy contact person</dt><dd className="font-semibold">{site.privacyContact.role}</dd></div>
+              <div><dt className="text-muted">Telephone</dt><dd><PhoneLinks className="link" of={site.privacyContact.phone} /></dd></div>
+              <div><dt className="text-muted">Email</dt><dd><EmailLink className="link" email={site.privacyContact.email} /></dd></div>
+            </dl>
           </section>
           <section><h2 className={h}>Photographs of people</h2>
             <p className="mt-3">Official photographs should be published only with permission from the people in them. For children, a parent or guardian must agree. Anyone may ask for a photograph to be removed.</p>

@@ -24,7 +24,7 @@ export default function Sermons() {
   const featured = all.find((s) => s.featured) ?? all[0]
   return (
     <>
-      <PageHeader title="Sermons" intro="Watch recorded services, prayer conferences and special days." photo="speakerAtPulpit" />
+      <PageHeader title="Sermons" intro="Watch recorded services, prayer conferences and special days. Speakers are named where their names are available." photo="speakerAtPulpit" />
       <FilterBar query={f.query} onQuery={f.setQuery} category={f.category} onCategory={f.setCategory} options={categories.sermons} label="Search sermons" placeholder="Title, month or Bible text" />
       <Section className="!pt-10">
         {!f.active && !playlist && featured && (

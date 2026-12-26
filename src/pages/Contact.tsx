@@ -14,7 +14,7 @@ export default function Contact() {
     { icon: MapPin, title: 'Address', rows: [['Area', site.locality], ['Address', contact.address], ['Ghana Post GPS', contact.digitalAddress]] },
     { icon: Phone, title: 'Telephone', rows: [['Call', contact.phone && <PhoneLinks className="link" />], ...(contact.whatsapp ? [['WhatsApp', contact.whatsapp] as const] : [])] },
     { icon: Mail, title: 'Email', rows: [['General enquiries', contact.email && <EmailLink className="link" email={contact.email} />]] },
-    { icon: Clock, title: 'Office hours', rows: [['Open', contact.officeHours]] },
+    { icon: Clock, title: 'Office hours', rows: (contact.officeHours?.split('\n') ?? []).map((l) => [l.slice(0, l.indexOf(':')), l.slice(l.indexOf(':') + 1).trim()] as const) },
   ] as const
   return (
     <>

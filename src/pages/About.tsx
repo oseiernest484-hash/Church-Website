@@ -4,7 +4,7 @@ import { beliefs, leadershipNote, officialLinks, site } from '../data'
 import { useCollection, usePageMeta } from '../hooks'
 import { cx } from '../utils'
 import { Photo, PhotoCredit } from '../components/Photo'
-import { PageHeader, Section, Tbc, Value } from '../components/ui'
+import { PageHeader, Section, Value } from '../components/ui'
 
 const parts = [
   ['our-church', 'Our Church'], ['our-history', 'Our History'], ['our-mission', 'Our Mission'], ...(site.vision ? [['our-vision', 'Our Vision']] : []),
@@ -54,7 +54,6 @@ export default function About() {
               <ol className="mt-4 space-y-6 border-l-4 border-gold-400 pl-6">
                 {site.milestones.map(([y, t]) => <li key={y}><span className="block font-serif text-3xl font-bold text-forest-700">{y}</span>{t}</li>)}
               </ol>
-              {!site.history && <p className="mt-5"><Tbc>The full story of how the church began will be added from church records</Tbc></p>}
               <h3 className="mt-8 text-2xl">The Adventist Church in Ghana and the world</h3>
               <ol className="mt-4 space-y-6 border-l-4 border-gold-400 pl-6">
                 {[

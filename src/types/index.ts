@@ -55,6 +55,8 @@ export interface Ministry extends BaseRecord {
 export interface Sermon extends BaseRecord {
   title: string
   speaker: string | null
+  /** Official designation or ministry of the speaker. */
+  speakerRole?: string | null
   date: string
   bibleText: string | null
   /** Groups recordings that belong together. */

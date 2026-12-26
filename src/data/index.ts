@@ -29,6 +29,9 @@ export interface Site {
   live: { day: number; from: number; to: number; schedule: { title: string; when: string; text: string }[] }
   milestones: string[][]
   giving: { method: Nullable; phone: Nullable; accountName: Nullable }
+  privacyContact: { role: string; phone: string; email: string }
+  parking: Nullable
+  accessibility: Nullable
   /** Spoken in our services. */
   languages: Nullable
   history: Nullable

@@ -1,5 +1,5 @@
 {
-  "isPreview": true,
+  "isPreview": false,
   "name": "Seventh-day Adventist Church, Santasi",
   "shortName": "SDA Santasi",
   "slogan": "Growing in Christ. Serving Our Community.",
@@ -23,7 +23,7 @@
     "whatsapp": null,
     "email": "santasisdac@gmail.com",
     "prayerEmail": null,
-    "officeHours": null,
+    "officeHours": "Monday to Thursday: 8:00 am to 4:00 pm\nFriday: 8:00 am to 12:00 pm\nSabbath (Saturday): During worship services\nSunday: Closed",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Santasi%20Seventh-day%20Adventist%20Church&query_place_id=ChIJ7yz-TNSQ2w8RX28w9uWi1E8"
   },
   "social": {
@@ -179,5 +179,12 @@
     "phone": "055 494 7134",
     "accountName": "SANTASI SDA CHURCH"
   },
-  "languages": "Twi and English"
+  "languages": "Twi and English",
+  "privacyContact": {
+    "role": "Assistant Communication Leader",
+    "phone": "055 507 0855 / 055 494 7134",
+    "email": "santasisdac@gmail.com"
+  },
+  "parking": "Parking is available for members and visitors, as long as there is space.",
+  "accessibility": "We welcome everyone, including visitors, elderly members and persons with disabilities. If you need wheelchair access or other help, please contact the church before your visit so that we can prepare for you."
 }

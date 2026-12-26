@@ -22,7 +22,8 @@ const faq = [
   ['Do I need to be an Adventist?', 'No. Everyone is welcome to worship with us, whatever their background.'],
   ['May I take part in the Lord’s Supper?', 'Yes. Adventists practise open communion, so all believing Christians may take part when it is held. The service includes the washing of feet.'],
   ['Which language is used?', site.languages && `We use ${site.languages}.`],
-  ['Is there parking, and is the building accessible?', null],
+  ['Is there parking?', site.parking],
+  ['Can you help visitors with disabilities?', site.accessibility],
 ] as const
 
 export default function Visit() {

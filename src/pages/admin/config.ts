@@ -43,6 +43,7 @@ export const collections: Record<CollectionName, AdminCollection> = {
     fields: [
       { name: 'title', label: 'Title', type: 'text', required: true },
       { name: 'speaker', label: 'Speaker', type: 'text', help: 'Leave empty until confirmed.' },
+      { name: 'speakerRole', label: 'Designation or ministry of the speaker', type: 'text' },
       { name: 'date', label: 'Date', type: 'date', required: true },
       { name: 'bibleText', label: 'Bible text', type: 'text', help: 'For example, John 3:16.' },
       { name: 'category', label: 'Category', type: 'select', options: categories.sermons, required: true },

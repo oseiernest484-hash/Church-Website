@@ -6,7 +6,7 @@ import { formatDate } from '../utils/dates'
 import { SermonCard } from '../components/cards'
 import { MediaBlock } from '../components/Media'
 import { MissingRecord } from '../components/MissingRecord'
-import { BackLink, Notice, Section, ShareButton, Value } from '../components/ui'
+import { BackLink, Notice, Section, ShareButton } from '../components/ui'
 
 export default function SermonDetail() {
   const { slug } = useParams()
@@ -29,10 +29,10 @@ export default function SermonDetail() {
           </div>
           <aside>
             <dl className="card divide-y divide-line px-6 [&_dt]:text-muted [&>div]:py-3.5">
-              <div><dt>Speaker</dt><dd><Value of={s.speaker} /></dd></div>
+              {s.speaker && <div><dt>Speaker</dt><dd>{s.speaker}{s.speakerRole && <span className="block">{s.speakerRole}</span>}</dd></div>}
               <div><dt>Date</dt><dd>{formatDate(s.date)}</dd></div>
               {s.duration && <div><dt>Length</dt><dd>{s.duration}</dd></div>}
-              {s.bibleText && <div><dt>Bible text</dt><dd>{r ? <Link className="link" to={chapterPath(r.book.slug, r.chapter, r.verse)}>{s.bibleText}</Link> : s.bibleText}</dd></div>}
+              {s.bibleText && <div><dt>{r ? 'Bible text' : 'Theme'}</dt><dd>{r ? <Link className="link" to={chapterPath(r.book.slug, r.chapter, r.verse)}>{s.bibleText}</Link> : s.bibleText}</dd></div>}
               {s.playlist && <div><dt>Playlist</dt><dd><Link className="link" to={`/sermons?playlist=${encodeURIComponent(s.playlist)}`}>{s.playlist}</Link></dd></div>}
               <div><dt>Category</dt><dd><Link className="link" to={`/sermons?category=${encodeURIComponent(s.category)}`}>{s.category}</Link></dd></div>
             </dl>
