@@ -13,7 +13,8 @@
   "pastor": {
     "name": "Pastor Stephen Oppong Addo",
     "title": "District Pastor, Santasi Seventh-day Adventist Church",
-    "message": "Welcome to Santasi Seventh-day Adventist Church!\n\nIt is a joy to welcome you to our online home. Whether you are a member of our congregation, a first-time visitor or someone seeking a closer relationship with God, we are delighted to have you here.\n\nAt Santasi SDA Church, we believe that every person matters to God and has a place in His family. Our desire is to grow together in faith, strengthen one another through fellowship, study God’s Word and share the hope of Jesus Christ with our community.\n\nAs you explore our website, we invite you to join our worship services, listen to inspiring messages, study the Bible, participate in our church programmes and become part of our growing community.\n\nMay this platform encourage your spiritual journey and remind you that God’s love, grace and promises remain available to all.\n\nMay God richly bless you."
+    "message": "Welcome to Santasi Seventh-day Adventist Church!\n\nIt is a joy to welcome you to our online home. Whether you are a member of our congregation, a first-time visitor or someone seeking a closer relationship with God, we are delighted to have you here.\n\nAt Santasi SDA Church, we believe that every person matters to God and has a place in His family. Our desire is to grow together in faith, strengthen one another through fellowship, study God’s Word and share the hope of Jesus Christ with our community.\n\nAs you explore our website, we invite you to join our worship services, listen to inspiring messages, study the Bible, participate in our church programmes and become part of our growing community.\n\nMay this platform encourage your spiritual journey and remind you that God’s love, grace and promises remain available to all.\n\nMay God richly bless you.",
+    "photo": "pastor"
   },
   "contact": {
     "address": "Santasi Station, Kumasi",
@@ -174,7 +175,9 @@
     ]
   ],
   "giving": {
-    "phone": "055 494 7134"
+    "method": "MTN Mobile Money",
+    "phone": "055 494 7134",
+    "accountName": "SANTASI SDA CHURCH"
   },
   "languages": "Twi and English"
 }

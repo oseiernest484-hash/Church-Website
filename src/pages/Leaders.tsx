@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import seo from '../data/seo.json'
 import { leadership, site } from '../data'
 import { usePageMeta } from '../hooks'
+import { Photo } from '../components/Photo'
 import { TeamCard } from '../components/cards'
 import { BackLink, Heading, Notice, PageHeader, Section } from '../components/ui'
 
@@ -17,10 +18,13 @@ export default function Leaders() {
         <BackLink to="/about">About Us</BackLink>
         {proposed && <Notice className="mt-6 max-w-3xl" title={`Proposed leaders for ${year}`}>These names come from the church’s proposed leadership list. They may still change.</Notice>}
         <div className="mt-10 grid gap-10 lg:grid-cols-[5fr_7fr] lg:gap-16">
-          <div className="on-dark self-start rounded-[6px] bg-forest-900 p-7 text-white">
+          <div className="on-dark self-start overflow-hidden rounded-[6px] bg-forest-900 text-white">
+            {site.pastor.photo && <Photo id={site.pastor.photo} sizes="(min-width: 64rem) 30rem, 100vw" className="aspect-square w-full" />}
+            <div className="p-7">
             <h2 className="text-3xl text-white">{site.pastor.name}</h2>
             <p className="mt-2 text-lg text-forest-100">{site.pastor.title}</p>
             <Link to="/#message" className="btn btn-gold mt-6">Read the pastor’s message</Link>
+            </div>
           </div>
           <div>
             <h2 className="text-3xl">Elders</h2>

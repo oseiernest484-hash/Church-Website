@@ -219,5 +219,10 @@
     "alt": "Choir members and Pathfinders kneeling in prayer beside the pews",
     "by": "Arhin Lens",
     "focus": "40% 60%"
+  },
+  "pastor": {
+    "src": "photos/pastor.jpg",
+    "alt": "Pastor Stephen Oppong Addo",
+    "focus": "50% 15%"
   }
 }

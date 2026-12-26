@@ -11,7 +11,8 @@ import { EventRow, MinistryCard, NewsCard, SermonCard } from '../components/card
 import { PlayBadge } from '../components/Media'
 import { Photo, PhotoCredit, VideoThumb } from '../components/Photo'
 import { SabbathPanel } from '../components/SabbathPanel'
-import { CopyButton, Heading, PhoneLinks, Section, ShareButton } from '../components/ui'
+import { GivingDetails } from '../components/GivingDetails'
+import { CopyButton, Heading, Section, ShareButton } from '../components/ui'
 import { WeeklyProgramme } from '../components/WeeklyProgramme'
 import { Weave } from '../components/Weave'
 
@@ -71,7 +72,8 @@ export default function Home() {
       <Hero />
 
       <Section labelledBy="message">
-        <div className="mx-auto max-w-3xl">
+        <div className={site.pastor.photo ? 'grid gap-8 md:grid-cols-[2fr_3fr] md:gap-12 lg:gap-16' : 'mx-auto max-w-3xl'}>
+          {site.pastor.photo && <Photo id={site.pastor.photo} sizes="(min-width: 48rem) 30rem, 100vw" className="aspect-[4/5] w-full max-w-md self-start rounded-[6px]" />}
           <div>
             <h2 id="message" className="text-3xl sm:text-[2.6rem]">{site.pastor.message ? 'A Message from the Pastor' : 'You have a place among us'}</h2>
             <div className="prose-church mt-5 text-lg">
@@ -177,7 +179,7 @@ export default function Home() {
           <div>
             <h2 id="giving" className="flex items-center gap-3 text-3xl sm:text-4xl"><HandCoins className="size-9 shrink-0 text-gold-700" aria-hidden="true" />Giving</h2>
             <p className="mt-3 max-w-2xl text-lg">Tithes and offerings support the spread of the gospel, our ministries and people in need. You may give during any worship service.</p>
-            <p className="mt-2">Other approved ways to give: <PhoneLinks className="link" of={site.giving.phone} /></p>
+            <div className="mt-5"><GivingDetails /></div>
           </div>
           <Link to="/giving" className="btn btn-green">Learn about giving</Link>
         </div>

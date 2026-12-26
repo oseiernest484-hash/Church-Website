@@ -3,7 +3,8 @@ import seo from '../data/seo.json'
 import { site } from '../data'
 import { usePageMeta } from '../hooks'
 import { chapterPath } from '../services/bible'
-import { Notice, PageHeader, PhoneLinks, Section, Value } from '../components/ui'
+import { GivingDetails } from '../components/GivingDetails'
+import { Notice, PageHeader, PhoneLinks, Section } from '../components/ui'
 
 const topics: { title: string; body: string[]; refs: [string, string, number, number][] }[] = [
   { title: 'Christian stewardship', body: ['Everything we have comes from God. Stewardship means caring for His gifts faithfully: our time, abilities, health, possessions and the earth itself.', 'Giving is therefore an act of worship. It begins with gratitude, not with pressure.'], refs: [['Psalm 24:1', 'psalms', 24, 1], ['1 Peter 4:10', '1-peter', 4, 10]] },
@@ -33,12 +34,13 @@ export default function Giving() {
             <div className="card border-t-4 border-t-gold-500 p-6">
               <h2 className="text-2xl">How to give</h2>
               <p className="mt-3">Members and visitors may give during worship services.</p>
-              <p className="mt-3">Other approved ways to give: <Value of={site.giving.phone && <PhoneLinks className="link" of={site.giving.phone} />} /></p>
+              <h3 className="mb-2 mt-5 text-xl">Give by mobile money</h3>
+              <GivingDetails />
               <Link to="/ministries" className="btn btn-line mt-5 w-full">Volunteer in a ministry</Link>
             </div>
             <Notice title="Protect yourself from fraud">
-              <p>This website does not take payments. Before you send money, call the church and check the name on the account.</p>
-              <p>If someone asks you for money in the church’s name, check with a church officer in person before you send anything.</p>
+              <p>This website does not take payments. Before you confirm, check that your phone shows the name {site.giving.accountName}.</p>
+              <p>If the name is different, or someone asks you to send money to another number, stop and call the church on <PhoneLinks className="link" />.</p>
             </Notice>
           </aside>
         </div>

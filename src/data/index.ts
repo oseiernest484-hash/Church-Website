@@ -15,7 +15,7 @@ export interface Site {
   locality: string
   description: string
   coordinatesForSunset: { latitude: number; longitude: number; label: string }
-  pastor: { name: Nullable; title: Nullable; message: Nullable }
+  pastor: { name: Nullable; title: Nullable; photo: Nullable; message: Nullable }
   contact: Record<
     'address' | 'digitalAddress' | 'phone' | 'whatsapp' | 'email' | 'prayerEmail' | 'officeHours' | 'mapUrl',
     Nullable
@@ -28,7 +28,7 @@ export interface Site {
   youtubeChannelId: string
   live: { day: number; from: number; to: number; schedule: { title: string; when: string; text: string }[] }
   milestones: string[][]
-  giving: { phone: Nullable }
+  giving: { method: Nullable; phone: Nullable; accountName: Nullable }
   /** Spoken in our services. */
   languages: Nullable
   history: Nullable
