@@ -15,14 +15,14 @@
     "message": null
   },
   "contact": {
-    "address": null,
-    "digitalAddress": null,
-    "phone": null,
+    "address": "Santasi Station, Kumasi",
+    "digitalAddress": "AK-337-8695",
+    "phone": "055 494 7134 / 055 507 0855",
     "whatsapp": null,
     "email": "santasisdac@gmail.com",
     "prayerEmail": null,
     "officeHours": null,
-    "mapUrl": null
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Santasi%20Seventh-day%20Adventist%20Church&query_place_id=ChIJ7yz-TNSQ2w8RX28w9uWi1E8"
   },
   "social": {
     "Facebook": "https://www.facebook.com/people/Seventh-day-Adventist-Church-Santasi/61561506533875/",
@@ -33,45 +33,57 @@
   },
   "services": [
     {
-      "name": "Sabbath Worship",
+      "name": "Sabbath School",
       "day": "Saturday",
-      "time": "9:00 am",
-      "description": "Bible study, singing, prayer and the sermon. Everyone is welcome."
+      "time": "9:00 am to 10:30 am",
+      "description": "Bible study in classes, for children and adults."
+    },
+    {
+      "name": "Divine Service",
+      "day": "Saturday",
+      "time": "11:00 am to 1:00 pm",
+      "description": "Singing, prayer, Scripture and the sermon. Everyone is welcome."
+    },
+    {
+      "name": "Afternoon Programme",
+      "day": "Saturday",
+      "time": "3:00 pm to 6:00 pm",
+      "description": "Youth, music and mission programmes."
     },
     {
       "name": "Bible Studies",
       "day": "Sunday",
-      "time": null,
+      "time": "From 6:00 pm",
       "description": "Time to study Scripture together and ask questions."
     },
     {
       "name": "Adventist Men’s Ministries (AMM) and Women’s Ministries meetings",
       "day": "Monday",
-      "time": null,
+      "time": "From 6:00 pm",
       "description": "Fellowship, prayer and planning for the men and women of the church."
     },
     {
       "name": "Elders Council Meeting",
       "day": "Tuesday",
-      "time": null,
+      "time": "From 6:00 pm",
       "description": "For church elders."
     },
     {
       "name": "Midweek Prayers",
       "day": "Wednesday",
-      "time": null,
-      "description": "Pause in the middle of the week to pray with others."
+      "time": "6:30 pm to 7:30 pm",
+      "description": "Pray together and share a short Bible study."
     },
     {
       "name": "Church Choir and Singing Band rehearsals",
       "day": "Thursday",
-      "time": null,
+      "time": "From 6:00 pm",
       "description": "For members of the choir and singing band, and anyone who would like to join."
     },
     {
       "name": "Vesper Service and Sabbath School Teachers’ Meeting",
       "day": "Friday",
-      "time": null,
+      "time": "From 6:00 pm",
       "description": "We welcome the Sabbath with worship. Teachers prepare the lesson together."
     }
   ],
@@ -131,7 +143,7 @@
   "choir": {
     "name": "Santasi SDA Church Choir",
     "rehearsalDay": "Thursday",
-    "rehearsalTime": null,
+    "rehearsalTime": "From 6:00 pm",
     "director": null
   },
   "conference": "Ashanti South Ghana Conference",
@@ -143,9 +155,9 @@
     "to": 13,
     "schedule": [
       {
-        "title": "Sabbath Worship",
+        "title": "Sabbath morning",
         "when": "Every Saturday, from 9:00 am",
-        "text": "The main service of the week, streamed from the church."
+        "text": "Sabbath School is from 9:00 am to 10:30 am. The Divine Service is from 11:00 am to 1:00 pm."
       },
       {
         "title": "Special programmes",
@@ -165,7 +177,7 @@
     ],
     [
       "2026",
-      "Our church choir marks its 30th anniversary, and on 14 November the Santasi District celebrates 25 years."
+      "Our church choir celebrates its 30th anniversary on 5 September, and the Santasi District marks 25 years on 14 November."
     ]
   ]
 }

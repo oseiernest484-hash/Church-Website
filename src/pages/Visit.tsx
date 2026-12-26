@@ -7,13 +7,13 @@ import { MessageForm } from '../components/MessageForm'
 import { WeeklyProgramme } from '../components/WeeklyProgramme'
 import { Photo, PhotoCredit } from '../components/Photo'
 import { SabbathPanel } from '../components/SabbathPanel'
-import { PageHeader, Section, Tbc, Value } from '../components/ui'
+import { PageHeader, PhoneLinks, Section, Tbc, Value } from '../components/ui'
 
 const expect = [
   ['When you arrive', 'Someone at the door will greet you and show you to a seat. You may arrive a little early or slip in quietly during a song.'],
-  ['Sabbath School', 'We begin with Bible study in small classes. You can join in or simply listen. Children have their own classes.'],
-  ['Divine Service', 'We sing, pray, read Scripture and hear a sermon. An offering is collected, and visitors are not expected to give.'],
-  ['Afterwards', 'People often stay to talk. Please say hello, and ask us anything you like.'],
+  ['Sabbath School', 'From 9:00 am to 10:30 am. We begin with Bible study in small classes. You can join in or simply listen. Children have their own classes.'],
+  ['Divine Service', 'From 11:00 am to 1:00 pm. We sing, pray, read Scripture and hear a sermon. An offering is collected, and visitors are not expected to give.'],
+  ['Afterwards', 'People often stay to talk. Please say hello, and ask us anything you like. The afternoon programme is from 3:00 pm to 6:00 pm.'],
 ]
 const faq = [
   ['Why do you worship on Saturday?', 'The Bible calls the seventh day the Sabbath of the Lord (Exodus 20:8-11). Jesus kept it, and we keep it from sunset on Friday to sunset on Saturday.'],
@@ -56,8 +56,8 @@ export default function Visit() {
               <div><dt className="text-muted">Area</dt><dd className="font-semibold">{site.locality}</dd></div>
               <div><dt className="text-muted">Church address</dt><dd><Value of={contact.address} /></dd></div>
               <div><dt className="text-muted">Ghana Post GPS address</dt><dd><Value of={contact.digitalAddress} /></dd></div>
-              <div><dt className="text-muted">Directions</dt><dd><Tbc>Landmarks and trotro routes to be added</Tbc></dd></div>
-              <div><dt className="text-muted">Phone</dt><dd><Value of={contact.phone} /></dd></div>
+              <div><dt className="text-muted">Directions</dt><dd>{contact.digitalAddress ? `Ask for Santasi Station, or enter ${contact.digitalAddress} in the GhanaPostGPS app.` : <Tbc />}</dd></div>
+              <div><dt className="text-muted">Phone</dt><dd><Value of={contact.phone && <PhoneLinks className="link" />} /></dd></div>
             </dl>
             <div className="mt-7 flex flex-wrap gap-3">
               {contact.mapUrl

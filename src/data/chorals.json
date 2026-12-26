@@ -48,6 +48,54 @@
     "status": "published"
   },
   {
+    "id": "yt-cz610RAQZEs",
+    "slug": "choir-anniversary-programme-1",
+    "title": "Choir 30th Anniversary, recording 1",
+    "performer": "Santasi SDA Church Choir",
+    "composer": null,
+    "arranger": null,
+    "author": null,
+    "language": null,
+    "category": "Church Choir",
+    "photo": "choirBand",
+    "date": "2026-09-05",
+    "description": "From the choir’s 30th anniversary on Sabbath 5 September 2026.",
+    "media": {
+      "type": "youtube",
+      "videoId": "cz610RAQZEs"
+    },
+    "sheetMusic": null,
+    "download": null,
+    "hymn": null,
+    "duration": "1:07:30",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "yt-Sa6Fs1W2cdQ",
+    "slug": "choir-anniversary-programme-2",
+    "title": "Choir 30th Anniversary, recording 2",
+    "performer": "Santasi SDA Church Choir",
+    "composer": null,
+    "arranger": null,
+    "author": null,
+    "language": null,
+    "category": "Church Choir",
+    "photo": "choirSinging",
+    "date": "2026-09-05",
+    "description": "From the choir’s 30th anniversary on Sabbath 5 September 2026.",
+    "media": {
+      "type": "youtube",
+      "videoId": "Sa6Fs1W2cdQ"
+    },
+    "sheetMusic": null,
+    "download": null,
+    "hymn": null,
+    "duration": "1:01:05",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "id": "tune-amazing-grace",
     "slug": "amazing-grace-practice",
     "title": "Amazing Grace",

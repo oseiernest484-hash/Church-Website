@@ -6,7 +6,7 @@ import { site } from '../data'
 import { useCollection, usePageMeta } from '../hooks'
 import { liveNow, nextLive, youtube } from '../utils/live'
 import { SermonCard } from '../components/cards'
-import { YouTubeFrame } from '../components/Media'
+import { OpenOnYouTube, YouTubeFrame } from '../components/Media'
 import { Heading, PageHeader, Section } from '../components/ui'
 
 const nextText = (d: Date) => `${d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' })}, ${d.toLocaleTimeString('en-GB', { hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'UTC' })}`
@@ -16,9 +16,10 @@ export default function Live() {
   const [now, setNow] = useState(() => new Date())
   useEffect(() => { const t = setInterval(() => setNow(new Date()), 30_000); return () => clearInterval(t) }, [])
   const on = liveNow(now)
-  const [player, setPlayer] = useState<'live' | 'newest' | null>(null)
+  const [player, setPlayer] = useState<'live' | 'latest' | null>(null)
   const sermons = useCollection('sermons')
   const past = useMemo(() => sermons.filter((s) => s.media.type === 'youtube').sort((a, b) => b.date.localeCompare(a.date)).slice(0, 9), [sermons])
+  const latest = past.find((s) => s.playlist === 'Sabbath Worship') ?? past[0]
 
   return (
     <>
@@ -31,8 +32,9 @@ export default function Live() {
             <p className="mb-4 text-lg" role="status">
               {on ? <strong>It is service time now. The stream may already have started.</strong> : <>Next Sabbath service: <strong>{nextText(nextLive(now))}</strong> (Ghana time)</>}
             </p>
-            {player ? (
-              <YouTubeFrame key={player} src={player === 'live' ? `${youtube.liveEmbed}&autoplay=1` : `${youtube.newestEmbed}&autoplay=1&rel=0`} title={player === 'live' ? 'Santasi SDA Church livestream' : 'Newest videos from Santasi SDA Church'} />
+            {player === 'live' ? <YouTubeFrame src={`${youtube.liveEmbed}&autoplay=1`} title="Santasi SDA Church livestream" />
+              : player === 'latest' && latest?.media.type === 'youtube' ? (
+              <><YouTubeFrame src={`https://www.youtube-nocookie.com/embed/${latest.media.videoId}?autoplay=1&rel=0`} title={latest.title} /><OpenOnYouTube videoId={latest.media.videoId} /></>
             ) : (
               <div className="on-dark flex aspect-video w-full flex-col items-center justify-center gap-3 rounded-[6px] bg-forest-900 p-6 text-center text-white">
                 <Radio className="size-10 text-gold-300" aria-hidden="true" />
@@ -41,9 +43,9 @@ export default function Live() {
             )}
             <div className="mt-4 flex flex-wrap gap-3">
               <button type="button" className={on ? 'btn btn-green' : 'btn btn-line'} aria-pressed={player === 'live'} onClick={() => setPlayer('live')}>Play the livestream here</button>
-              <button type="button" className={on ? 'btn btn-line' : 'btn btn-green'} aria-pressed={player === 'newest'} onClick={() => setPlayer('newest')}>Play our newest video</button>
+              <button type="button" className={on ? 'btn btn-line' : 'btn btn-green'} aria-pressed={player === 'latest'} onClick={() => setPlayer('latest')}>Play our latest service</button>
             </div>
-            <p className="mt-3 text-muted">The livestream player works only while the church is streaming. At other times it shows a message from YouTube.</p>
+            <p className="mt-3 text-muted">The livestream player works only while the church is streaming. At other times it shows a message from YouTube. If a video does not play here, open it on YouTube.</p>
           </div>
           <aside className="space-y-6">
             <div className="card border-t-4 border-t-gold-500 p-6">

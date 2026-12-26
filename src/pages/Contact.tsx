@@ -1,18 +1,18 @@
 import { Link } from 'react-router-dom'
 import { Clock, Mail, MapPin, Phone } from 'lucide-react'
 import seo from '../data/seo.json'
-import { site } from '../data'
+import { site, socialLinks } from '../data'
 import { usePageMeta } from '../hooks'
 import { MessageForm } from '../components/MessageForm'
 import { WeeklyProgramme } from '../components/WeeklyProgramme'
-import { PageHeader, Section, Tbc, Value } from '../components/ui'
+import { PageHeader, PhoneLinks, Section, Tbc, Value } from '../components/ui'
 
 export default function Contact() {
   usePageMeta(...(seo['/contact'] as [string, string]))
-  const { contact, social } = site
+  const { contact } = site
   const items = [
-    { icon: MapPin, title: 'Address', rows: [['Area', site.locality], ['Street address', contact.address], ['Ghana Post GPS', contact.digitalAddress]] },
-    { icon: Phone, title: 'Telephone', rows: [['Church office', contact.phone && <a className="link" href={`tel:${contact.phone}`}>{contact.phone}</a>], ['WhatsApp', contact.whatsapp]] },
+    { icon: MapPin, title: 'Address', rows: [['Area', site.locality], ['Address', contact.address], ['Ghana Post GPS', contact.digitalAddress]] },
+    { icon: Phone, title: 'Telephone', rows: [['Call', contact.phone && <PhoneLinks className="link" />], ...(contact.whatsapp ? [['WhatsApp', contact.whatsapp] as const] : [])] },
     { icon: Mail, title: 'Email', rows: [['General enquiries', contact.email && <a className="link" href={`mailto:${contact.email}`}>{contact.email}</a>]] },
     { icon: Clock, title: 'Office hours', rows: [['Open', contact.officeHours]] },
   ] as const
@@ -33,7 +33,7 @@ export default function Contact() {
             <h2 className="mt-10 text-2xl">Worship schedule</h2>
             <WeeklyProgramme className="mt-3" />
             <h2 className="mt-10 text-2xl">Social media</h2>
-            <ul className="mt-3 space-y-2">{Object.entries(social).map(([k, v]) => <li key={k}>{v ? <a className="link" href={v} target="_blank" rel="noreferrer">{k}</a> : <>{k}: <Tbc /></>}</li>)}</ul>
+            <ul className="mt-3 space-y-2">{socialLinks.map(([k, v]) => <li key={k}><a className="link" href={v} target="_blank" rel="noreferrer">{k}</a></li>)}</ul>
           </div>
           <div>
             <h2 className="mb-6 text-3xl">Write to us</h2>
@@ -55,7 +55,7 @@ export default function Contact() {
         <div className="flex flex-wrap items-center justify-between gap-6">
           <div className="max-w-2xl">
             <h2 className="text-3xl">Location</h2>
-            <p className="mt-2">Map: {contact.mapUrl ? 'the church is marked on Google Maps.' : <Tbc>Exact location to be confirmed</Tbc>}</p>
+            <p className="mt-2">{contact.mapUrl ? `${contact.address}. Ghana Post GPS: ${contact.digitalAddress}.` : <Tbc>Exact location to be confirmed</Tbc>}</p>
           </div>
           <a className="btn btn-green" href={contact.mapUrl ?? 'https://www.google.com/maps/search/?api=1&query=Santasi%2C%20Kumasi%2C%20Ghana'} target="_blank" rel="noreferrer">{contact.mapUrl ? 'Open directions' : 'See the Santasi area on Google Maps'}</a>
         </div>

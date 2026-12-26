@@ -3,14 +3,14 @@ import { Check } from 'lucide-react'
 import { useCollection, usePageMeta } from '../hooks'
 import { toISO } from '../utils/dates'
 import { EventRow, MinistryCard, MinistryIcon } from '../components/cards'
-import { YouTube } from '../components/Media'
+import { OpenOnYouTube, YouTube } from '../components/Media'
 import { Photo } from '../components/Photo'
 import { BackLink, PageHeader, Section, Tbc, Value } from '../components/ui'
 import { MissingRecord } from '../components/MissingRecord'
 
 /** Weekly programmes and events that belong to a ministry. */
 const eventSlugs: Record<string, string[]> = {
-  men: ['amm-and-womens-ministries'], women: ['amm-and-womens-ministries'], music: ['choir-and-singing-band'], 'sabbath-school': ['sabbath-worship', 'vespers', 'bible-studies'], communication: ['sabbath-worship'],
+  men: ['amm-and-womens-ministries'], women: ['amm-and-womens-ministries'], music: ['choir-and-singing-band'], 'sabbath-school': ['sabbath-school', 'vespers', 'bible-studies'], communication: ['divine-service'], youth: ['sabbath-afternoon'], 'adventist-youth-society': ['sabbath-afternoon'],
 }
 export default function MinistryDetail() {
   const { slug } = useParams()
@@ -48,7 +48,7 @@ export default function MinistryDetail() {
             {m.videos && (
               <section>
                 <h2 className="text-3xl">Watch</h2>
-                {m.videos.map((v) => <div key={v.id} className="mt-4"><YouTube videoId={v.id} title={v.title} photo={m.photo} /><p className="mt-2 text-base text-muted">{v.title}</p></div>)}
+                {m.videos.map((v) => <div key={v.id} className="mt-4"><YouTube videoId={v.id} title={v.title} photo={m.photo} /><p className="mt-2 text-base text-muted">{v.title}</p><OpenOnYouTube videoId={v.id} /></div>)}
               </section>
             )}
             <section>

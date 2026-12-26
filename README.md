@@ -102,7 +102,7 @@ When you add a real record:
 
 ### Add a recording from YouTube
 
-The Live page always plays the newest video by itself. To list a service on the Sermons page, copy a record in `src/data/sermons.json` and change `id`, `slug`, `title`, `date`, `duration` and `videoId` (the part after `v=` in the YouTube address). A new `playlist` name starts a new playlist. Videos in the gallery work the same way, in `src/data/gallery.json`.
+The livestream player on the Live page works by itself. To list a service on the Sermons page, copy a record in `src/data/sermons.json` and change `id`, `slug`, `title`, `date`, `duration` and `videoId` (the part after `v=` in the YouTube address). A new `playlist` name starts a new playlist. Videos in the gallery work the same way, in `src/data/gallery.json`.
 
 ### Add music
 

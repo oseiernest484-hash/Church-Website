@@ -1,11 +1,11 @@
 import { Suspense, useEffect, useRef, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation, useNavigationType } from 'react-router-dom'
 import { Mail, MapPin, Menu, Phone, Search, X } from 'lucide-react'
-import { navigation, officialLinks, site } from '../data'
+import { navigation, officialLinks, site, socialLinks } from '../data'
 import { useCollection } from '../hooks'
 import { cx } from '../utils'
 import { CompactLogo, Logo } from '../components/Logo'
-import { Loading, Tbc, Value } from '../components/ui'
+import { PhoneLinks, Loading, Tbc, Value } from '../components/ui'
 import { Weave } from '../components/Weave'
 
 /** Starts each new page at the top, or at the section named in the address. Moves screen readers along too. */
@@ -113,7 +113,7 @@ function Header() {
 
 function Footer() {
   const ministries = useCollection('ministries')
-  const { contact, social } = site
+  const { contact } = site
   const line = 'inline-flex min-h-9 items-center text-forest-100 underline-offset-4 hover:text-white hover:underline'
   return (
     <footer className="on-dark bg-forest-950 text-forest-100">
@@ -141,14 +141,14 @@ function Footer() {
         <div>
           <h2 className="text-xl text-white">Contact</h2>
           <ul className="mt-4 space-y-3">
-            <li className="flex gap-3"><MapPin className="mt-1 size-5 shrink-0 text-gold-300" aria-hidden="true" /><span>{site.locality}<br />Address: <Value of={contact.address} dark /></span></li>
-            <li className="flex gap-3"><Phone className="mt-1 size-5 shrink-0 text-gold-300" aria-hidden="true" /><span>Phone: <Value of={contact.phone && <a href={`tel:${contact.phone}`}>{contact.phone}</a>} dark /></span></li>
+            <li className="flex gap-3"><MapPin className="mt-1 size-5 shrink-0 text-gold-300" aria-hidden="true" /><span>{site.locality}<br />{contact.address ?? <>Address: <Tbc dark /></>}{contact.digitalAddress && <><br />GPS: {contact.digitalAddress}</>}</span></li>
+            <li className="flex gap-3"><Phone className="mt-1 size-5 shrink-0 text-gold-300" aria-hidden="true" /><span>Phone: <Value of={contact.phone && <PhoneLinks />} dark /></span></li>
             <li className="flex gap-3"><Mail className="mt-1 size-5 shrink-0 text-gold-300" aria-hidden="true" /><span>Email: <Value of={contact.email && <a href={`mailto:${contact.email}`}>{contact.email}</a>} dark /></span></li>
           </ul>
           <h2 className="mt-8 text-xl text-white">Follow us</h2>
           <ul className="mt-3 space-y-1.5">
-            {Object.entries(social).map(([name, url]) => (
-              <li key={name}>{url ? <a className={line} href={url} target="_blank" rel="noreferrer">{name}</a> : <>{name}: <Tbc dark /></>}</li>
+            {socialLinks.map(([name, url]) => (
+              <li key={name}><a className={line} href={url} target="_blank" rel="noreferrer">{name}</a></li>
             ))}
           </ul>
         </div>

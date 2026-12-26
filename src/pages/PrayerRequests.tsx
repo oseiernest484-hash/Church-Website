@@ -4,7 +4,7 @@ import { site } from '../data'
 import { usePageMeta } from '../hooks'
 import { chapterPath } from '../services/bible'
 import { MessageForm } from '../components/MessageForm'
-import { PageHeader, Section, Value } from '../components/ui'
+import { PageHeader, PhoneLinks, Section, Value } from '../components/ui'
 
 export default function PrayerRequests() {
   usePageMeta(...(seo['/prayer-requests'] as [string, string]))
@@ -31,8 +31,8 @@ export default function PrayerRequests() {
             <div>
               <h2 className="text-2xl">Pray with us in person</h2>
               <dl className="mt-3 space-y-3">
-                <div><dt className="text-muted">Midweek Prayers</dt><dd>Every Wednesday. Time: <Value of={site.services.find((s) => s.name === 'Midweek Prayers')?.time} /></dd></div>
-                <div><dt className="text-muted">Speak to the pastor</dt><dd><Value of={site.contact.phone} /></dd></div>
+                <div><dt className="text-muted">Midweek Prayers</dt><dd>Every Wednesday, <Value of={site.services.find((s) => s.name === 'Midweek Prayers')?.time} /></dd></div>
+                <div><dt className="text-muted">Call the church</dt><dd><Value of={site.contact.phone && <PhoneLinks className="link" />} /></dd></div>
               </dl>
             </div>
             <div>

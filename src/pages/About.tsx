@@ -8,7 +8,7 @@ import { Photo, PhotoCredit } from '../components/Photo'
 import { PageHeader, Section, Tbc, Value } from '../components/ui'
 
 const parts = [
-  ['our-church', 'Our Church'], ['our-history', 'Our History'], ['our-mission', 'Our Mission'], ['our-vision', 'Our Vision'],
+  ['our-church', 'Our Church'], ['our-history', 'Our History'], ['our-mission', 'Our Mission'], ...(site.vision ? [['our-vision', 'Our Vision']] : []),
   ['our-beliefs', 'Our Beliefs'], ['our-leadership', 'Our Leadership'], ['our-structure', 'Church Structure'], ['our-community', 'Our Community'],
 ]
 
@@ -72,26 +72,16 @@ export default function About() {
             <section id="our-mission" className={block}>
               <h2 className={h}>Our Mission</h2>
               <div className="prose-church mt-4">
-                {site.mission ? <p>{site.mission}</p> : (
-                  <>
-                    <p>We want to help people know Jesus, follow Him and prepare for His return. We share this mission with Adventists around the world, who draw it from the call of Jesus in Matthew 28 and the three angels’ messages of Revelation 14.</p>
-                    <p><Tbc>Local mission statement to be approved by the church board</Tbc></p>
-                  </>
-                )}
+                <p>{site.mission ?? 'We want to help people know Jesus, follow Him and prepare for His return. We share this mission with Adventists around the world, who draw it from the call of Jesus in Matthew 28 and the three angels’ messages of Revelation 14.'}</p>
               </div>
             </section>
 
-            <section id="our-vision" className={block}>
-              <h2 className={h}>Our Vision</h2>
-              <div className="prose-church mt-4">
-                {site.vision ? <p>{site.vision}</p> : (
-                  <>
-                    <p className="font-serif text-2xl font-bold text-forest-800">{site.slogan}</p>
-                    <p><Tbc>Vision statement to be approved by the church board</Tbc></p>
-                  </>
-                )}
-              </div>
-            </section>
+            {site.vision && (
+              <section id="our-vision" className={block}>
+                <h2 className={h}>Our Vision</h2>
+                <p className="prose-church mt-4">{site.vision}</p>
+              </section>
+            )}
 
             <section id="our-beliefs" className={block}>
               <h2 className={h}>Our Beliefs</h2>

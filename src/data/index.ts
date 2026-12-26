@@ -34,6 +34,8 @@ export interface Site {
 }
 
 export const site = siteJson as Site
+/** Only the accounts the church has. Empty ones in site.json are not shown. */
+export const socialLinks = Object.entries(site.social).filter((e): e is [string, string] => !!e[1])
 export const photos = photosJson as Record<string, Photo>
 export const dailyVerses = versesJson
 export const beliefs = beliefsJson

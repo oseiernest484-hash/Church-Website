@@ -155,6 +155,11 @@ export function YouTube({ videoId, title, photo }: { videoId: string; title: str
   )
 }
 
+/** Some phones and networks refuse to play YouTube inside another page. */
+export const OpenOnYouTube = ({ videoId }: { videoId: string }) => (
+  <p className="mt-2"><a className="link inline-flex min-h-11 items-center" href={`https://www.youtube.com/watch?v=${encodeURIComponent(videoId)}`} target="_blank" rel="noreferrer">Open this video on YouTube</a></p>
+)
+
 export function PlayBadge({ small }: { small?: boolean }) {
   return (
     <span className="absolute inset-0 flex items-center justify-center" aria-hidden="true">
@@ -168,7 +173,7 @@ export function PlayBadge({ small }: { small?: boolean }) {
 export function MediaBlock({ media, title, subtitle, photo }: { media: Media; title: string; subtitle?: string; photo: string }) {
   const [error, setError] = useState(false)
   const fail = useCallback(() => setError(true), [])
-  if (media.type === 'youtube') return <YouTube videoId={media.videoId} title={title} photo={photo} />
+  if (media.type === 'youtube') return <><YouTube videoId={media.videoId} title={title} photo={photo} /><OpenOnYouTube videoId={media.videoId} /></>
   if (media.type === 'audio')
     return (
       <div className="space-y-4">

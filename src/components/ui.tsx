@@ -1,3 +1,4 @@
+import { site } from '../data'
 import { useEffect, useId, useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { Check, Copy, Download, Info, Search, Share2, X } from 'lucide-react'
@@ -215,4 +216,11 @@ export function DownloadLink({ file, name, children, className = 'btn btn-line b
   const app = window.SantasiApp
   if (app?.saveAsset) return <button type="button" className={className} onClick={() => app.saveAsset?.(file, name, mime)}><Download className="size-4" aria-hidden="true" />{children}</button>
   return <a className={className} href={asset(file)} download={name}><Download className="size-4" aria-hidden="true" />{children}</a>
+}
+
+/** Phone numbers from site.json, separated by "/". Each one can be tapped to call. */
+export function PhoneLinks({ className }: { className?: string }) {
+  const numbers = site.contact.phone?.split('/').map((n) => n.trim()).filter(Boolean) ?? []
+  if (!numbers.length) return null
+  return <>{numbers.map((n, i) => <span key={n}>{i > 0 && ' or '}<a className={cx('whitespace-nowrap', className)} href={`tel:${n.replace(/\D/g, '').replace(/^0/, '+233')}`}>{n}</a></span>)}</>
 }

@@ -19,6 +19,4 @@ export const youtube = {
   live: `${site.social.YouTube}/live`,
   subscribe: `${site.social.YouTube}?sub_confirmation=1`,
   liveEmbed: `https://www.youtube-nocookie.com/embed/live_stream?channel=${site.youtubeChannelId}`,
-  /** Every channel has a list of its uploads, newest first. Its address is the channel's with UU in place of UC. */
-  newestEmbed: `https://www.youtube-nocookie.com/embed/videoseries?list=UU${site.youtubeChannelId.slice(2)}`,
 }
